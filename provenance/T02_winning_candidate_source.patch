@@ -1,0 +1,275 @@
+diff --git a/plugins/scientific-plotting/package.json b/plugins/scientific-plotting/package.json
+index f4b9368..920cd0b 100644
+--- a/plugins/scientific-plotting/package.json
++++ b/plugins/scientific-plotting/package.json
+@@ -1,6 +1,6 @@
+ {
+   "name": "@sciforge/plugin-scientific-plotting",
+-  "version": "0.4.0-mvp.13",
++  "version": "0.4.0-mvp.17",
+   "private": true,
+   "license": "MIT",
+   "type": "module",
+diff --git a/plugins/scientific-plotting/src/worker/scientific-plotting-engine.ts b/plugins/scientific-plotting/src/worker/scientific-plotting-engine.ts
+index 5c805bb..fa50fbc 100644
+--- a/plugins/scientific-plotting/src/worker/scientific-plotting-engine.ts
++++ b/plugins/scientific-plotting/src/worker/scientific-plotting-engine.ts
+@@ -1496,8 +1496,13 @@ function validateTemplateData(template: ScientificPlottingTemplate, data: unknow
+       if (item.x !== undefined && !isAxisArray(item.x, y.length)) {
+         throw new Error(`${template} series.x must match y length.`)
+       }
+-      if (item.error !== undefined && !isFiniteNumberArray(item.error, y.length, y.length)) {
+-        throw new Error(`${template} series.error must match y length.`)
++      if (item.error !== undefined) {
++        if (template === 'line' && !isLineError(item.error, y.length)) {
++          throw new Error('line series.error must be non-negative finite half-widths with shape N or 2×N matching y length.')
++        }
++        if (template === 'scatter' && !isFiniteNumberArray(item.error, y.length, y.length)) {
++          throw new Error('scatter series.error must match y length.')
++        }
+       }
+     }
+     return
+@@ -2314,6 +2319,14 @@ function isScientificPlotMatplotlibParametersV1(
+     && isStringArray(value.heatmapCmap.colors, 2, 256)
+ }
+ 
++function isLineError(value: unknown, length: number): boolean {
++  const isHalfWidthVector = (vector: unknown): boolean =>
++    Array.isArray(vector) && vector.length === length &&
++    Array.from(vector).every(width => typeof width === 'number' && Number.isFinite(width) && width >= 0)
++  return isHalfWidthVector(value) ||
++    (Array.isArray(value) && value.length === 2 && isHalfWidthVector(value[0]) && isHalfWidthVector(value[1]))
++}
++
+ function isFiniteNumberArray(value: unknown, minLength: number, maxLength: number): value is number[] {
+   return Array.isArray(value) &&
+     value.length >= minLength &&
+@@ -2661,7 +2674,9 @@ import matplotlib as mpl
+ import matplotlib.pyplot as plt
+ from matplotlib import font_manager
+ from matplotlib.colors import LinearSegmentedColormap, to_rgb
++from matplotlib.container import ErrorbarContainer
+ from matplotlib.patches import Rectangle, FancyArrowPatch, Ellipse, Polygon
++from matplotlib.ticker import AutoLocator, MaxNLocator
+ 
+ payload = json.load(sys.stdin)
+ 
+@@ -3078,17 +3093,23 @@ def gaussian_density(values, points):
+         density.append(total * scale)
+     return density
+ 
+-if template == "line":
+-    for index, series in enumerate(data.get("series", [])):
++def draw_line(axis, line_data, marker_limit, fallback_x=None, **style):
++    handles = []
++    for index, series in enumerate(line_data.get("series") or []):
+         name = series.get("name") or f"Series {index + 1}"
+         y = series.get("y") or []
+-        x = x_values(series)
++        x = series.get("x") or fallback_x or x_values(series)
+         error = series.get("error")
+-        marker = "o" if len(y) <= 80 else None
+-        if error:
+-            ax.errorbar(x, y, yerr=error, marker=marker, label=name, capsize=2)
++        marker = "o" if len(y) <= marker_limit else None
++        if error is None:
++            line, = axis.plot(x, y, marker=marker, label=name, **style)
++            handles.append(line)
+         else:
+-            ax.plot(x, y, marker=marker, label=name)
++            handles.append(axis.errorbar(x, y, yerr=error, marker=marker, label=name, capsize=2, **style))
++    return handles
++
++if template == "line":
++    draw_line(ax, data, marker_limit=80)
+     set_common_labels(ax)
+     maybe_legend(ax)
+ elif template == "scatter":
+@@ -3365,16 +3386,15 @@ elif template == "multi-panel":
+     axes_grid = fig.subplots(rows, columns, squeeze=False)
+     panel_letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+     default_panel_labels = str(layout_style.get("panelLabels") or "unknown")
++    has_external_line_legend = False
+     def draw_small_panel(axis, panel, panel_index):
++        external_line_legend = False
+         panel_template = panel.get("template")
+         panel_data = panel.get("data") or {}
+         panel_labels = panel.get("labels") or {}
+         if panel_template == "line":
+-            for series_index, series in enumerate(panel_data.get("series") or []):
+-                name = series.get("name") or f"Series {series_index + 1}"
+-                y = series.get("y") or []
+-                x = series.get("x") or panel_data.get("x") or list(range(1, len(y) + 1))
+-                axis.plot(x, y, marker="o" if len(y) <= 24 else None, linewidth=mpl.rcParams.get("lines.linewidth", 1.0), markersize=2.4, label=name)
++            line_handles = draw_line(axis, panel_data, marker_limit=24, fallback_x=panel_data.get("x"),
++                                     linewidth=mpl.rcParams.get("lines.linewidth", 1.0), markersize=2.4)
+         elif panel_template == "scatter":
+             for series_index, series in enumerate(panel_data.get("series") or []):
+                 name = series.get("name") or f"Series {series_index + 1}"
+@@ -3481,19 +3501,32 @@ elif template == "multi-panel":
+                 if panel_template == "flowchart" and node_index < min(len(nodes), 4) - 1:
+                     axis.annotate("", xy=(0.5, 0.76 - node_index * 0.22), xytext=(0.5, 0.70 - node_index * 0.22), arrowprops={"arrowstyle": "-|>", "lw": 0.55, "color": mpl.rcParams.get("axes.edgecolor", "#222222"), "alpha": 0.65})
+         set_labels_from(axis, panel_labels)
+-        if panel_labels.get("legend", False):
+-            handles, legend_labels = axis.get_legend_handles_labels()
++        if panel_template == "line":
++            handles, _ = axis.get_legend_handles_labels()
++            handles = [handle for handle in line_handles if handle in handles]
++            has_uncertainty = any(isinstance(handle, ErrorbarContainer) for handle in handles)
++            show_legend = panel_labels.get("legend", len(handles) > 1 and has_uncertainty)
++            if show_legend and handles:
++                if has_uncertainty and len(handles) > 1:
++                    axis.legend(handles=handles, loc="upper left", bbox_to_anchor=(1.02, 1),
++                                borderaxespad=0, handletextpad=1.5, fontsize=9, frameon=False)
++                    external_line_legend = True
++                else:
++                    axis.legend(handles=handles, loc="best", fontsize=6.2, frameon=False)
++        elif panel_labels.get("legend", False):
++            handles, _ = axis.get_legend_handles_labels()
+             if handles:
+-                axis.legend(loc="best", fontsize=6.2, frameon=False)
++                axis.legend(handles=handles, loc="best", fontsize=6.2, frameon=False)
+         panel_label = panel.get("panel")
+         if panel_label is None and default_panel_labels != "none":
+             panel_label = panel_letters[panel_index]
+         if panel_label:
+             axis.text(-0.16, 1.08, panel_label, transform=axis.transAxes, fontweight="bold", va="top", fontsize=9.2, clip_on=False)
++        return external_line_legend
+     for panel_index, panel in enumerate(panels):
+         row = panel_index // columns
+         col = panel_index % columns
+-        draw_small_panel(axes_grid[row][col], panel, panel_index)
++        has_external_line_legend |= draw_small_panel(axes_grid[row][col], panel, panel_index)
+     for empty_index in range(len(panels), rows * columns):
+         row = empty_index // columns
+         col = empty_index % columns
+@@ -3915,6 +3948,17 @@ for figure_axis in fig.axes:
+     except Exception:
+         pass
+ 
++if template == "multi-panel" and has_external_line_legend:
++    # The external legend narrows the axes. Keep automatic numeric ticks sparse
++    # and leave a clear gap between the tick strokes and signed numeric labels.
++    for figure_axis in fig.axes:
++        for direction, axis in (("x", figure_axis.xaxis), ("y", figure_axis.yaxis)):
++            if isinstance(axis.get_major_locator(), AutoLocator):
++                axis.set_major_locator(MaxNLocator(nbins=5, min_n_ticks=3))
++                figure_axis.tick_params(axis=direction, which="major", labelsize=9.5, pad=6, length=2.5)
++                for label in axis.get_ticklabels():
++                    label.set(fontfamily="DejaVu Sans", fontweight="semibold")
++
+ if template not in ("schematic-grid", "flowchart", "heatmap", "attention-map", "multi-panel"):
+     if mpl.rcParams.get("axes.grid"):
+         ax.grid(True)
+diff --git a/plugins/scientific-plotting/tests/mvp-renderer.test.ts b/plugins/scientific-plotting/tests/mvp-renderer.test.ts
+index 6fdc3d1..a2a4f6e 100644
+--- a/plugins/scientific-plotting/tests/mvp-renderer.test.ts
++++ b/plugins/scientific-plotting/tests/mvp-renderer.test.ts
+@@ -114,3 +114,86 @@ test('preparation preserves source workspace without running Python or persistin
+     await rm(isolated, { recursive: true, force: true })
+   }
+ })
++
++test('line error validation is shared by standalone and nested lines', async () => {
++  const invalid = [[0.1], [0.1, -0.1], [0.1, Infinity], [[0.1, 0.2], [0.3]], [[0.1, 0.2], [NaN, 0.3]], [[0.1, 0.2], [0.3, -0.4]]]
++  for (const error of invalid) {
++    const data = { series: [{ y: [-0.65, -0.25], error }] }
++    await assert.rejects(prepareTemplateCode({ ...base, template: 'line', data }), /series.error.*half-widths/)
++    await assert.rejects(prepareTemplateCode({ ...base, template: 'multi-panel', data: { panels: [{ template: 'line', data }] } }), /series.error.*half-widths/)
++  }
++})
++
++test('real renderer draws indexed symmetric and asymmetric intervals and keeps plain lines', async t => {
++  const python = process.env.SCIENTIFIC_FIGURES_TEST_PYTHON ?? 'python3'
++  const probe = spawnSync(python, ['-I', '-c', 'import matplotlib'], { timeout: 30_000 })
++  if (probe.status !== 0) {
++    t.skip('Set SCIENTIFIC_FIGURES_TEST_PYTHON to a Python executable with Matplotlib installed.')
++    return
++  }
++  const root = await mkdtemp(join(await realpath(tmpdir()), 'scientific-line-geometry-'))
++  t.after(() => rm(root, { recursive: true, force: true }))
++  const x = [-2, -4]
++  const data = { series: [
++    { name: 'series-A', x, y: [-2, -4], error: [0.5, 0.25] },
++    { name: 'series-B', x, y: [1, 2], error: [[0.25, 0.5], [0.75, 1]] },
++    { name: 'series-C', x, y: [3, 4] }
++  ] }
++  const inspect = `
++import json, runpy, sys
++from matplotlib.container import ErrorbarContainer
++axes = runpy.run_path(sys.argv[1])["fig"].axes
++ax = axes[0]
++handles, labels = ax.get_legend_handles_labels()
++lines = [handle.lines[0] if isinstance(handle, ErrorbarContainer) else handle for handle in handles]
++errors = {
++    c.get_label(): c.lines[2][0].get_segments()
++    for c in ax.containers if isinstance(c, ErrorbarContainer)
++}
++print(json.dumps({
++    "lines": {name: [line.get_xdata().tolist(), line.get_ydata().tolist(), line.get_linestyle()] for name, line in zip(labels, lines)},
++    "errors": {name: [segment.tolist() for segment in segments] for name, segments in errors.items()},
++    "legend": [label.get_text() for label in ax.get_legend().get_texts()] if ax.get_legend() else [],
++    "ticks": [[panel.xaxis.majorTicks[0].label1.get_fontsize(),
++               panel.yaxis.majorTicks[0].label1.get_fontsize()] for panel in axes],
++    "following_bars": [[float(patch.get_height()) for patch in panel.patches] for panel in axes[1:]],
++}))
++`
++  for (const [fixture, template, legendOverride, withErrors, expectedLegend] of [
++    ['standalone', 'line', undefined, true, ['series-C', 'series-A', 'series-B']],
++    ['nested default', 'multi-panel', undefined, true, ['series-A', 'series-B', 'series-C']],
++    ['nested opt-out', 'multi-panel', false, true, []],
++    ['nested plain', 'multi-panel', undefined, false, []],
++  ] as const) {
++    const dir = join(root, fixture)
++    await mkdir(dir)
++    const panelData = withErrors ? data : { series: data.series.map(({ name, x, y }) => ({ name, x, y })) }
++    const prepared = await prepareTemplateCode({ ...base, workspaceRoot: dir, template,
++      data: template === 'line' ? data : { panels: [
++        { template: 'line', data: panelData, labels: { legend: legendOverride } },
++        { template: 'bar', data: fixtures[2]![1] }
++      ] } })
++    const path = join(dir, prepared.entrypoint)
++    await writeFile(path, prepared.files[0]!.content)
++    const result = spawnSync(python, ['-I', '-c', inspect, path], {
++      encoding: 'utf8', timeout: 45_000,
++      env: { ...process.env, MPLCONFIGDIR: root, SCIENTIFIC_FIGURES_OUTPUT_DIR: dir,
++        SCIENTIFIC_FIGURES_PARAMETERS_JSON: JSON.stringify(prepared.parameters) }
++    })
++    assert.equal(result.status, 0, result.error?.message ?? result.stderr)
++    const { legend, ticks, ...geometry } = JSON.parse(result.stdout)
++    assert.deepEqual(legend, expectedLegend, fixture)
++    if (fixture === 'nested default') {
++      assert.deepEqual(ticks[0], [9.5, 9.5])
++      assert.ok(ticks[1][0] < ticks[1][1], 'categorical tick style is retained')
++    } else {
++      assert.ok(ticks.flat().every((size: number) => size < 8.5), fixture)
++    }
++    assert.deepEqual(geometry, {
++      following_bars: template === 'multi-panel' ? [[1, 2]] : [],
++      lines: { 'series-C': [x, [3, 4], '-'], 'series-A': [x, [-2, -4], '-'], 'series-B': [x, [1, 2], '-'] },
++      errors: withErrors ? { 'series-A': [[[-2, -2.5], [-2, -1.5]], [[-4, -4.25], [-4, -3.75]]],
++        'series-B': [[[-2, 0.75], [-2, 1.75]], [[-4, 1.5], [-4, 3]]] } : {}
++    })
++  }
++})
+diff --git a/plugins/scientific-plotting/tests/mvp-ui.test.ts b/plugins/scientific-plotting/tests/mvp-ui.test.ts
+index ad60e20..aa6cf67 100644
+--- a/plugins/scientific-plotting/tests/mvp-ui.test.ts
++++ b/plugins/scientific-plotting/tests/mvp-ui.test.ts
+@@ -1,5 +1,6 @@
+ import assert from 'node:assert/strict'
+ import test from 'node:test'
++import { fileURLToPath } from 'node:url'
+ import { build } from 'esbuild'
+ import { Window } from 'happy-dom'
+ import React, { act } from 'react'
+@@ -16,7 +17,7 @@ test('chat/file UI requests fresh acceptance and code/run UI preserves source dr
+   const root = createRoot(container as unknown as HTMLElement)
+   try {
+     const bundle = await build({
+-      absWorkingDir: new URL('..', import.meta.url).pathname,
++      absWorkingDir: fileURLToPath(new URL('..', import.meta.url)),
+       entryPoints: ['src/ui/FiguresPanel.tsx'], bundle: true, write: false,
+       platform: 'browser', format: 'esm', jsx: 'automatic', packages: 'external',
+       loader: { '.css': 'empty' }, metafile: true

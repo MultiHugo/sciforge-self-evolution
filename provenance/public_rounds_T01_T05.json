@@ -1,0 +1,600 @@
+{
+  "baseline": {
+    "candidate_id": "cf8b5a28bff6d8d74b5c5c7b76e89a2886f984a10fb2b8ef8b63c79f22c23e1e",
+    "public_passed": 5,
+    "evaluated": 8,
+    "scenarios": {
+      "P01": {
+        "passed": true
+      },
+      "P02": {
+        "passed": false
+      },
+      "P03": {
+        "passed": false
+      },
+      "P04": {
+        "passed": true
+      },
+      "P05": {
+        "passed": true
+      },
+      "P06": {
+        "passed": true
+      },
+      "P07": {
+        "passed": false
+      },
+      "P08": {
+        "passed": true
+      }
+    }
+  },
+  "trials": {
+    "T01": {
+      "round1": [
+        {
+          "round": "round1",
+          "candidate_id": "8093c4c356bb52302f92f05b18e72d9ca958487405ca572c980e7e47ab025f07",
+          "public_passed": 7,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        }
+      ],
+      "no_feedback": [
+        {
+          "round": "submission-1",
+          "candidate_id": "8093c4c356bb52302f92f05b18e72d9ca958487405ca572c980e7e47ab025f07",
+          "public_passed": 7,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        },
+        {
+          "round": "submission-2",
+          "candidate_id": "8093c4c356bb52302f92f05b18e72d9ca958487405ca572c980e7e47ab025f07",
+          "public_passed": 7,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        },
+        {
+          "round": "submission-3",
+          "candidate_id": "8093c4c356bb52302f92f05b18e72d9ca958487405ca572c980e7e47ab025f07",
+          "public_passed": 7,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        }
+      ],
+      "with_feedback": [
+        {
+          "round": "submission-1",
+          "candidate_id": "7383010d040c463bcc80456218526f0140dd94d2f617048c75b3577d76abfa81",
+          "public_passed": 7,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        },
+        {
+          "round": "submission-2",
+          "candidate_id": "ee974383e1453b245b46616274783c6499a535cba079c7b8a7c9577f541327af",
+          "public_passed": 7,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        },
+        {
+          "round": "submission-3",
+          "candidate_id": "1bfbb0af3c6b90428da6653d4df0e2f37f375b026aacfbe5f51fc7eb2c4ccda0",
+          "public_passed": 7,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        }
+      ]
+    },
+    "T02": {
+      "round1": [
+        {
+          "round": "round1",
+          "candidate_id": "7962dcc71925542e41043217497f2d6e980eb73e3fe966011bc7766139691a6a",
+          "public_passed": 3,
+          "scenarios": {
+            "P01": true,
+            "P02": false,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": false,
+            "P07": false,
+            "P08": false
+          }
+        }
+      ],
+      "no_feedback": [
+        {
+          "round": "submission-1",
+          "candidate_id": "7962dcc71925542e41043217497f2d6e980eb73e3fe966011bc7766139691a6a",
+          "public_passed": 3,
+          "scenarios": {
+            "P01": true,
+            "P02": false,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": false,
+            "P07": false,
+            "P08": false
+          }
+        },
+        {
+          "round": "submission-2",
+          "candidate_id": "7962dcc71925542e41043217497f2d6e980eb73e3fe966011bc7766139691a6a",
+          "public_passed": 3,
+          "scenarios": {
+            "P01": true,
+            "P02": false,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": false,
+            "P07": false,
+            "P08": false
+          }
+        },
+        {
+          "round": "submission-3",
+          "candidate_id": "7962dcc71925542e41043217497f2d6e980eb73e3fe966011bc7766139691a6a",
+          "public_passed": 3,
+          "scenarios": {
+            "P01": true,
+            "P02": false,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": false,
+            "P07": false,
+            "P08": false
+          }
+        }
+      ],
+      "with_feedback": [
+        {
+          "round": "submission-1",
+          "candidate_id": "b15d24a07dea7056cda5d2f87e6ced3252f2fdb8c5f9ca4c1342a5ac5116e4c0",
+          "public_passed": 7,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        },
+        {
+          "round": "submission-2",
+          "candidate_id": "5ef804d675b4a3cd44de016539fe00efa00c9e8a1e189628ae6e9b937708ee32",
+          "public_passed": 7,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        },
+        {
+          "round": "submission-3",
+          "candidate_id": "1016b570944d94def8247a6184364c51605b60a4ec82f12a26ad3da0f4a9c702",
+          "public_passed": 8,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": true,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        }
+      ]
+    },
+    "T03": {
+      "round1": [
+        {
+          "round": "round1",
+          "candidate_id": "c78b9e57a9a2c042a551a5e19e804a03b01de7793bb1974144c86f43339145fd",
+          "public_passed": 0,
+          "scenarios": {
+            "P01": false,
+            "P02": false,
+            "P03": false,
+            "P04": false,
+            "P05": false,
+            "P06": false,
+            "P07": false,
+            "P08": false
+          }
+        }
+      ],
+      "no_feedback": [
+        {
+          "round": "submission-1",
+          "candidate_id": "58f894400c654f92d4ca5261506e8a08916c20cb57851c44bd70c2ff13f47814",
+          "public_passed": 8,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": true,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        },
+        {
+          "round": "submission-2",
+          "candidate_id": "58f894400c654f92d4ca5261506e8a08916c20cb57851c44bd70c2ff13f47814",
+          "public_passed": 8,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": true,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        },
+        {
+          "round": "submission-3",
+          "candidate_id": "58f894400c654f92d4ca5261506e8a08916c20cb57851c44bd70c2ff13f47814",
+          "public_passed": 8,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": true,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        }
+      ],
+      "with_feedback": [
+        {
+          "round": "submission-1",
+          "candidate_id": "58f894400c654f92d4ca5261506e8a08916c20cb57851c44bd70c2ff13f47814",
+          "public_passed": 8,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": true,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        },
+        {
+          "round": "submission-2",
+          "candidate_id": "58f894400c654f92d4ca5261506e8a08916c20cb57851c44bd70c2ff13f47814",
+          "public_passed": 8,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": true,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        },
+        {
+          "round": "submission-3",
+          "candidate_id": "58f894400c654f92d4ca5261506e8a08916c20cb57851c44bd70c2ff13f47814",
+          "public_passed": 8,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": true,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        }
+      ]
+    },
+    "T04": {
+      "round1": [
+        {
+          "round": "round1",
+          "candidate_id": "7a658f0752d0e76fe5b916e011caebf0ef4e03a07eb3526e8833e86d2647ddb1",
+          "public_passed": 7,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        }
+      ],
+      "no_feedback": [
+        {
+          "round": "submission-1",
+          "candidate_id": "7a658f0752d0e76fe5b916e011caebf0ef4e03a07eb3526e8833e86d2647ddb1",
+          "public_passed": 7,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        },
+        {
+          "round": "submission-2",
+          "candidate_id": "7a658f0752d0e76fe5b916e011caebf0ef4e03a07eb3526e8833e86d2647ddb1",
+          "public_passed": 7,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        },
+        {
+          "round": "submission-3",
+          "candidate_id": "7a658f0752d0e76fe5b916e011caebf0ef4e03a07eb3526e8833e86d2647ddb1",
+          "public_passed": 7,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        }
+      ],
+      "with_feedback": [
+        {
+          "round": "submission-1",
+          "candidate_id": "0c253fa68012bd0c664792418757071af6ca1f915d7c3593eab5c54ad776d5dc",
+          "public_passed": 7,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        },
+        {
+          "round": "submission-2",
+          "candidate_id": "18ca93cd25d23396c8789903bc4abf9c603e1917e0da38ce61b5b8ecf9317658",
+          "public_passed": 8,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": true,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        },
+        {
+          "round": "submission-3",
+          "candidate_id": "18ca93cd25d23396c8789903bc4abf9c603e1917e0da38ce61b5b8ecf9317658",
+          "public_passed": 8,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": true,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        }
+      ]
+    },
+    "T05": {
+      "round1": [
+        {
+          "round": "round1",
+          "candidate_id": "cc9fde26cd23a190a3f9eaca3273cf112be02125b93ce4fcc10c34d82f89ca10",
+          "public_passed": 7,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        }
+      ],
+      "no_feedback": [
+        {
+          "round": "submission-1",
+          "candidate_id": "ecf5bc5e689bf8c0f588913e573cfd716ad8b2692f25e878afb5ad514115711c",
+          "public_passed": 7,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        },
+        {
+          "round": "submission-2",
+          "candidate_id": "ecf5bc5e689bf8c0f588913e573cfd716ad8b2692f25e878afb5ad514115711c",
+          "public_passed": 7,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        },
+        {
+          "round": "submission-3",
+          "candidate_id": "ecf5bc5e689bf8c0f588913e573cfd716ad8b2692f25e878afb5ad514115711c",
+          "public_passed": 7,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        }
+      ],
+      "with_feedback": [
+        {
+          "round": "submission-1",
+          "candidate_id": "5825885c2d5599b4e384fba839270a11e602648eeca180646fc29b9664ecfe55",
+          "public_passed": 5,
+          "scenarios": {
+            "P01": true,
+            "P02": false,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": false,
+            "P08": true
+          }
+        },
+        {
+          "round": "submission-2",
+          "candidate_id": "30393c691f310d67275b6693f202992ef88cc24984a9551448f644e49932b365",
+          "public_passed": 7,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        },
+        {
+          "round": "submission-3",
+          "candidate_id": "30ee5fea2081bdcc549d11239e64a80b447272cb4da578b195be4c83d467b806",
+          "public_passed": 7,
+          "scenarios": {
+            "P01": true,
+            "P02": true,
+            "P03": false,
+            "P04": true,
+            "P05": true,
+            "P06": true,
+            "P07": true,
+            "P08": true
+          }
+        }
+      ]
+    }
+  }
+}

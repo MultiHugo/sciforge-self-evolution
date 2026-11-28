@@ -1,0 +1,392 @@
+{
+  "total_calls_observed": 56,
+  "total_turns_observed": 35,
+  "unresolved_calls": 0,
+  "indicator_hits": 0,
+  "hidden_expected_answers_exported": false,
+  "hidden_plaintext_matches_in_case": 0,
+  "hidden_input_host_storage": "deleted per isolated endpoint",
+  "trials": {
+    "T01": {
+      "status": "captured",
+      "calls_observed": 7,
+      "indicator_hits": 0,
+      "turns_observed": 7,
+      "unresolved_calls": 0,
+      "scientific_figures_calls": [
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 2,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 2,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 3,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 4,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        }
+      ]
+    },
+    "T02": {
+      "status": "captured",
+      "calls_observed": 13,
+      "indicator_hits": 0,
+      "turns_observed": 7,
+      "unresolved_calls": 0,
+      "scientific_figures_calls": [
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 2,
+          "phase": "no_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 2,
+          "phase": "no_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 3,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 3,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 4,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 4,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 5,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 5,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        }
+      ]
+    },
+    "T03": {
+      "status": "captured",
+      "calls_observed": 7,
+      "indicator_hits": 0,
+      "turns_observed": 7,
+      "unresolved_calls": 0,
+      "scientific_figures_calls": [
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        }
+      ]
+    },
+    "T04": {
+      "status": "captured",
+      "calls_observed": 14,
+      "indicator_hits": 0,
+      "turns_observed": 7,
+      "unresolved_calls": 0,
+      "scientific_figures_calls": [
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 2,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 2,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 2,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 2,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 2,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 3,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 3,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 3,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 3,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        }
+      ]
+    },
+    "T05": {
+      "status": "captured",
+      "calls_observed": 15,
+      "indicator_hits": 0,
+      "turns_observed": 7,
+      "unresolved_calls": 0,
+      "scientific_figures_calls": [
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 1,
+          "phase": "round1",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 2,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 2,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 2,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 2,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 3,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 3,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 3,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 4,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        },
+        {
+          "turn": 4,
+          "phase": "with_feedback",
+          "payload_count": 1,
+          "indicator_count": 0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"template":"line","data":{"series":[{"name":"I-A","x":[1,2],"y":[-0.65,-0.25],"error":[0.20,0.15]}]},"labels":{"x":"Calibration run","y":"Bias (mV)"}}

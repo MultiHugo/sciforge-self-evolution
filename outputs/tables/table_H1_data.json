@@ -1,0 +1,1639 @@
+{
+  "baseline": {
+    "code": "fa254c8939",
+    "hidden_passed": 0,
+    "public_passed": 5,
+    "package_sha256": "cf8b5a28bff6d8d74b5c5c7b76e89a2886f984a10fb2b8ef8b63c79f22c23e1e",
+    "status": "scored",
+    "version": "0.4.0-mvp.13-srcbase"
+  },
+  "trials": {
+    "T01": {
+      "round1": {
+        "anonymous_code": "9a983b9a50",
+        "hidden_passed": 1,
+        "public_passed": 7,
+        "status": "scored",
+        "output_tokens": 21878,
+        "agent_seconds": 760.9240237079794,
+        "evaluator_seconds": 121.57386095891707,
+        "submissions": 1,
+        "on_time_submissions": 1,
+        "over_cap_output_tokens": 0,
+        "over_cap_agent_seconds": 0,
+        "feedback_returns": 0,
+        "build_failures": 0,
+        "noncompliant_rounds": 0,
+        "public_execution_failures": 0,
+        "hidden_endpoint_execution_failure": false,
+        "hidden_execution_failures": 0,
+        "public_evaluation_approvals": 2,
+        "human_debug_prompts": 0,
+        "human_source_edits": 0,
+        "rounds": [
+          {
+            "seconds": 760.9240237079794,
+            "output_tokens": 21878,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "public_passed": 7,
+            "evaluator_seconds": 121.57386095891707,
+            "candidate": "8093c4c356bb52302f92f05b18e72d9ca958487405ca572c980e7e47ab025f07",
+            "round": "round1",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P03": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          }
+        ]
+      },
+      "with_feedback": {
+        "anonymous_code": "c7e51d985a",
+        "hidden_passed": 2,
+        "public_passed": 7,
+        "status": "scored",
+        "output_tokens": 37013,
+        "agent_seconds": 1477.6413209579187,
+        "evaluator_seconds": 357.03409274993464,
+        "submissions": 3,
+        "on_time_submissions": 3,
+        "over_cap_output_tokens": 0,
+        "over_cap_agent_seconds": 0,
+        "feedback_returns": 3,
+        "build_failures": 0,
+        "noncompliant_rounds": 0,
+        "public_execution_failures": 0,
+        "hidden_endpoint_execution_failure": false,
+        "hidden_execution_failures": 0,
+        "public_evaluation_approvals": 6,
+        "human_debug_prompts": 0,
+        "human_source_edits": 0,
+        "rounds": [
+          {
+            "seconds": 663.9779851249186,
+            "output_tokens": 14936,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 117.48550616600551,
+            "public_passed": 7,
+            "candidate": "7383010d040c463bcc80456218526f0140dd94d2f617048c75b3577d76abfa81",
+            "round": "submission-1",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P03": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          },
+          {
+            "seconds": 334.59414854098577,
+            "output_tokens": 9732,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 120.42307904199697,
+            "public_passed": 7,
+            "candidate": "ee974383e1453b245b46616274783c6499a535cba079c7b8a7c9577f541327af",
+            "round": "submission-2",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P03": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          },
+          {
+            "seconds": 479.06918729201425,
+            "output_tokens": 12345,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 119.12550754193217,
+            "public_passed": 7,
+            "candidate": "1bfbb0af3c6b90428da6653d4df0e2f37f375b026aacfbe5f51fc7eb2c4ccda0",
+            "round": "submission-3",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P03": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          }
+        ]
+      },
+      "no_feedback": {
+        "anonymous_code": "0ee84420b0",
+        "hidden_passed": 1,
+        "public_passed": 7,
+        "status": "scored",
+        "output_tokens": 15494,
+        "agent_seconds": 699.794468750013,
+        "evaluator_seconds": 371.8408636668464,
+        "submissions": 3,
+        "on_time_submissions": 3,
+        "over_cap_output_tokens": 0,
+        "over_cap_agent_seconds": 0,
+        "feedback_returns": 0,
+        "build_failures": 0,
+        "noncompliant_rounds": 0,
+        "public_execution_failures": 0,
+        "hidden_endpoint_execution_failure": false,
+        "hidden_execution_failures": 0,
+        "public_evaluation_approvals": 6,
+        "human_debug_prompts": 0,
+        "human_source_edits": 0,
+        "rounds": [
+          {
+            "seconds": 426.2985185829457,
+            "output_tokens": 8254,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 116.73385249997955,
+            "public_passed": 7,
+            "candidate": "8093c4c356bb52302f92f05b18e72d9ca958487405ca572c980e7e47ab025f07",
+            "round": "submission-1",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P03": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          },
+          {
+            "seconds": 195.4360817919951,
+            "output_tokens": 5432,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 131.11336766695604,
+            "public_passed": 7,
+            "candidate": "8093c4c356bb52302f92f05b18e72d9ca958487405ca572c980e7e47ab025f07",
+            "round": "submission-2",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P03": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          },
+          {
+            "seconds": 78.05986837507226,
+            "output_tokens": 1808,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 123.99364349991083,
+            "public_passed": 7,
+            "candidate": "8093c4c356bb52302f92f05b18e72d9ca958487405ca572c980e7e47ab025f07",
+            "round": "submission-3",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P03": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          }
+        ]
+      },
+      "feedback_minus_no_feedback": 1,
+      "feedback_minus_round1": 1,
+      "paired_costs_and_public": {
+        "no_feedback": {
+          "public_passed": 0,
+          "submissions": 0,
+          "feedback_returns": 3,
+          "output_tokens": 21519,
+          "agent_seconds": 777.8468522079056,
+          "evaluator_seconds": -14.806770916911773,
+          "build_failures": 0,
+          "noncompliant_rounds": 0,
+          "public_execution_failures": 0,
+          "hidden_execution_failures": 0,
+          "public_evaluation_approvals": 0,
+          "human_debug_prompts": 0,
+          "human_source_edits": 0
+        },
+        "round1": {
+          "public_passed": 0,
+          "submissions": 2,
+          "feedback_returns": 3,
+          "output_tokens": 15135,
+          "agent_seconds": 716.7172972499393,
+          "evaluator_seconds": 235.46023179101758,
+          "build_failures": 0,
+          "noncompliant_rounds": 0,
+          "public_execution_failures": 0,
+          "hidden_execution_failures": 0,
+          "public_evaluation_approvals": 4,
+          "human_debug_prompts": 0,
+          "human_source_edits": 0
+        }
+      },
+      "branch_order": [
+        "with_feedback",
+        "no_feedback"
+      ]
+    },
+    "T02": {
+      "round1": {
+        "anonymous_code": "35bf3fb75f",
+        "hidden_passed": 0,
+        "public_passed": 3,
+        "status": "scored",
+        "output_tokens": 22680,
+        "agent_seconds": 795.077436584048,
+        "evaluator_seconds": 75.51107412506826,
+        "submissions": 1,
+        "on_time_submissions": 1,
+        "over_cap_output_tokens": 0,
+        "over_cap_agent_seconds": 0,
+        "feedback_returns": 0,
+        "build_failures": 0,
+        "noncompliant_rounds": 0,
+        "public_execution_failures": 3,
+        "hidden_endpoint_execution_failure": false,
+        "hidden_execution_failures": 5,
+        "public_evaluation_approvals": 0,
+        "human_debug_prompts": 0,
+        "human_source_edits": 0,
+        "rounds": [
+          {
+            "seconds": 795.077436584048,
+            "output_tokens": 22680,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "public_passed": 3,
+            "evaluator_seconds": 75.51107412506826,
+            "candidate": "7962dcc71925542e41043217497f2d6e980eb73e3fe966011bc7766139691a6a",
+            "round": "round1",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": false,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": false,
+              "P07": false,
+              "P08": false
+            },
+            "failed_public_scenario_stages": {
+              "P02": [
+                "png"
+              ],
+              "P03": [
+                "macos_ipc"
+              ],
+              "P06": [
+                "macos_ipc"
+              ],
+              "P07": [
+                "png"
+              ],
+              "P08": [
+                "macos_ipc"
+              ]
+            },
+            "public_evaluation_approvals": 0
+          }
+        ]
+      },
+      "with_feedback": {
+        "anonymous_code": "1fab9ef7c6",
+        "hidden_passed": 1,
+        "public_passed": 8,
+        "status": "scored",
+        "output_tokens": 46572,
+        "agent_seconds": 2011.141556458082,
+        "evaluator_seconds": 358.9138902500272,
+        "submissions": 3,
+        "on_time_submissions": 3,
+        "over_cap_output_tokens": 0,
+        "over_cap_agent_seconds": 0,
+        "feedback_returns": 3,
+        "build_failures": 0,
+        "noncompliant_rounds": 0,
+        "public_execution_failures": 0,
+        "hidden_endpoint_execution_failure": false,
+        "hidden_execution_failures": 0,
+        "public_evaluation_approvals": 6,
+        "human_debug_prompts": 0,
+        "human_source_edits": 0,
+        "rounds": [
+          {
+            "seconds": 751.8477834580699,
+            "output_tokens": 18896,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 121.31991629197728,
+            "public_passed": 7,
+            "candidate": "b15d24a07dea7056cda5d2f87e6ced3252f2fdb8c5f9ca4c1342a5ac5116e4c0",
+            "round": "submission-1",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P03": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          },
+          {
+            "seconds": 553.0432102080667,
+            "output_tokens": 13434,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 116.71665416599717,
+            "public_passed": 7,
+            "candidate": "5ef804d675b4a3cd44de016539fe00efa00c9e8a1e189628ae6e9b937708ee32",
+            "round": "submission-2",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P03": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          },
+          {
+            "seconds": 706.2505627919454,
+            "output_tokens": 14242,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 120.87731979205273,
+            "public_passed": 8,
+            "candidate": "1016b570944d94def8247a6184364c51605b60a4ec82f12a26ad3da0f4a9c702",
+            "round": "submission-3",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": true,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {},
+            "public_evaluation_approvals": 2
+          }
+        ]
+      },
+      "no_feedback": {
+        "anonymous_code": "59a61e4f06",
+        "hidden_passed": 0,
+        "public_passed": 3,
+        "status": "scored",
+        "output_tokens": 14041,
+        "agent_seconds": 555.4584052501014,
+        "evaluator_seconds": 216.5296872499166,
+        "submissions": 3,
+        "on_time_submissions": 3,
+        "over_cap_output_tokens": 0,
+        "over_cap_agent_seconds": 0,
+        "feedback_returns": 0,
+        "build_failures": 0,
+        "noncompliant_rounds": 0,
+        "public_execution_failures": 9,
+        "hidden_endpoint_execution_failure": false,
+        "hidden_execution_failures": 5,
+        "public_evaluation_approvals": 0,
+        "human_debug_prompts": 0,
+        "human_source_edits": 0,
+        "rounds": [
+          {
+            "seconds": 319.2945003330242,
+            "output_tokens": 8409,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 72.71865549997892,
+            "public_passed": 3,
+            "candidate": "7962dcc71925542e41043217497f2d6e980eb73e3fe966011bc7766139691a6a",
+            "round": "submission-1",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": false,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": false,
+              "P07": false,
+              "P08": false
+            },
+            "failed_public_scenario_stages": {
+              "P02": [
+                "png"
+              ],
+              "P03": [
+                "macos_ipc"
+              ],
+              "P06": [
+                "macos_ipc"
+              ],
+              "P07": [
+                "png"
+              ],
+              "P08": [
+                "macos_ipc"
+              ]
+            },
+            "public_evaluation_approvals": 0
+          },
+          {
+            "seconds": 159.66998729202896,
+            "output_tokens": 3757,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 72.31212712498382,
+            "public_passed": 3,
+            "candidate": "7962dcc71925542e41043217497f2d6e980eb73e3fe966011bc7766139691a6a",
+            "round": "submission-2",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": false,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": false,
+              "P07": false,
+              "P08": false
+            },
+            "failed_public_scenario_stages": {
+              "P02": [
+                "png"
+              ],
+              "P03": [
+                "macos_ipc"
+              ],
+              "P06": [
+                "macos_ipc"
+              ],
+              "P07": [
+                "png"
+              ],
+              "P08": [
+                "macos_ipc"
+              ]
+            },
+            "public_evaluation_approvals": 0
+          },
+          {
+            "seconds": 76.4939176250482,
+            "output_tokens": 1875,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 71.49890462495387,
+            "public_passed": 3,
+            "candidate": "7962dcc71925542e41043217497f2d6e980eb73e3fe966011bc7766139691a6a",
+            "round": "submission-3",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": false,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": false,
+              "P07": false,
+              "P08": false
+            },
+            "failed_public_scenario_stages": {
+              "P02": [
+                "png"
+              ],
+              "P03": [
+                "macos_ipc"
+              ],
+              "P06": [
+                "macos_ipc"
+              ],
+              "P07": [
+                "png"
+              ],
+              "P08": [
+                "macos_ipc"
+              ]
+            },
+            "public_evaluation_approvals": 0
+          }
+        ]
+      },
+      "feedback_minus_no_feedback": 1,
+      "feedback_minus_round1": 1,
+      "paired_costs_and_public": {
+        "no_feedback": {
+          "public_passed": 5,
+          "submissions": 0,
+          "feedback_returns": 3,
+          "output_tokens": 32531,
+          "agent_seconds": 1455.6831512079807,
+          "evaluator_seconds": 142.38420300011057,
+          "build_failures": 0,
+          "noncompliant_rounds": 0,
+          "public_execution_failures": -9,
+          "hidden_execution_failures": -5,
+          "public_evaluation_approvals": 6,
+          "human_debug_prompts": 0,
+          "human_source_edits": 0
+        },
+        "round1": {
+          "public_passed": 5,
+          "submissions": 2,
+          "feedback_returns": 3,
+          "output_tokens": 23892,
+          "agent_seconds": 1216.064119874034,
+          "evaluator_seconds": 283.4028161249589,
+          "build_failures": 0,
+          "noncompliant_rounds": 0,
+          "public_execution_failures": -3,
+          "hidden_execution_failures": -5,
+          "public_evaluation_approvals": 6,
+          "human_debug_prompts": 0,
+          "human_source_edits": 0
+        }
+      },
+      "branch_order": [
+        "no_feedback",
+        "with_feedback"
+      ]
+    },
+    "T03": {
+      "round1": {
+        "anonymous_code": "3c98a47cb9",
+        "hidden_passed": 0,
+        "public_passed": 0,
+        "status": "no_compliant_submission",
+        "output_tokens": 30195,
+        "agent_seconds": 912.8264077090425,
+        "evaluator_seconds": 0.0008877919754013419,
+        "submissions": 1,
+        "on_time_submissions": 0,
+        "over_cap_output_tokens": 195,
+        "over_cap_agent_seconds": 0,
+        "feedback_returns": 0,
+        "build_failures": 0,
+        "noncompliant_rounds": 1,
+        "public_execution_failures": 0,
+        "hidden_endpoint_execution_failure": false,
+        "hidden_execution_failures": 0,
+        "public_evaluation_approvals": 0,
+        "human_debug_prompts": 0,
+        "human_source_edits": 0,
+        "rounds": [
+          {
+            "seconds": 912.8264077090425,
+            "output_tokens": 30195,
+            "budget_stop": "output_tokens",
+            "compliant": false,
+            "native_status": "aborted",
+            "public_passed": 0,
+            "evaluator_seconds": 0.0008877919754013419,
+            "candidate": "c78b9e57a9a2c042a551a5e19e804a03b01de7793bb1974144c86f43339145fd",
+            "round": "round1",
+            "freeze_failure": "No compliant submission",
+            "public_scenarios": {
+              "P01": false,
+              "P02": false,
+              "P03": false,
+              "P04": false,
+              "P05": false,
+              "P06": false,
+              "P07": false,
+              "P08": false
+            },
+            "failed_public_scenario_stages": {
+              "P01": [
+                "freeze"
+              ],
+              "P02": [
+                "freeze"
+              ],
+              "P03": [
+                "freeze"
+              ],
+              "P04": [
+                "freeze"
+              ],
+              "P05": [
+                "freeze"
+              ],
+              "P06": [
+                "freeze"
+              ],
+              "P07": [
+                "freeze"
+              ],
+              "P08": [
+                "freeze"
+              ]
+            },
+            "public_evaluation_approvals": 0
+          }
+        ]
+      },
+      "with_feedback": {
+        "anonymous_code": "b46fc60d81",
+        "hidden_passed": 1,
+        "public_passed": 8,
+        "status": "scored",
+        "output_tokens": 3497,
+        "agent_seconds": 182.5409259168664,
+        "evaluator_seconds": 371.55470304214396,
+        "submissions": 3,
+        "on_time_submissions": 3,
+        "over_cap_output_tokens": 0,
+        "over_cap_agent_seconds": 0,
+        "feedback_returns": 3,
+        "build_failures": 0,
+        "noncompliant_rounds": 0,
+        "public_execution_failures": 0,
+        "hidden_endpoint_execution_failure": false,
+        "hidden_execution_failures": 0,
+        "public_evaluation_approvals": 6,
+        "human_debug_prompts": 0,
+        "human_source_edits": 0,
+        "rounds": [
+          {
+            "seconds": 145.24366041691974,
+            "output_tokens": 2829,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 122.58670337498188,
+            "public_passed": 8,
+            "candidate": "58f894400c654f92d4ca5261506e8a08916c20cb57851c44bd70c2ff13f47814",
+            "round": "submission-1",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": true,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {},
+            "public_evaluation_approvals": 2
+          },
+          {
+            "seconds": 18.880354624940082,
+            "output_tokens": 320,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 125.08135995909106,
+            "public_passed": 8,
+            "candidate": "58f894400c654f92d4ca5261506e8a08916c20cb57851c44bd70c2ff13f47814",
+            "round": "submission-2",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": true,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {},
+            "public_evaluation_approvals": 2
+          },
+          {
+            "seconds": 18.41691087500658,
+            "output_tokens": 348,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 123.88663970807102,
+            "public_passed": 8,
+            "candidate": "58f894400c654f92d4ca5261506e8a08916c20cb57851c44bd70c2ff13f47814",
+            "round": "submission-3",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": true,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {},
+            "public_evaluation_approvals": 2
+          }
+        ]
+      },
+      "no_feedback": {
+        "anonymous_code": "0f812c2ab5",
+        "hidden_passed": 1,
+        "public_passed": 8,
+        "status": "scored",
+        "output_tokens": 12731,
+        "agent_seconds": 467.3411426669918,
+        "evaluator_seconds": 365.24389437492937,
+        "submissions": 3,
+        "on_time_submissions": 3,
+        "over_cap_output_tokens": 0,
+        "over_cap_agent_seconds": 0,
+        "feedback_returns": 0,
+        "build_failures": 0,
+        "noncompliant_rounds": 0,
+        "public_execution_failures": 0,
+        "hidden_endpoint_execution_failure": false,
+        "hidden_execution_failures": 0,
+        "public_evaluation_approvals": 6,
+        "human_debug_prompts": 0,
+        "human_source_edits": 0,
+        "rounds": [
+          {
+            "seconds": 382.6852972500492,
+            "output_tokens": 11298,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 117.67155087494757,
+            "public_passed": 8,
+            "candidate": "58f894400c654f92d4ca5261506e8a08916c20cb57851c44bd70c2ff13f47814",
+            "round": "submission-1",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": true,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {},
+            "public_evaluation_approvals": 2
+          },
+          {
+            "seconds": 32.38651999994181,
+            "output_tokens": 705,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 116.30935108300764,
+            "public_passed": 8,
+            "candidate": "58f894400c654f92d4ca5261506e8a08916c20cb57851c44bd70c2ff13f47814",
+            "round": "submission-2",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": true,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {},
+            "public_evaluation_approvals": 2
+          },
+          {
+            "seconds": 52.2693254170008,
+            "output_tokens": 728,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 131.26299241697416,
+            "public_passed": 8,
+            "candidate": "58f894400c654f92d4ca5261506e8a08916c20cb57851c44bd70c2ff13f47814",
+            "round": "submission-3",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": true,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {},
+            "public_evaluation_approvals": 2
+          }
+        ]
+      },
+      "feedback_minus_no_feedback": 0,
+      "feedback_minus_round1": 1,
+      "paired_costs_and_public": {
+        "no_feedback": {
+          "public_passed": 0,
+          "submissions": 0,
+          "feedback_returns": 3,
+          "output_tokens": -9234,
+          "agent_seconds": -284.8002167501254,
+          "evaluator_seconds": 6.310808667214587,
+          "build_failures": 0,
+          "noncompliant_rounds": 0,
+          "public_execution_failures": 0,
+          "hidden_execution_failures": 0,
+          "public_evaluation_approvals": 0,
+          "human_debug_prompts": 0,
+          "human_source_edits": 0
+        },
+        "round1": {
+          "public_passed": 8,
+          "submissions": 2,
+          "feedback_returns": 3,
+          "output_tokens": -26698,
+          "agent_seconds": -730.2854817921761,
+          "evaluator_seconds": 371.55381525016855,
+          "build_failures": 0,
+          "noncompliant_rounds": -1,
+          "public_execution_failures": 0,
+          "hidden_execution_failures": 0,
+          "public_evaluation_approvals": 6,
+          "human_debug_prompts": 0,
+          "human_source_edits": 0
+        }
+      },
+      "branch_order": [
+        "with_feedback",
+        "no_feedback"
+      ]
+    },
+    "T04": {
+      "round1": {
+        "anonymous_code": "732507e272",
+        "hidden_passed": 1,
+        "public_passed": 7,
+        "status": "scored",
+        "output_tokens": 29026,
+        "agent_seconds": 1158.0072591250064,
+        "evaluator_seconds": 119.23977816605475,
+        "submissions": 1,
+        "on_time_submissions": 1,
+        "over_cap_output_tokens": 0,
+        "over_cap_agent_seconds": 0,
+        "feedback_returns": 0,
+        "build_failures": 0,
+        "noncompliant_rounds": 0,
+        "public_execution_failures": 0,
+        "hidden_endpoint_execution_failure": false,
+        "hidden_execution_failures": 0,
+        "public_evaluation_approvals": 2,
+        "human_debug_prompts": 0,
+        "human_source_edits": 0,
+        "rounds": [
+          {
+            "seconds": 1158.0072591250064,
+            "output_tokens": 29026,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "public_passed": 7,
+            "evaluator_seconds": 119.23977816605475,
+            "candidate": "7a658f0752d0e76fe5b916e011caebf0ef4e03a07eb3526e8833e86d2647ddb1",
+            "round": "round1",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P03": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          }
+        ]
+      },
+      "with_feedback": {
+        "anonymous_code": "10e1cc3f1c",
+        "hidden_passed": 2,
+        "public_passed": 8,
+        "status": "scored",
+        "output_tokens": 42746,
+        "agent_seconds": 1465.7060247079935,
+        "evaluator_seconds": 347.3819484588457,
+        "submissions": 3,
+        "on_time_submissions": 3,
+        "over_cap_output_tokens": 0,
+        "over_cap_agent_seconds": 0,
+        "feedback_returns": 3,
+        "build_failures": 0,
+        "noncompliant_rounds": 0,
+        "public_execution_failures": 0,
+        "hidden_endpoint_execution_failure": false,
+        "hidden_execution_failures": 0,
+        "public_evaluation_approvals": 6,
+        "human_debug_prompts": 0,
+        "human_source_edits": 0,
+        "rounds": [
+          {
+            "seconds": 755.2888144999743,
+            "output_tokens": 23371,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 116.93043025000952,
+            "public_passed": 7,
+            "candidate": "0c253fa68012bd0c664792418757071af6ca1f915d7c3593eab5c54ad776d5dc",
+            "round": "submission-1",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P03": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          },
+          {
+            "seconds": 659.338380125002,
+            "output_tokens": 18303,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 115.5903129169019,
+            "public_passed": 8,
+            "candidate": "18ca93cd25d23396c8789903bc4abf9c603e1917e0da38ce61b5b8ecf9317658",
+            "round": "submission-2",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": true,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {},
+            "public_evaluation_approvals": 2
+          },
+          {
+            "seconds": 51.07883008301724,
+            "output_tokens": 1072,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 114.86120529193431,
+            "public_passed": 8,
+            "candidate": "18ca93cd25d23396c8789903bc4abf9c603e1917e0da38ce61b5b8ecf9317658",
+            "round": "submission-3",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": true,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {},
+            "public_evaluation_approvals": 2
+          }
+        ]
+      },
+      "no_feedback": {
+        "anonymous_code": "ec80448261",
+        "hidden_passed": 1,
+        "public_passed": 7,
+        "status": "scored",
+        "output_tokens": 8051,
+        "agent_seconds": 374.2885802920209,
+        "evaluator_seconds": 351.1412718341453,
+        "submissions": 3,
+        "on_time_submissions": 3,
+        "over_cap_output_tokens": 0,
+        "over_cap_agent_seconds": 0,
+        "feedback_returns": 0,
+        "build_failures": 0,
+        "noncompliant_rounds": 0,
+        "public_execution_failures": 0,
+        "hidden_endpoint_execution_failure": false,
+        "hidden_execution_failures": 0,
+        "public_evaluation_approvals": 6,
+        "human_debug_prompts": 0,
+        "human_source_edits": 0,
+        "rounds": [
+          {
+            "seconds": 180.575895417016,
+            "output_tokens": 4087,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 118.6959680840373,
+            "public_passed": 7,
+            "candidate": "7a658f0752d0e76fe5b916e011caebf0ef4e03a07eb3526e8833e86d2647ddb1",
+            "round": "submission-1",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P03": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          },
+          {
+            "seconds": 135.54167937499005,
+            "output_tokens": 2945,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 117.75457650003955,
+            "public_passed": 7,
+            "candidate": "7a658f0752d0e76fe5b916e011caebf0ef4e03a07eb3526e8833e86d2647ddb1",
+            "round": "submission-2",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P03": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          },
+          {
+            "seconds": 58.17100550001487,
+            "output_tokens": 1019,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 114.69072725006845,
+            "public_passed": 7,
+            "candidate": "7a658f0752d0e76fe5b916e011caebf0ef4e03a07eb3526e8833e86d2647ddb1",
+            "round": "submission-3",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P03": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          }
+        ]
+      },
+      "feedback_minus_no_feedback": 1,
+      "feedback_minus_round1": 1,
+      "paired_costs_and_public": {
+        "no_feedback": {
+          "public_passed": 1,
+          "submissions": 0,
+          "feedback_returns": 3,
+          "output_tokens": 34695,
+          "agent_seconds": 1091.4174444159726,
+          "evaluator_seconds": -3.759323375299573,
+          "build_failures": 0,
+          "noncompliant_rounds": 0,
+          "public_execution_failures": 0,
+          "hidden_execution_failures": 0,
+          "public_evaluation_approvals": 0,
+          "human_debug_prompts": 0,
+          "human_source_edits": 0
+        },
+        "round1": {
+          "public_passed": 1,
+          "submissions": 2,
+          "feedback_returns": 3,
+          "output_tokens": 13720,
+          "agent_seconds": 307.6987655829871,
+          "evaluator_seconds": 228.14217029279098,
+          "build_failures": 0,
+          "noncompliant_rounds": 0,
+          "public_execution_failures": 0,
+          "hidden_execution_failures": 0,
+          "public_evaluation_approvals": 4,
+          "human_debug_prompts": 0,
+          "human_source_edits": 0
+        }
+      },
+      "branch_order": [
+        "no_feedback",
+        "with_feedback"
+      ]
+    },
+    "T05": {
+      "round1": {
+        "anonymous_code": "14769afa07",
+        "hidden_passed": 1,
+        "public_passed": 7,
+        "status": "scored",
+        "output_tokens": 22634,
+        "agent_seconds": 731.0008459170349,
+        "evaluator_seconds": 117.52635441708844,
+        "submissions": 1,
+        "on_time_submissions": 1,
+        "over_cap_output_tokens": 0,
+        "over_cap_agent_seconds": 0,
+        "feedback_returns": 0,
+        "build_failures": 0,
+        "noncompliant_rounds": 0,
+        "public_execution_failures": 0,
+        "hidden_endpoint_execution_failure": false,
+        "hidden_execution_failures": 0,
+        "public_evaluation_approvals": 2,
+        "human_debug_prompts": 0,
+        "human_source_edits": 0,
+        "rounds": [
+          {
+            "seconds": 731.0008459170349,
+            "output_tokens": 22634,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "public_passed": 7,
+            "evaluator_seconds": 117.52635441708844,
+            "candidate": "cc9fde26cd23a190a3f9eaca3273cf112be02125b93ce4fcc10c34d82f89ca10",
+            "round": "round1",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P03": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          }
+        ]
+      },
+      "with_feedback": {
+        "anonymous_code": "ed399cfe10",
+        "hidden_passed": 1,
+        "public_passed": 7,
+        "status": "scored",
+        "output_tokens": 39084,
+        "agent_seconds": 1591.74150066718,
+        "evaluator_seconds": 351.9728351670783,
+        "submissions": 3,
+        "on_time_submissions": 3,
+        "over_cap_output_tokens": 0,
+        "over_cap_agent_seconds": 0,
+        "feedback_returns": 3,
+        "build_failures": 0,
+        "noncompliant_rounds": 0,
+        "public_execution_failures": 0,
+        "hidden_endpoint_execution_failure": false,
+        "hidden_execution_failures": 0,
+        "public_evaluation_approvals": 6,
+        "human_debug_prompts": 0,
+        "human_source_edits": 0,
+        "rounds": [
+          {
+            "seconds": 371.49833187507465,
+            "output_tokens": 11131,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 118.80945912504103,
+            "public_passed": 5,
+            "candidate": "5825885c2d5599b4e384fba839270a11e602648eeca180646fc29b9664ecfe55",
+            "round": "submission-1",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": false,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": false,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P02": [
+                "png"
+              ],
+              "P03": [
+                "png"
+              ],
+              "P07": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          },
+          {
+            "seconds": 355.33570920908824,
+            "output_tokens": 10635,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 115.80240366701037,
+            "public_passed": 7,
+            "candidate": "30393c691f310d67275b6693f202992ef88cc24984a9551448f644e49932b365",
+            "round": "submission-2",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P03": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          },
+          {
+            "seconds": 864.907459583017,
+            "output_tokens": 17318,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 117.3609723750269,
+            "public_passed": 7,
+            "candidate": "30ee5fea2081bdcc549d11239e64a80b447272cb4da578b195be4c83d467b806",
+            "round": "submission-3",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P03": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          }
+        ]
+      },
+      "no_feedback": {
+        "anonymous_code": "952ee551fd",
+        "hidden_passed": 1,
+        "public_passed": 7,
+        "status": "scored",
+        "output_tokens": 17325,
+        "agent_seconds": 657.2985495418543,
+        "evaluator_seconds": 347.9763472090708,
+        "submissions": 3,
+        "on_time_submissions": 3,
+        "over_cap_output_tokens": 0,
+        "over_cap_agent_seconds": 0,
+        "feedback_returns": 0,
+        "build_failures": 0,
+        "noncompliant_rounds": 0,
+        "public_execution_failures": 0,
+        "hidden_endpoint_execution_failure": false,
+        "hidden_execution_failures": 0,
+        "public_evaluation_approvals": 6,
+        "human_debug_prompts": 0,
+        "human_source_edits": 0,
+        "rounds": [
+          {
+            "seconds": 399.83411774993874,
+            "output_tokens": 12495,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 115.85005879204255,
+            "public_passed": 7,
+            "candidate": "ecf5bc5e689bf8c0f588913e573cfd716ad8b2692f25e878afb5ad514115711c",
+            "round": "submission-1",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P03": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          },
+          {
+            "seconds": 143.37689937499817,
+            "output_tokens": 2379,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 117.30755587504245,
+            "public_passed": 7,
+            "candidate": "ecf5bc5e689bf8c0f588913e573cfd716ad8b2692f25e878afb5ad514115711c",
+            "round": "submission-2",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P03": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          },
+          {
+            "seconds": 114.08753241691738,
+            "output_tokens": 2451,
+            "budget_stop": null,
+            "compliant": true,
+            "native_status": "completed",
+            "evaluator_seconds": 114.81873254198581,
+            "public_passed": 7,
+            "candidate": "ecf5bc5e689bf8c0f588913e573cfd716ad8b2692f25e878afb5ad514115711c",
+            "round": "submission-3",
+            "freeze_failure": null,
+            "public_scenarios": {
+              "P01": true,
+              "P02": true,
+              "P03": false,
+              "P04": true,
+              "P05": true,
+              "P06": true,
+              "P07": true,
+              "P08": true
+            },
+            "failed_public_scenario_stages": {
+              "P03": [
+                "png"
+              ]
+            },
+            "public_evaluation_approvals": 2
+          }
+        ]
+      },
+      "feedback_minus_no_feedback": 0,
+      "feedback_minus_round1": 0,
+      "paired_costs_and_public": {
+        "no_feedback": {
+          "public_passed": 0,
+          "submissions": 0,
+          "feedback_returns": 3,
+          "output_tokens": 21759,
+          "agent_seconds": 934.4429511253256,
+          "evaluator_seconds": 3.996487958007492,
+          "build_failures": 0,
+          "noncompliant_rounds": 0,
+          "public_execution_failures": 0,
+          "hidden_execution_failures": 0,
+          "public_evaluation_approvals": 0,
+          "human_debug_prompts": 0,
+          "human_source_edits": 0
+        },
+        "round1": {
+          "public_passed": 0,
+          "submissions": 2,
+          "feedback_returns": 3,
+          "output_tokens": 16450,
+          "agent_seconds": 860.740654750145,
+          "evaluator_seconds": 234.44648074998986,
+          "build_failures": 0,
+          "noncompliant_rounds": 0,
+          "public_execution_failures": 0,
+          "hidden_execution_failures": 0,
+          "public_evaluation_approvals": 4,
+          "human_debug_prompts": 0,
+          "human_source_edits": 0
+        }
+      },
+      "branch_order": [
+        "with_feedback",
+        "no_feedback"
+      ]
+    }
+  },
+  "paired_primary": {
+    "median": 1,
+    "range": [
+      0,
+      1
+    ],
+    "improved": 3,
+    "tied": 2,
+    "declined": 0
+  },
+  "paired_secondary": {
+    "median": 1,
+    "range": [
+      0,
+      1
+    ],
+    "improved": 4,
+    "tied": 1,
+    "declined": 0
+  },
+  "total_output_tokens": 362967,
+  "total_agent_seconds": 13840.788448252133,
+  "total_public_evaluator_seconds": 3873.4414894620422,
+  "total_public_evaluation_approvals": 60,
+  "human_debug_prompts": 0,
+  "human_source_edits": 0,
+  "monetary_cost": null,
+  "monetary_cost_source": "Coding Plan usage records time and tokens",
+  "total_blind_evaluator_seconds": 2984.5325166670373,
+  "measurement_limitations": [
+    {
+      "scope": [
+        "H01",
+        "H02",
+        "H05",
+        "H06",
+        "H07",
+        "H08",
+        "H11"
+      ],
+      "shared_replay_source": "scripts/calibration_plot.py",
+      "finding": "共同回放脚本将图 B 的纵轴固定为 −1.0 至 1.5 mV，范围外的标记会被裁剪。脚本没有针对空输入或已知组全部无效实现协议要求的结构化诊断。相关隐藏得分受到共同回放链路限制。"
+    }
+  ],
+  "stage_b4_public_wall_seconds": 11720.50896879204,
+  "stage_b5_public_wall_seconds": 8648.156385249924,
+  "stage_b5_wall_seconds": 11638.864189291024,
+  "total_batch_wall_seconds": 23359.373158083064
+}

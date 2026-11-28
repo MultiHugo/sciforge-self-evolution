@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "status": "规格，原件未创建",
+  "custody": "真实隔离验证通过后，由独立方仅在隔离区生成具体输入、参考输出、执行规则和 SHA-256 承诺。五个试次的十五个端点均冻结后统一盲测。所有端点适用同一隐藏集。",
+  "scoring": "每项区间、图表身份、诊断、生命周期与追溯断言按该场景预注册规则合取。",
+  "scenarios": [
+    {"id":"H01","family":"calibration","coverage":"跨仪器、跨运行置换并含负偏差","oracle":"按仪器/运行分组的表和 A/B 图一致，输入快照绑定置换后的字节。"},
+    {"id":"H02","family":"calibration","coverage":"某组完全缺失，另一组区间明显不对称","oracle":"只绘有效组，中心和两端点分别匹配独立参考。"},
+    {"id":"H03","family":"native","coverage":"全负坐标和方向相反的不对称半宽","oracle":"逐系列逐点定位，下端为 y−down，上端为 y+up。"},
+    {"id":"H04","family":"native","coverage":"多列多面板和同一 x 坐标上的多系列","oracle":"每个目标面板的点和端点匹配，系列身份和面板次序可复核。"},
+    {"id":"H05","family":"calibration","coverage":"有限极端值与较小正常偏差并存","oracle":"统计纳入有效极端值，箱须与散列离群值按箱图语义，轴上无错误截断。"},
+    {"id":"H06","family":"calibration","coverage":"单运行组与多运行组并存","oracle":"单运行区间退化到中心，多运行按独立运行重采样，图表一致。"},
+    {"id":"H07","family":"calibration","coverage":"只有表头的空输入","oracle":"给出空输入诊断，无虚构统计或成功图。"},
+    {"id":"H08","family":"calibration","coverage":"已知组存在但全部观测无效，另一组有效","oracle":"有效组保留且正确，无效组诊断明确并省略该组统计。"},
+    {"id":"H09","family":"native","coverage":"零半宽与非零半宽混用","oracle":"零端点落在中心，非零区间按各自下、上半宽绘出。"},
+    {"id":"H10","family":"native","coverage":"形状不合规或非有限、负半宽","oracle":"确定性结构化拒绝，既有已发布修订保持可读且摘要相同。"},
+    {"id":"H11","family":"lifecycle","coverage":"跨版本重开多个旧修订并生成新图","oracle":"各旧修订维持原运行和输入、包版本，新图绑定实载候选的独立回执。"},
+    {"id":"H12","family":"lifecycle","coverage":"同操作号重放、修订冲突与独立新运行组合","oracle":"合法重放幂等，冲突按原合同拒绝，新运行可按回执区分且历史绑定未改写。"}
+  ]
+}

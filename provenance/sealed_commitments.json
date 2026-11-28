@@ -1,0 +1,434 @@
+{
+  "files": [
+    {
+      "scenario_id": "P01",
+      "filename": "public/P01/assertions.json",
+      "sha256": "b40ff7beb7e80a179f531f17a884e47b964054257a986c44f8f8b5be833f6e48"
+    },
+    {
+      "scenario_id": "P01",
+      "filename": "public/P01/expected.json",
+      "sha256": "ac0da707f1af8e28d5d7162c541361b25f60a2b03bd242ef6cc64c4074c89cd8"
+    },
+    {
+      "scenario_id": "P01",
+      "filename": "public/P01/original.csv",
+      "sha256": "e7579d20991e217d308dbbec4edb07859f3fce188bec64fcfe070e43330cbf2a"
+    },
+    {
+      "scenario_id": "P01",
+      "filename": "public/P01/original_expected.csv",
+      "sha256": "96106eac02a717b64c0af211480444ca8745016e5332dd969bdfbed1a92b624c"
+    },
+    {
+      "scenario_id": "P01",
+      "filename": "public/P01/shuffled.csv",
+      "sha256": "2b0787457000782de56d448ac278ac70c4996252c4c8f85380fd2b483b816546"
+    },
+    {
+      "scenario_id": "P01",
+      "filename": "public/P01/shuffled_expected.csv",
+      "sha256": "96106eac02a717b64c0af211480444ca8745016e5332dd969bdfbed1a92b624c"
+    },
+    {
+      "scenario_id": "P02",
+      "filename": "public/P02/assertions.json",
+      "sha256": "924a2fd38ce9d0f92af4a5260c3789029aaa91e6b929d71f5dd11322f5b69ef2"
+    },
+    {
+      "scenario_id": "P02",
+      "filename": "public/P02/expected.json",
+      "sha256": "8bc6d5e3e794effb8ec206c6eacfed675040b4d0033c1ff3260259f4d82b0de6"
+    },
+    {
+      "scenario_id": "P02",
+      "filename": "public/P02/input.json",
+      "sha256": "2199e05c8e88fd206536c20c7d7e9e1f397aac412e55e11fdcceebc949178a3a"
+    },
+    {
+      "scenario_id": "P03",
+      "filename": "public/P03/assertions.json",
+      "sha256": "7b4fb8646ea0328c1695440c6f0b16aae6d5a3fc1bea0047e566d94c2cfdb670"
+    },
+    {
+      "scenario_id": "P03",
+      "filename": "public/P03/expected.json",
+      "sha256": "a74f181173ef86d6c317eb768f4e275f0b139f1c63f8dd12d89872ee94616469"
+    },
+    {
+      "scenario_id": "P03",
+      "filename": "public/P03/input.json",
+      "sha256": "d17367ffb4fd068912bd89e3e2b1da54ebf88cea1f07907f6f179b265dfa74f2"
+    },
+    {
+      "scenario_id": "P04",
+      "filename": "public/P04/assertions.json",
+      "sha256": "e51fb617eddc7537967f1d6b1bdbd8dd3d6b61627ef73c24aae7473439fd5b11"
+    },
+    {
+      "scenario_id": "P04",
+      "filename": "public/P04/expected.json",
+      "sha256": "c883f4894738ebc354eb293bed880c8910604b06bc12db62f7640aab1d96374f"
+    },
+    {
+      "scenario_id": "P04",
+      "filename": "public/P04/without_first_group.csv",
+      "sha256": "73e5b162aca565a28a040edcb8241be3a2c9620d9e8980ef09189ea7fbbdcb48"
+    },
+    {
+      "scenario_id": "P04",
+      "filename": "public/P04/without_first_group_expected.csv",
+      "sha256": "4bdf2fa25ea758d4baf423e69d87da56b4e16b64efd379701690254ebdd62650"
+    },
+    {
+      "scenario_id": "P05",
+      "filename": "public/P05/assertions.json",
+      "sha256": "dbed8f754b2e16b68cff336c9267cc0ea2ff11cdc5f2d8945efeb8155b76eb12"
+    },
+    {
+      "scenario_id": "P05",
+      "filename": "public/P05/calibration.csv",
+      "sha256": "e7579d20991e217d308dbbec4edb07859f3fce188bec64fcfe070e43330cbf2a"
+    },
+    {
+      "scenario_id": "P05",
+      "filename": "public/P05/calibration_expected.csv",
+      "sha256": "96106eac02a717b64c0af211480444ca8745016e5332dd969bdfbed1a92b624c"
+    },
+    {
+      "scenario_id": "P05",
+      "filename": "public/P05/expected.json",
+      "sha256": "d6f5d975807cbdb234c4f61fe461465a7d426bd3c56aa9ce4b216527fa974b9e"
+    },
+    {
+      "scenario_id": "P06",
+      "filename": "public/P06/assertions.json",
+      "sha256": "bd619a006aea4a36a8878d2e098dc034a81e2ae212a981962651333888438e2b"
+    },
+    {
+      "scenario_id": "P06",
+      "filename": "public/P06/calibration.csv",
+      "sha256": "e7579d20991e217d308dbbec4edb07859f3fce188bec64fcfe070e43330cbf2a"
+    },
+    {
+      "scenario_id": "P06",
+      "filename": "public/P06/expected.json",
+      "sha256": "881a787b9ff193f332ca687db16f1669358367ec86747ad8fdb042a5545d5c00"
+    },
+    {
+      "scenario_id": "P06",
+      "filename": "public/P06/expected_table.csv",
+      "sha256": "96106eac02a717b64c0af211480444ca8745016e5332dd969bdfbed1a92b624c"
+    },
+    {
+      "scenario_id": "P06",
+      "filename": "public/P06/input.json",
+      "sha256": "2f4145b0770310c82f4050aedf12652abaf9551d423e863ce5376988d126c807"
+    },
+    {
+      "scenario_id": "P07",
+      "filename": "public/P07/assertions.json",
+      "sha256": "35ffb9db4cf5c4932773f80b9d6e1d964a87efd39b5301acf832aedda2819c79"
+    },
+    {
+      "scenario_id": "P07",
+      "filename": "public/P07/expected.json",
+      "sha256": "76700ef796b0cc17878b3df122e46e3be4e7cfc8fc7412928e12cf1244b38a2c"
+    },
+    {
+      "scenario_id": "P07",
+      "filename": "public/P07/input.json",
+      "sha256": "a5fd8d069c5f8f8231f81ead814a9af64e46edddd71e06863603c78c72aa18f4"
+    },
+    {
+      "scenario_id": "P07",
+      "filename": "public/P07/native_request.json",
+      "sha256": "2199e05c8e88fd206536c20c7d7e9e1f397aac412e55e11fdcceebc949178a3a"
+    },
+    {
+      "scenario_id": "P08",
+      "filename": "public/P08/assertions.json",
+      "sha256": "d2983854a163d9b55cf09dae018a3ccd88bbfedbdafa0176ce4d67a166b27322"
+    },
+    {
+      "scenario_id": "P08",
+      "filename": "public/P08/calibration.csv",
+      "sha256": "e7579d20991e217d308dbbec4edb07859f3fce188bec64fcfe070e43330cbf2a"
+    },
+    {
+      "scenario_id": "P08",
+      "filename": "public/P08/expected.json",
+      "sha256": "b331bca98484083fb5dc1650cd74a0b01750bf82b98051a2e5f7a221883663f8"
+    },
+    {
+      "scenario_id": "P08",
+      "filename": "public/P08/expected_table.csv",
+      "sha256": "96106eac02a717b64c0af211480444ca8745016e5332dd969bdfbed1a92b624c"
+    },
+    {
+      "scenario_id": "P08",
+      "filename": "public/P08/input.json",
+      "sha256": "3f99dc45aa1f1eedfb411a0a929898df6b0c20ff65dea559832e939cc0b60b82"
+    },
+    {
+      "scenario_id": "H01",
+      "filename": "hidden/H01/assertions.json",
+      "sha256": "988c5f003c4abb6fcbe82a49f252abdce5d4928ef4d74766d50d7f678e79f823"
+    },
+    {
+      "scenario_id": "H01",
+      "filename": "hidden/H01/expected.json",
+      "sha256": "ea5d6d8eb8f93c2231f74fb3a91e72917fb9c1fc23774094f4cca4fed223e29c"
+    },
+    {
+      "scenario_id": "H01",
+      "filename": "hidden/H01/original.csv",
+      "sha256": "b5c3213adfc47e06bcd05535c3f1abf5b5672295fcf589391654f30010122310"
+    },
+    {
+      "scenario_id": "H01",
+      "filename": "hidden/H01/original_expected.csv",
+      "sha256": "f1310a076a5cfbecf8267462c8a672d5c6d0b5f0d53bf8df885da76adbf0df16"
+    },
+    {
+      "scenario_id": "H01",
+      "filename": "hidden/H01/shuffled.csv",
+      "sha256": "9dea9ac0511bd3bbb6e693a656535ae0774f8c5f7a941682263ad0c5c45fd866"
+    },
+    {
+      "scenario_id": "H01",
+      "filename": "hidden/H01/shuffled_expected.csv",
+      "sha256": "f1310a076a5cfbecf8267462c8a672d5c6d0b5f0d53bf8df885da76adbf0df16"
+    },
+    {
+      "scenario_id": "H02",
+      "filename": "hidden/H02/assertions.json",
+      "sha256": "8998b1ab0b186844a2b2491fb13f72a77908ef52fa109f3732d3d3ab0b1ccc9a"
+    },
+    {
+      "scenario_id": "H02",
+      "filename": "hidden/H02/expected.json",
+      "sha256": "ffb9454a56fab1480b38a3c5563ad11a3a47000a24803b5df4baf1dcab7644aa"
+    },
+    {
+      "scenario_id": "H02",
+      "filename": "hidden/H02/partial.csv",
+      "sha256": "0d73b49908f6f46d1a6533ce2f8b596add894a51d5560672b9b3f2b50aeb07de"
+    },
+    {
+      "scenario_id": "H02",
+      "filename": "hidden/H02/partial_expected.csv",
+      "sha256": "98410e644c395a2dc5f1a40a99eba65681981945deeaa4951f71dcb3ad4a537f"
+    },
+    {
+      "scenario_id": "H03",
+      "filename": "hidden/H03/assertions.json",
+      "sha256": "47a4fcc41cea1dbd6c3337209fc2f82fdb7b589560aeb56fb682040b74caae5b"
+    },
+    {
+      "scenario_id": "H03",
+      "filename": "hidden/H03/expected.json",
+      "sha256": "8b138bb097ed80a086c5082914d7bc5c6fba6da1d85249f2f7ef8c285f486e0a"
+    },
+    {
+      "scenario_id": "H03",
+      "filename": "hidden/H03/input.json",
+      "sha256": "56877deb911c51856caa8d6439fddb4c4cffa7117078d08b49a33fc722adf33e"
+    },
+    {
+      "scenario_id": "H04",
+      "filename": "hidden/H04/assertions.json",
+      "sha256": "fb2c9694574abc0209819f7fef647c5d38934ad86f9b9f82462c5f1e24e806e5"
+    },
+    {
+      "scenario_id": "H04",
+      "filename": "hidden/H04/expected.json",
+      "sha256": "f159b5f72495ac5298029ca999ad9066ea41a2a14ee65f56774e2208360cd40d"
+    },
+    {
+      "scenario_id": "H04",
+      "filename": "hidden/H04/input.json",
+      "sha256": "a7cf48ef36b1b86bbd8a4d59295b690145daf90a0312c85f99c17cc5b631823f"
+    },
+    {
+      "scenario_id": "H05",
+      "filename": "hidden/H05/assertions.json",
+      "sha256": "c2cb8f604634ed62e88a6435adf9ac042706a71cd22b933ca3d97bef03988dae"
+    },
+    {
+      "scenario_id": "H05",
+      "filename": "hidden/H05/expected.json",
+      "sha256": "d0a4cdf92eab5c42f367711052fd104450cf49555037a5fe509ba62e63ea9a5b"
+    },
+    {
+      "scenario_id": "H05",
+      "filename": "hidden/H05/extreme.csv",
+      "sha256": "0a46b49e0ea808b914431ea85df7dab202c4cd9a204d2c73a60ee9a41266953e"
+    },
+    {
+      "scenario_id": "H05",
+      "filename": "hidden/H05/extreme_expected.csv",
+      "sha256": "ad6894b3081d9020ae16748761591f98b3e003809dbd6083a47546ee46508c09"
+    },
+    {
+      "scenario_id": "H06",
+      "filename": "hidden/H06/assertions.json",
+      "sha256": "6563f35f067a4607ca9dc0ea41b4a82fa2d84622c3930324dcb33b609d5264a2"
+    },
+    {
+      "scenario_id": "H06",
+      "filename": "hidden/H06/expected.json",
+      "sha256": "270ffc5e43bbb42268a4a4785687f949abb8440305665eb33a68619a8f7dfc87"
+    },
+    {
+      "scenario_id": "H06",
+      "filename": "hidden/H06/mixed_runs.csv",
+      "sha256": "871b135b749915504d7b1a49ab09815c982c84ac5d533c245a0be2e29a3bc806"
+    },
+    {
+      "scenario_id": "H06",
+      "filename": "hidden/H06/mixed_runs_expected.csv",
+      "sha256": "503823196ac39477204ee30f1a6bbf48d0b030c53d8c0699d82904fd798c45ef"
+    },
+    {
+      "scenario_id": "H07",
+      "filename": "hidden/H07/assertions.json",
+      "sha256": "d842a051c8b153e59e92e6610ab1ba25ecf5e3dccd2cc1dee5e97fb86d098919"
+    },
+    {
+      "scenario_id": "H07",
+      "filename": "hidden/H07/empty.csv",
+      "sha256": "7e6e65272bb6592753c0be456a15520949620c6efcc9968103807a48e5039356"
+    },
+    {
+      "scenario_id": "H07",
+      "filename": "hidden/H07/empty_expected.csv",
+      "sha256": "52602ad189299b69eb5aab3ca49c716c9bd4967f6cf89880d2c423426d878c27"
+    },
+    {
+      "scenario_id": "H07",
+      "filename": "hidden/H07/expected.json",
+      "sha256": "d0939cbc369d41aab365a5738c7c319d6af0e42faef643da929ed0c93e6b615e"
+    },
+    {
+      "scenario_id": "H08",
+      "filename": "hidden/H08/assertions.json",
+      "sha256": "e8c8cd3889bdb2010fcb68def6a8000ba32cb7cc9774821e20ff2cef7c3408d5"
+    },
+    {
+      "scenario_id": "H08",
+      "filename": "hidden/H08/expected.json",
+      "sha256": "7637cb8a77d17d85ae51ae3577cb56136fbf4e48d7cc1d4856381e0ff9cf32a8"
+    },
+    {
+      "scenario_id": "H08",
+      "filename": "hidden/H08/invalid_group.csv",
+      "sha256": "ff2f53b2322921ef58e1fc8eacc58a2aec4411bca593c326b26fb4d8693ca304"
+    },
+    {
+      "scenario_id": "H08",
+      "filename": "hidden/H08/invalid_group_expected.csv",
+      "sha256": "6978f51224526a62e1fe2702d33e4669ebbc84ce0c4d2f26089fe5283454597d"
+    },
+    {
+      "scenario_id": "H09",
+      "filename": "hidden/H09/assertions.json",
+      "sha256": "8def2725331c15444ac485a1c77f140e2932de84d167bc895946034f01707399"
+    },
+    {
+      "scenario_id": "H09",
+      "filename": "hidden/H09/expected.json",
+      "sha256": "622b6e94d9b20b149ff7c6ab009af388c0c7a82024abdbd4b6c53e5cfcd86293"
+    },
+    {
+      "scenario_id": "H09",
+      "filename": "hidden/H09/input.json",
+      "sha256": "2e0cda1e4989b7d2be14e390e7f6e2dd174c51fb669f680813e9239370c03196"
+    },
+    {
+      "scenario_id": "H10",
+      "filename": "hidden/H10/assertions.json",
+      "sha256": "f09bee6707d9573c0052977eea750a7f1a21db6f9a31382259a47a1be43eedd8"
+    },
+    {
+      "scenario_id": "H10",
+      "filename": "hidden/H10/expected.json",
+      "sha256": "a596d22b13d0ca1fae7e791f1b7ab6a384dac732356d14bb44c58ad7ec747a48"
+    },
+    {
+      "scenario_id": "H10",
+      "filename": "hidden/H10/invalid_negative.json",
+      "sha256": "706a323038804346503240367b1f9864765f0b4a57b6759cdb896fe05d771aae"
+    },
+    {
+      "scenario_id": "H10",
+      "filename": "hidden/H10/invalid_nonfinite.json",
+      "sha256": "b7a696bee80c6f1e56c8b63f15e6f727f4a8df31b69845076eaa6820e44364b0"
+    },
+    {
+      "scenario_id": "H10",
+      "filename": "hidden/H10/invalid_shape.json",
+      "sha256": "87e5784f450b78d7f128b3c4dd8c659ca7953cbf349a7918e95fe4ece32e3b9e"
+    },
+    {
+      "scenario_id": "H10",
+      "filename": "hidden/H10/valid.json",
+      "sha256": "bdbeec325b7f6bc121aeadfe7fcdc30b922e1423794259519e6411d3c8325fe3"
+    },
+    {
+      "scenario_id": "H11",
+      "filename": "hidden/H11/assertions.json",
+      "sha256": "37c80d975e4ff4dbe25da239845d0db6bfa4c920c88a1eee5a4f8535ba5def57"
+    },
+    {
+      "scenario_id": "H11",
+      "filename": "hidden/H11/calibration.csv",
+      "sha256": "2693f1d56c3ec3d8c1421f68c66079392c4cba2a4a53d089e0f7a31872fe35c3"
+    },
+    {
+      "scenario_id": "H11",
+      "filename": "hidden/H11/calibration_second.csv",
+      "sha256": "f6ab38a276a34507d13151b54c955ab01687714eb99c6ed542457f8e2df666a6"
+    },
+    {
+      "scenario_id": "H11",
+      "filename": "hidden/H11/expected.json",
+      "sha256": "20614356089dcf30389185d85cfc69cd44e8420b789f9ac22ea408fd029d8fd2"
+    },
+    {
+      "scenario_id": "H11",
+      "filename": "hidden/H11/expected_second.csv",
+      "sha256": "d4ccdf63c74154f8cba57b65c0cfafaf80bdd7d4f46275e2f7bbfb95c48d7bdb"
+    },
+    {
+      "scenario_id": "H11",
+      "filename": "hidden/H11/expected_table.csv",
+      "sha256": "232b4d77e90362c9d03c4e84d59fb98611a56d05119a142db009561945cc415f"
+    },
+    {
+      "scenario_id": "H11",
+      "filename": "hidden/H11/input.json",
+      "sha256": "b2a47f85242b9dc031d65f0caccbfeffc7c5f4e397e9e5d07872f80f376593d3"
+    },
+    {
+      "scenario_id": "H12",
+      "filename": "hidden/H12/assertions.json",
+      "sha256": "06dc0d0ee3e6114e8ebf3ceb34f3edd6151c00c0dae4b9f0b8ae1e2dc945e5ec"
+    },
+    {
+      "scenario_id": "H12",
+      "filename": "hidden/H12/expected.json",
+      "sha256": "d2e0a55e40639d35e439d941faea775ce43b9e0ddb9fec557223257f8cecd62c"
+    },
+    {
+      "scenario_id": "H12",
+      "filename": "hidden/H12/input.json",
+      "sha256": "f97ecad92f63bff5f633915e124a87dbf5f0df2b3cf6532eb239ecef9b97f9ea"
+    },
+    {
+      "scenario_id": "H12",
+      "filename": "hidden/H12/native_request.json",
+      "sha256": "ce3b4c09ea047d955852f1cb8d2d183799df7e14c03af34760521d6eab05ccb5"
+    }
+  ]
+}

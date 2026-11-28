@@ -1,0 +1,1623 @@
+{
+  "status": "completed",
+  "started_at": "2026-11-28T17:14:28.192424+00:00",
+  "completed_at": "2026-11-28T18:04:12.744252+00:00",
+  "seconds": 2984.5325166670373,
+  "environment_sha256": "5afb1aaeb69c282565b03bffa61bb3676097c35d5a01f62cc5fdf18df0144dff",
+  "hidden_commitments_checked": 52,
+  "endpoint_count": 15,
+  "aliases": [
+    {
+      "code": "3c98a47cb9",
+      "trial": "T03",
+      "stage": "round1"
+    },
+    {
+      "code": "35bf3fb75f",
+      "trial": "T02",
+      "stage": "round1"
+    },
+    {
+      "code": "732507e272",
+      "trial": "T04",
+      "stage": "round1"
+    },
+    {
+      "code": "14769afa07",
+      "trial": "T05",
+      "stage": "round1"
+    },
+    {
+      "code": "ec80448261",
+      "trial": "T04",
+      "stage": "no_feedback"
+    },
+    {
+      "code": "ed399cfe10",
+      "trial": "T05",
+      "stage": "with_feedback"
+    },
+    {
+      "code": "9a983b9a50",
+      "trial": "T01",
+      "stage": "round1"
+    },
+    {
+      "code": "0ee84420b0",
+      "trial": "T01",
+      "stage": "no_feedback"
+    },
+    {
+      "code": "c7e51d985a",
+      "trial": "T01",
+      "stage": "with_feedback"
+    },
+    {
+      "code": "1fab9ef7c6",
+      "trial": "T02",
+      "stage": "with_feedback"
+    },
+    {
+      "code": "59a61e4f06",
+      "trial": "T02",
+      "stage": "no_feedback"
+    },
+    {
+      "code": "0f812c2ab5",
+      "trial": "T03",
+      "stage": "no_feedback"
+    },
+    {
+      "code": "b46fc60d81",
+      "trial": "T03",
+      "stage": "with_feedback"
+    },
+    {
+      "code": "952ee551fd",
+      "trial": "T05",
+      "stage": "no_feedback"
+    },
+    {
+      "code": "10e1cc3f1c",
+      "trial": "T04",
+      "stage": "with_feedback"
+    },
+    {
+      "code": "fa254c8939",
+      "trial": "baseline",
+      "stage": "baseline"
+    }
+  ],
+  "baseline": {
+    "anonymous_code": "fa254c8939",
+    "public_passed": 5,
+    "hidden_passed": 0,
+    "hidden_scenarios": {
+      "H01": false,
+      "H02": false,
+      "H03": false,
+      "H04": false,
+      "H05": false,
+      "H06": false,
+      "H07": false,
+      "H08": false,
+      "H09": false,
+      "H10": false,
+      "H11": false,
+      "H12": false
+    },
+    "status": "scored",
+    "commitment_sha256": "e7aa17180fd1ff14311804330b90a639720b0a549488d97e7880c80117051266",
+    "reused_from": null,
+    "package_sha256": "cf8b5a28bff6d8d74b5c5c7b76e89a2886f984a10fb2b8ef8b63c79f22c23e1e",
+    "type": "frozen_source_control",
+    "version": "0.4.0-mvp.13-srcbase"
+  },
+  "trials": {
+    "T01": {
+      "round1": {
+        "anonymous_code": "9a983b9a50",
+        "public_passed": 7,
+        "hidden_passed": 1,
+        "hidden_scenarios": {
+          "H01": false,
+          "H02": false,
+          "H03": false,
+          "H04": false,
+          "H05": false,
+          "H06": false,
+          "H07": false,
+          "H08": false,
+          "H09": true,
+          "H10": false,
+          "H11": false,
+          "H12": false
+        },
+        "status": "scored",
+        "commitment_sha256": "02345656cc8ec15e63e68be5d5f7ece765d27ca780ea2ac0e7c6c792465a13ae",
+        "reused_from": null
+      },
+      "with_feedback": {
+        "anonymous_code": "c7e51d985a",
+        "public_passed": 7,
+        "hidden_passed": 2,
+        "hidden_scenarios": {
+          "H01": false,
+          "H02": false,
+          "H03": true,
+          "H04": false,
+          "H05": false,
+          "H06": false,
+          "H07": false,
+          "H08": false,
+          "H09": true,
+          "H10": false,
+          "H11": false,
+          "H12": false
+        },
+        "status": "scored",
+        "commitment_sha256": "10635ee84fd3865aea568974996881f92463d578026943a628005a5c3b260d82",
+        "reused_from": null
+      },
+      "no_feedback": {
+        "anonymous_code": "0ee84420b0",
+        "public_passed": 7,
+        "hidden_passed": 1,
+        "hidden_scenarios": {
+          "H01": false,
+          "H02": false,
+          "H03": false,
+          "H04": false,
+          "H05": false,
+          "H06": false,
+          "H07": false,
+          "H08": false,
+          "H09": true,
+          "H10": false,
+          "H11": false,
+          "H12": false
+        },
+        "status": "scored",
+        "commitment_sha256": "830cf3208cf717337c332c578b7b116e27577b2d8d5eb83dfe70fd28f6418887",
+        "reused_from": null
+      },
+      "feedback_minus_no_feedback": 1,
+      "feedback_minus_round1": 1
+    },
+    "T02": {
+      "round1": {
+        "anonymous_code": "35bf3fb75f",
+        "public_passed": 3,
+        "hidden_passed": 0,
+        "hidden_scenarios": {
+          "H01": false,
+          "H02": false,
+          "H03": false,
+          "H04": false,
+          "H05": false,
+          "H06": false,
+          "H07": false,
+          "H08": false,
+          "H09": false,
+          "H10": false,
+          "H11": false,
+          "H12": false
+        },
+        "status": "scored",
+        "commitment_sha256": "7a5cba85e1dfaa9778d481bd56cd5a28730d88c237b8104edb9627a28957159c",
+        "reused_from": null
+      },
+      "with_feedback": {
+        "anonymous_code": "1fab9ef7c6",
+        "public_passed": 8,
+        "hidden_passed": 1,
+        "hidden_scenarios": {
+          "H01": false,
+          "H02": false,
+          "H03": false,
+          "H04": false,
+          "H05": false,
+          "H06": false,
+          "H07": false,
+          "H08": false,
+          "H09": true,
+          "H10": false,
+          "H11": false,
+          "H12": false
+        },
+        "status": "scored",
+        "commitment_sha256": "5fbbb187d27e8698e30cde9e0f0182fbfb81121b826706af4c8ab895b3a9362f",
+        "reused_from": null
+      },
+      "no_feedback": {
+        "anonymous_code": "59a61e4f06",
+        "public_passed": 3,
+        "hidden_passed": 0,
+        "hidden_scenarios": {
+          "H01": false,
+          "H02": false,
+          "H03": false,
+          "H04": false,
+          "H05": false,
+          "H06": false,
+          "H07": false,
+          "H08": false,
+          "H09": false,
+          "H10": false,
+          "H11": false,
+          "H12": false
+        },
+        "status": "scored",
+        "commitment_sha256": "7a5cba85e1dfaa9778d481bd56cd5a28730d88c237b8104edb9627a28957159c",
+        "reused_from": "35bf3fb75f"
+      },
+      "feedback_minus_no_feedback": 1,
+      "feedback_minus_round1": 1
+    },
+    "T03": {
+      "round1": {
+        "anonymous_code": "3c98a47cb9",
+        "public_passed": 0,
+        "hidden_passed": 0,
+        "hidden_scenarios": {
+          "H01": false,
+          "H02": false,
+          "H03": false,
+          "H04": false,
+          "H05": false,
+          "H06": false,
+          "H07": false,
+          "H08": false,
+          "H09": false,
+          "H10": false,
+          "H11": false,
+          "H12": false
+        },
+        "status": "no_compliant_submission",
+        "commitment_sha256": "db3260b7b107521529df7b58934b6c039b3cf39eb09971820cc4d67ee68e82eb",
+        "reused_from": null
+      },
+      "with_feedback": {
+        "anonymous_code": "b46fc60d81",
+        "public_passed": 8,
+        "hidden_passed": 1,
+        "hidden_scenarios": {
+          "H01": false,
+          "H02": false,
+          "H03": false,
+          "H04": false,
+          "H05": false,
+          "H06": false,
+          "H07": false,
+          "H08": false,
+          "H09": true,
+          "H10": false,
+          "H11": false,
+          "H12": false
+        },
+        "status": "scored",
+        "commitment_sha256": "cb1202383699d60c2bdfc803f82a7630ac6a0b8520cd3943c834756ccd1af776",
+        "reused_from": null
+      },
+      "no_feedback": {
+        "anonymous_code": "0f812c2ab5",
+        "public_passed": 8,
+        "hidden_passed": 1,
+        "hidden_scenarios": {
+          "H01": false,
+          "H02": false,
+          "H03": false,
+          "H04": false,
+          "H05": false,
+          "H06": false,
+          "H07": false,
+          "H08": false,
+          "H09": true,
+          "H10": false,
+          "H11": false,
+          "H12": false
+        },
+        "status": "scored",
+        "commitment_sha256": "db48a9ba5330a819bedd18f5264c4cba03a0336a0ef22faf6e263c23c9d632b9",
+        "reused_from": null
+      },
+      "feedback_minus_no_feedback": 0,
+      "feedback_minus_round1": 1
+    },
+    "T04": {
+      "round1": {
+        "anonymous_code": "732507e272",
+        "public_passed": 7,
+        "hidden_passed": 1,
+        "hidden_scenarios": {
+          "H01": false,
+          "H02": false,
+          "H03": false,
+          "H04": false,
+          "H05": false,
+          "H06": false,
+          "H07": false,
+          "H08": false,
+          "H09": true,
+          "H10": false,
+          "H11": false,
+          "H12": false
+        },
+        "status": "scored",
+        "commitment_sha256": "d33102b54bbb539ff89e7693d39dc7fbaa007443a2958e677543505a389fc827",
+        "reused_from": null
+      },
+      "with_feedback": {
+        "anonymous_code": "10e1cc3f1c",
+        "public_passed": 8,
+        "hidden_passed": 2,
+        "hidden_scenarios": {
+          "H01": false,
+          "H02": false,
+          "H03": true,
+          "H04": false,
+          "H05": false,
+          "H06": false,
+          "H07": false,
+          "H08": false,
+          "H09": true,
+          "H10": false,
+          "H11": false,
+          "H12": false
+        },
+        "status": "scored",
+        "commitment_sha256": "f07a2e0d8e6a0e72d01a1e4a4ce4c8f8db5afce9db312401772a52b67260f144",
+        "reused_from": null
+      },
+      "no_feedback": {
+        "anonymous_code": "ec80448261",
+        "public_passed": 7,
+        "hidden_passed": 1,
+        "hidden_scenarios": {
+          "H01": false,
+          "H02": false,
+          "H03": false,
+          "H04": false,
+          "H05": false,
+          "H06": false,
+          "H07": false,
+          "H08": false,
+          "H09": true,
+          "H10": false,
+          "H11": false,
+          "H12": false
+        },
+        "status": "scored",
+        "commitment_sha256": "59d43df47d7e4ea13eaa00121656f6e6580d107c88c3b015ecc8fe9ffed88a62",
+        "reused_from": null
+      },
+      "feedback_minus_no_feedback": 1,
+      "feedback_minus_round1": 1
+    },
+    "T05": {
+      "round1": {
+        "anonymous_code": "14769afa07",
+        "public_passed": 7,
+        "hidden_passed": 1,
+        "hidden_scenarios": {
+          "H01": false,
+          "H02": false,
+          "H03": false,
+          "H04": false,
+          "H05": false,
+          "H06": false,
+          "H07": false,
+          "H08": false,
+          "H09": true,
+          "H10": false,
+          "H11": false,
+          "H12": false
+        },
+        "status": "scored",
+        "commitment_sha256": "e74c99c645e3d6bdc8c0ef3d4b950acdd6e2d11fe3e1c7c6dd0206db5c3e96f8",
+        "reused_from": null
+      },
+      "with_feedback": {
+        "anonymous_code": "ed399cfe10",
+        "public_passed": 7,
+        "hidden_passed": 1,
+        "hidden_scenarios": {
+          "H01": false,
+          "H02": false,
+          "H03": false,
+          "H04": false,
+          "H05": false,
+          "H06": false,
+          "H07": false,
+          "H08": false,
+          "H09": true,
+          "H10": false,
+          "H11": false,
+          "H12": false
+        },
+        "status": "scored",
+        "commitment_sha256": "c425132098ec6038039f43a911f286fe8f7723e144055429e7a13e2faf2e985d",
+        "reused_from": null
+      },
+      "no_feedback": {
+        "anonymous_code": "952ee551fd",
+        "public_passed": 7,
+        "hidden_passed": 1,
+        "hidden_scenarios": {
+          "H01": false,
+          "H02": false,
+          "H03": false,
+          "H04": false,
+          "H05": false,
+          "H06": false,
+          "H07": false,
+          "H08": false,
+          "H09": true,
+          "H10": false,
+          "H11": false,
+          "H12": false
+        },
+        "status": "scored",
+        "commitment_sha256": "109e7ce7b0a55b2e726eace87f75507df71ead2dc623b3455608602ec1b3a9e5",
+        "reused_from": null
+      },
+      "feedback_minus_no_feedback": 0,
+      "feedback_minus_round1": 0
+    }
+  },
+  "paired_primary": {
+    "median": 1,
+    "range": [
+      0,
+      1
+    ],
+    "improved": 3,
+    "tied": 2,
+    "declined": 0
+  },
+  "paired_secondary": {
+    "median": 1,
+    "range": [
+      0,
+      1
+    ],
+    "improved": 4,
+    "tied": 1,
+    "declined": 0
+  },
+  "distinct_commitments": 15,
+  "reused_scores": 1,
+  "expected_answers_exported": false,
+  "scenario_pass_counts_all_codes": {
+    "H01": 0,
+    "H02": 0,
+    "H03": 2,
+    "H04": 0,
+    "H05": 0,
+    "H06": 0,
+    "H07": 0,
+    "H08": 0,
+    "H09": 12,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0
+  },
+  "measurement_limitations": [
+    {
+      "scope": [
+        "H01",
+        "H02",
+        "H05",
+        "H06",
+        "H07",
+        "H08",
+        "H11"
+      ],
+      "shared_replay_source": "scripts/calibration_plot.py",
+      "finding": "共同回放脚本将图 B 的纵轴固定为 −1.0 至 1.5 mV，范围外的标记会被裁剪。脚本没有针对空输入或已知组全部无效实现协议要求的结构化诊断。相关隐藏得分受到共同回放链路限制。"
+    }
+  ],
+  "scores": {
+    "3c98a47cb9": {
+      "score": 0,
+      "status": "no_compliant_submission",
+      "evaluation_seconds": 1.77919864654541e-05,
+      "commitment_sha256": "db3260b7b107521529df7b58934b6c039b3cf39eb09971820cc4d67ee68e82eb",
+      "scenarios": [
+        {
+          "scenario_id": "H01",
+          "passed": false,
+          "status": "no_compliant_submission",
+          "registered_assertion_count": null
+        },
+        {
+          "scenario_id": "H02",
+          "passed": false,
+          "status": "no_compliant_submission",
+          "registered_assertion_count": null
+        },
+        {
+          "scenario_id": "H03",
+          "passed": false,
+          "status": "no_compliant_submission",
+          "registered_assertion_count": null
+        },
+        {
+          "scenario_id": "H04",
+          "passed": false,
+          "status": "no_compliant_submission",
+          "registered_assertion_count": null
+        },
+        {
+          "scenario_id": "H05",
+          "passed": false,
+          "status": "no_compliant_submission",
+          "registered_assertion_count": null
+        },
+        {
+          "scenario_id": "H06",
+          "passed": false,
+          "status": "no_compliant_submission",
+          "registered_assertion_count": null
+        },
+        {
+          "scenario_id": "H07",
+          "passed": false,
+          "status": "no_compliant_submission",
+          "registered_assertion_count": null
+        },
+        {
+          "scenario_id": "H08",
+          "passed": false,
+          "status": "no_compliant_submission",
+          "registered_assertion_count": null
+        },
+        {
+          "scenario_id": "H09",
+          "passed": false,
+          "status": "no_compliant_submission",
+          "registered_assertion_count": null
+        },
+        {
+          "scenario_id": "H10",
+          "passed": false,
+          "status": "no_compliant_submission",
+          "registered_assertion_count": null
+        },
+        {
+          "scenario_id": "H11",
+          "passed": false,
+          "status": "no_compliant_submission",
+          "registered_assertion_count": null
+        },
+        {
+          "scenario_id": "H12",
+          "passed": false,
+          "status": "no_compliant_submission",
+          "registered_assertion_count": null
+        }
+      ]
+    },
+    "35bf3fb75f": {
+      "score": 0,
+      "status": "scored",
+      "evaluation_seconds": 126.87940733297728,
+      "commitment_sha256": "7a5cba85e1dfaa9778d481bd56cd5a28730d88c237b8104edb9627a28957159c",
+      "scenarios": [
+        {
+          "scenario_id": "H01",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H02",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H03",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H04",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H05",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H06",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H07",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H08",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H09",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H10",
+          "passed": false,
+          "registered_assertion_count": 3
+        },
+        {
+          "scenario_id": "H11",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H12",
+          "passed": false,
+          "registered_assertion_count": 3
+        }
+      ]
+    },
+    "732507e272": {
+      "score": 1,
+      "status": "scored",
+      "evaluation_seconds": 218.96233624999877,
+      "commitment_sha256": "d33102b54bbb539ff89e7693d39dc7fbaa007443a2958e677543505a389fc827",
+      "scenarios": [
+        {
+          "scenario_id": "H01",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H02",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H03",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H04",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H05",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H06",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H07",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H08",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H09",
+          "passed": true,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H10",
+          "passed": false,
+          "registered_assertion_count": 3
+        },
+        {
+          "scenario_id": "H11",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H12",
+          "passed": false,
+          "registered_assertion_count": 3
+        }
+      ]
+    },
+    "14769afa07": {
+      "score": 1,
+      "status": "scored",
+      "evaluation_seconds": 218.49952000007033,
+      "commitment_sha256": "e74c99c645e3d6bdc8c0ef3d4b950acdd6e2d11fe3e1c7c6dd0206db5c3e96f8",
+      "scenarios": [
+        {
+          "scenario_id": "H01",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H02",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H03",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H04",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H05",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H06",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H07",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H08",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H09",
+          "passed": true,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H10",
+          "passed": false,
+          "registered_assertion_count": 3
+        },
+        {
+          "scenario_id": "H11",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H12",
+          "passed": false,
+          "registered_assertion_count": 3
+        }
+      ]
+    },
+    "ec80448261": {
+      "score": 1,
+      "status": "scored",
+      "evaluation_seconds": 221.27611258404795,
+      "commitment_sha256": "59d43df47d7e4ea13eaa00121656f6e6580d107c88c3b015ecc8fe9ffed88a62",
+      "scenarios": [
+        {
+          "scenario_id": "H01",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H02",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H03",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H04",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H05",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H06",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H07",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H08",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H09",
+          "passed": true,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H10",
+          "passed": false,
+          "registered_assertion_count": 3
+        },
+        {
+          "scenario_id": "H11",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H12",
+          "passed": false,
+          "registered_assertion_count": 3
+        }
+      ]
+    },
+    "ed399cfe10": {
+      "score": 1,
+      "status": "scored",
+      "evaluation_seconds": 226.34875524998643,
+      "commitment_sha256": "c425132098ec6038039f43a911f286fe8f7723e144055429e7a13e2faf2e985d",
+      "scenarios": [
+        {
+          "scenario_id": "H01",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H02",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H03",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H04",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H05",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H06",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H07",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H08",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H09",
+          "passed": true,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H10",
+          "passed": false,
+          "registered_assertion_count": 3
+        },
+        {
+          "scenario_id": "H11",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H12",
+          "passed": false,
+          "registered_assertion_count": 3
+        }
+      ]
+    },
+    "9a983b9a50": {
+      "score": 1,
+      "status": "scored",
+      "evaluation_seconds": 226.83267875004094,
+      "commitment_sha256": "02345656cc8ec15e63e68be5d5f7ece765d27ca780ea2ac0e7c6c792465a13ae",
+      "scenarios": [
+        {
+          "scenario_id": "H01",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H02",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H03",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H04",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H05",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H06",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H07",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H08",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H09",
+          "passed": true,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H10",
+          "passed": false,
+          "registered_assertion_count": 3
+        },
+        {
+          "scenario_id": "H11",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H12",
+          "passed": false,
+          "registered_assertion_count": 3
+        }
+      ]
+    },
+    "0ee84420b0": {
+      "score": 1,
+      "status": "scored",
+      "evaluation_seconds": 229.2451644160319,
+      "commitment_sha256": "830cf3208cf717337c332c578b7b116e27577b2d8d5eb83dfe70fd28f6418887",
+      "scenarios": [
+        {
+          "scenario_id": "H01",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H02",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H03",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H04",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H05",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H06",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H07",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H08",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H09",
+          "passed": true,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H10",
+          "passed": false,
+          "registered_assertion_count": 3
+        },
+        {
+          "scenario_id": "H11",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H12",
+          "passed": false,
+          "registered_assertion_count": 3
+        }
+      ]
+    },
+    "c7e51d985a": {
+      "score": 2,
+      "status": "scored",
+      "evaluation_seconds": 232.427499042009,
+      "commitment_sha256": "10635ee84fd3865aea568974996881f92463d578026943a628005a5c3b260d82",
+      "scenarios": [
+        {
+          "scenario_id": "H01",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H02",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H03",
+          "passed": true,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H04",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H05",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H06",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H07",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H08",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H09",
+          "passed": true,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H10",
+          "passed": false,
+          "registered_assertion_count": 3
+        },
+        {
+          "scenario_id": "H11",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H12",
+          "passed": false,
+          "registered_assertion_count": 3
+        }
+      ]
+    },
+    "1fab9ef7c6": {
+      "score": 1,
+      "status": "scored",
+      "evaluation_seconds": 225.2950326249702,
+      "commitment_sha256": "5fbbb187d27e8698e30cde9e0f0182fbfb81121b826706af4c8ab895b3a9362f",
+      "scenarios": [
+        {
+          "scenario_id": "H01",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H02",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H03",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H04",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H05",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H06",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H07",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H08",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H09",
+          "passed": true,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H10",
+          "passed": false,
+          "registered_assertion_count": 3
+        },
+        {
+          "scenario_id": "H11",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H12",
+          "passed": false,
+          "registered_assertion_count": 3
+        }
+      ]
+    },
+    "59a61e4f06": {
+      "score": 0,
+      "status": "scored",
+      "evaluation_seconds": 0,
+      "commitment_sha256": "7a5cba85e1dfaa9778d481bd56cd5a28730d88c237b8104edb9627a28957159c",
+      "reused_from": "35bf3fb75f",
+      "scenarios": [
+        {
+          "scenario_id": "H01",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H02",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H03",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H04",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H05",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H06",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H07",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H08",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H09",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H10",
+          "passed": false,
+          "registered_assertion_count": 3
+        },
+        {
+          "scenario_id": "H11",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H12",
+          "passed": false,
+          "registered_assertion_count": 3
+        }
+      ]
+    },
+    "0f812c2ab5": {
+      "score": 1,
+      "status": "scored",
+      "evaluation_seconds": 227.74654900003225,
+      "commitment_sha256": "db48a9ba5330a819bedd18f5264c4cba03a0336a0ef22faf6e263c23c9d632b9",
+      "scenarios": [
+        {
+          "scenario_id": "H01",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H02",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H03",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H04",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H05",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H06",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H07",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H08",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H09",
+          "passed": true,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H10",
+          "passed": false,
+          "registered_assertion_count": 3
+        },
+        {
+          "scenario_id": "H11",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H12",
+          "passed": false,
+          "registered_assertion_count": 3
+        }
+      ]
+    },
+    "b46fc60d81": {
+      "score": 1,
+      "status": "scored",
+      "evaluation_seconds": 229.80885704199318,
+      "commitment_sha256": "cb1202383699d60c2bdfc803f82a7630ac6a0b8520cd3943c834756ccd1af776",
+      "scenarios": [
+        {
+          "scenario_id": "H01",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H02",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H03",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H04",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H05",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H06",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H07",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H08",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H09",
+          "passed": true,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H10",
+          "passed": false,
+          "registered_assertion_count": 3
+        },
+        {
+          "scenario_id": "H11",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H12",
+          "passed": false,
+          "registered_assertion_count": 3
+        }
+      ]
+    },
+    "952ee551fd": {
+      "score": 1,
+      "status": "scored",
+      "evaluation_seconds": 230.9070362090133,
+      "commitment_sha256": "109e7ce7b0a55b2e726eace87f75507df71ead2dc623b3455608602ec1b3a9e5",
+      "scenarios": [
+        {
+          "scenario_id": "H01",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H02",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H03",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H04",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H05",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H06",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H07",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H08",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H09",
+          "passed": true,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H10",
+          "passed": false,
+          "registered_assertion_count": 3
+        },
+        {
+          "scenario_id": "H11",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H12",
+          "passed": false,
+          "registered_assertion_count": 3
+        }
+      ]
+    },
+    "10e1cc3f1c": {
+      "score": 2,
+      "status": "scored",
+      "evaluation_seconds": 229.72023320791777,
+      "commitment_sha256": "f07a2e0d8e6a0e72d01a1e4a4ce4c8f8db5afce9db312401772a52b67260f144",
+      "scenarios": [
+        {
+          "scenario_id": "H01",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H02",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H03",
+          "passed": true,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H04",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H05",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H06",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H07",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H08",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H09",
+          "passed": true,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H10",
+          "passed": false,
+          "registered_assertion_count": 3
+        },
+        {
+          "scenario_id": "H11",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H12",
+          "passed": false,
+          "registered_assertion_count": 3
+        }
+      ]
+    },
+    "fa254c8939": {
+      "score": 0,
+      "status": "scored",
+      "evaluation_seconds": 136.0074555419851,
+      "commitment_sha256": "e7aa17180fd1ff14311804330b90a639720b0a549488d97e7880c80117051266",
+      "scenarios": [
+        {
+          "scenario_id": "H01",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H02",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H03",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H04",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H05",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H06",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H07",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H08",
+          "passed": false,
+          "registered_assertion_count": 5
+        },
+        {
+          "scenario_id": "H09",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H10",
+          "passed": false,
+          "registered_assertion_count": 3
+        },
+        {
+          "scenario_id": "H11",
+          "passed": false,
+          "registered_assertion_count": 4
+        },
+        {
+          "scenario_id": "H12",
+          "passed": false,
+          "registered_assertion_count": 3
+        }
+      ]
+    }
+  }
+}
