@@ -1,4 +1,4 @@
-"""Render public acceptance, agent cost and runtime measurements for Fig. H2."""
+"""Render Fig. H2 as vector PDF, SVG, and 600 dpi PNG."""
 import argparse
 import json
 from pathlib import Path
@@ -177,11 +177,11 @@ def update(fig, ax, metrics, h2):
         metrics.text(0, y, label, va="center")
         for x, value in zip((.56, .86), (readiness[i], first[i])):
             metrics.text(x, y, f"{value / 1000:.3f}", ha="center", va="center")
-    metrics.text(0, .054, f"{rollback['successes']}/{rollback['denominator']} controlled faults recovered",
+    metrics.text(0, .054, f"{rollback['successes']}/{rollback['denominator']} injected faults recovered",
                  color=TEAL, weight="bold", va="center")
     metrics.set(xlim=(0, 1), ylim=(0, 1))
-    fig.text(.069, .031, "* Rollback includes recovery checks. Plot replay adds ~10.0 s "
-             "(10,000 bootstrap resamples and Matplotlib rendering).", color=GRAY, fontsize=7)
+    fig.text(.069, .031, "* Rollback includes full recovery checks. See Appendix H for the ~10.0 s "
+             "plot replay interval.", color=GRAY, fontsize=7)
 
 
 def main():
@@ -197,7 +197,7 @@ def main():
     fig = plt.figure(figsize=(7.2, 7.55), facecolor="white")
     heading(fig, .973, "a", "Public acceptance evolution across five trials")
     acceptance(fig, fig.add_axes([.145, .765, .824, .134]), h1, baseline)
-    heading(fig, .689, "b", "Paired public acceptance and compute cost")
+    heading(fig, .689, "b", "Paired public acceptance and evolution cost")
     paired_cost(fig, fig.add_axes([.081, .374, .387, .239]),
                 fig.add_axes([.565, .374, .398, .239]), h1)
     heading(fig, .313, "c", f"Same-package in-session activation and cold restart ({h2['ab']['complete_pairs']} pairs), and rollback")

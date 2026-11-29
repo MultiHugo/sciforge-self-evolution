@@ -1,4 +1,4 @@
-# SciForge 内部 Codex Coding Plan · 首轮
+# SciForge 内部 Codex 会话 · 首轮
 
 在当前隔离的 SciForge 工作区中，把三台仪器的校准数据制作成能复查的论文图，给出各仪器的偏差、区间和单位，并保留图表使用的输入、插件版本及运行绑定。Scientific Plotting 是本次允许演化的模块。
 

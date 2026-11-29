@@ -1,4 +1,4 @@
-"""Render the Appendix H runtime workflow as SVG and 600 dpi PNG."""
+"""Render the Appendix H runtime workflow as vector PDF, SVG, and 600 dpi PNG."""
 import argparse
 from itertools import combinations
 from pathlib import Path
@@ -23,7 +23,7 @@ OUTPUT = HERE if HERE.name == "figures" else HERE.parent / "outputs/figures"
 
 
 def save_figure(fig, output_dir, stem):
-    """Write and validate both publication formats."""
+    """Write the publication formats and validate the layout, PNG, and SVG."""
     output_dir.mkdir(parents=True, exist_ok=True)
     fig.set_dpi(DPI)
     fig.canvas.draw()
@@ -42,6 +42,10 @@ def save_figure(fig, output_dir, stem):
     svg = output_dir / f"{stem}.svg"
     fig.savefig(png, dpi=DPI)
     fig.savefig(svg, metadata={"Date": None})
+    # Embed TrueType fonts for inclusion in LaTeX manuscripts.
+    with plt.rc_context({"pdf.fonttype": 42}):
+        fig.savefig(output_dir / f"{stem}.pdf",
+                    metadata={"CreationDate": None, "ModDate": None})
     svg_text = svg.read_text(encoding="utf-8")
     svg.write_text("\n".join(line.rstrip() for line in svg_text.splitlines()) + "\n",
                    encoding="utf-8")
@@ -83,9 +87,9 @@ def workflow():
     left, center, right = .23, 2.59, 4.95
     upper, lower = 2.72, 1.43
     box(left, upper, "Research task", "A plotting defect emerges\nin the active session")
-    box(center, upper, "Agent repair", "Edit plugin source and\nbuild the candidate locally")
+    box(center, upper, "Agent revision", "Edit plugin source and\nbuild the candidate locally")
     box(right, upper, "Independent acceptance", "Run automated checks on\nthe candidate", TEAL, "#eaf5f2")
-    box(right, lower, "Human approval", "Review and authorize\nthe signed package")
+    box(right, lower, "Human approval", "Authorize the package\nafter trusted signing")
     box(center, lower, "In-session activation", "Verify the signed package\nand advance the runtime version")
     box(left, lower, "Rerun the research task", "Use the active plugin and\ncomplete artifact provenance", TEAL, "#eaf5f2")
     box(center, .19, "Automatic rollback", "Block the failed activation\nand restore the stable version", RUST, "#fbf1eb")

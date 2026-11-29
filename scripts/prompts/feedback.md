@@ -1,4 +1,4 @@
-# SciForge 内部 Codex Coding Plan · 追加回合
+# SciForge 内部 Codex 会话 · 追加回合
 
 编排方根据分支发送下面一个模板。两个模板共享剩余预算字段，预算时间和用量由编排器记录。
 
