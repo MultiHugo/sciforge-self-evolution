@@ -1,0 +1,217 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="Electron">
+  <diagram id="figure-H1" name="Fig. H1">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Runtime self-evolution under DSH" style="text;html=0;align=left;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=33;fontColor=#1B365D;fontStyle=1;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="0" y="0" width="908" height="45" />
+        </mxCell>
+        <mxCell id="lane-1" value="" style="rounded=1;absoluteArcSize=1;arcSize=20;html=0;fillColor=#F7F9FC;strokeColor=#C8D4E3;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="0" y="64" width="908" height="118" />
+        </mxCell>
+        <mxCell id="lane-1-number" value="1" style="text;html=0;align=left;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=18;fontColor=#1B365D;fontStyle=1;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="22" y="76" width="18" height="24" />
+        </mxCell>
+        <mxCell id="lane-1-title" value="Active session &amp; defect" style="text;html=0;align=left;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=18;fontColor=#1B365D;fontStyle=1;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="46" y="76" width="610" height="24" />
+        </mxCell>
+        <mxCell id="lane-2" value="" style="rounded=1;absoluteArcSize=1;arcSize=20;html=0;fillColor=#F7F9FC;strokeColor=#C8D4E3;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="0" y="202" width="908" height="161" />
+        </mxCell>
+        <mxCell id="lane-2-number" value="2" style="text;html=0;align=left;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=18;fontColor=#1B365D;fontStyle=1;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="22" y="214" width="18" height="24" />
+        </mxCell>
+        <mxCell id="lane-2-title" value="Autonomous revision &amp; evaluation" style="text;html=0;align=left;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=18;fontColor=#1B365D;fontStyle=1;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="46" y="214" width="610" height="24" />
+        </mxCell>
+        <mxCell id="lane-3" value="" style="rounded=1;absoluteArcSize=1;arcSize=20;html=0;fillColor=#F7F9FC;strokeColor=#C8D4E3;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="0" y="383" width="908" height="118" />
+        </mxCell>
+        <mxCell id="lane-3-number" value="3" style="text;html=0;align=left;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=18;fontColor=#1B365D;fontStyle=1;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="22" y="395" width="18" height="24" />
+        </mxCell>
+        <mxCell id="lane-3-title" value="Review gate &amp; activation" style="text;html=0;align=left;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=18;fontColor=#1B365D;fontStyle=1;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="46" y="395" width="610" height="24" />
+        </mxCell>
+        <mxCell id="lane-4" value="" style="rounded=1;absoluteArcSize=1;arcSize=20;html=0;fillColor=#EBF8F3;strokeColor=#1B8A6B;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="0" y="521" width="908" height="161" />
+        </mxCell>
+        <mxCell id="lane-4-number" value="4" style="text;html=0;align=left;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=18;fontColor=#1B365D;fontStyle=1;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="22" y="533" width="18" height="24" />
+        </mxCell>
+        <mxCell id="lane-4-title" value="In-session rerun &amp; evidence chain" style="text;html=0;align=left;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=18;fontColor=#1B365D;fontStyle=1;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="46" y="533" width="610" height="24" />
+        </mxCell>
+        <mxCell id="session" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;html=0;fillColor=#FFFFFF;strokeColor=#C8D4E3;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="46" y="105" width="383" height="64" />
+        </mxCell>
+        <mxCell id="session-title" value="Active research session" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#192D47;fontStyle=1;fillColor=none;movable=0;connectable=0;" vertex="1" parent="session">
+          <mxGeometry as="geometry" x="10" y="11" width="363" height="22" />
+        </mxCell>
+        <mxCell id="session-sub" value="Calibration task · 960 obs." style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#465C76;fontStyle=0;fillColor=none;movable=0;connectable=0;" vertex="1" parent="session">
+          <mxGeometry as="geometry" x="10" y="34" width="363" height="18" />
+        </mxCell>
+        <mxCell id="defect" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;html=0;fillColor=#FFFFFF;strokeColor=#C8D4E3;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="479" y="105" width="383" height="64" />
+        </mxCell>
+        <mxCell id="defect-title" value="Multi-panel plotting defect" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#192D47;fontStyle=1;fillColor=none;movable=0;connectable=0;" vertex="1" parent="defect">
+          <mxGeometry as="geometry" x="10" y="11" width="363" height="22" />
+        </mxCell>
+        <mxCell id="defect-sub" value="Missing uncertainty bars" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#465C76;fontStyle=0;fillColor=none;movable=0;connectable=0;" vertex="1" parent="defect">
+          <mxGeometry as="geometry" x="10" y="34" width="363" height="18" />
+        </mxCell>
+        <mxCell id="agent" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;html=0;fillColor=#FFFFFF;strokeColor=#C8D4E3;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="46" y="243" width="238" height="64" />
+        </mxCell>
+        <mxCell id="agent-title" value="In-session agent" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#192D47;fontStyle=1;fillColor=none;movable=0;connectable=0;" vertex="1" parent="agent">
+          <mxGeometry as="geometry" x="10" y="11" width="218" height="22" />
+        </mxCell>
+        <mxCell id="agent-sub" value="Edits &amp; builds plugin" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#465C76;fontStyle=0;fillColor=none;movable=0;connectable=0;" vertex="1" parent="agent">
+          <mxGeometry as="geometry" x="10" y="34" width="218" height="18" />
+        </mxCell>
+        <mxCell id="evaluator" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;html=0;fillColor=#FEF3C7;strokeColor=#D97706;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="335" y="243" width="238" height="64" />
+        </mxCell>
+        <mxCell id="evaluator-title" value="Independent evaluator" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#192D47;fontStyle=1;fillColor=none;movable=0;connectable=0;" vertex="1" parent="evaluator">
+          <mxGeometry as="geometry" x="10" y="11" width="218" height="22" />
+        </mxCell>
+        <mxCell id="evaluator-sub" value="8 public · 5 hidden checks" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#465C76;fontStyle=0;fillColor=none;movable=0;connectable=0;" vertex="1" parent="evaluator">
+          <mxGeometry as="geometry" x="10" y="34" width="218" height="18" />
+        </mxCell>
+        <mxCell id="candidate" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;html=0;fillColor=#E6F5F0;strokeColor=#1B8A6B;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="624" y="243" width="238" height="64" />
+        </mxCell>
+        <mxCell id="candidate-title" value="Candidate verified" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#192D47;fontStyle=1;fillColor=none;movable=0;connectable=0;" vertex="1" parent="candidate">
+          <mxGeometry as="geometry" x="10" y="11" width="218" height="22" />
+        </mxCell>
+        <mxCell id="candidate-sub" value="Signed package ready" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#465C76;fontStyle=0;fillColor=none;movable=0;connectable=0;" vertex="1" parent="candidate">
+          <mxGeometry as="geometry" x="10" y="34" width="218" height="18" />
+        </mxCell>
+        <mxCell id="approval" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;html=0;fillColor=#FFFFFF;strokeColor=#C8D4E3;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="46" y="424" width="238" height="64" />
+        </mxCell>
+        <mxCell id="approval-title" value="Human approval" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#192D47;fontStyle=1;fillColor=none;movable=0;connectable=0;" vertex="1" parent="approval">
+          <mxGeometry as="geometry" x="10" y="11" width="218" height="22" />
+        </mxCell>
+        <mxCell id="approval-sub" value="Authorizes signed package" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#465C76;fontStyle=0;fillColor=none;movable=0;connectable=0;" vertex="1" parent="approval">
+          <mxGeometry as="geometry" x="10" y="34" width="218" height="18" />
+        </mxCell>
+        <mxCell id="manager" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;html=0;fillColor=#FFFFFF;strokeColor=#C8D4E3;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="335" y="424" width="238" height="64" />
+        </mxCell>
+        <mxCell id="manager-title" value="Plugin manager" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#192D47;fontStyle=1;fillColor=none;movable=0;connectable=0;" vertex="1" parent="manager">
+          <mxGeometry as="geometry" x="10" y="11" width="218" height="22" />
+        </mxCell>
+        <mxCell id="manager-sub" value="In-session activation" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#465C76;fontStyle=0;fillColor=none;movable=0;connectable=0;" vertex="1" parent="manager">
+          <mxGeometry as="geometry" x="10" y="34" width="218" height="18" />
+        </mxCell>
+        <mxCell id="fault" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;html=0;fillColor=#FDECE8;strokeColor=#D97706;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="624" y="424" width="238" height="64" />
+        </mxCell>
+        <mxCell id="fault-title" value="Activation fault" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#192D47;fontStyle=1;fillColor=none;movable=0;connectable=0;" vertex="1" parent="fault">
+          <mxGeometry as="geometry" x="10" y="11" width="218" height="22" />
+        </mxCell>
+        <mxCell id="fault-sub" value="Auto-rollback to stable" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#465C76;fontStyle=0;fillColor=none;movable=0;connectable=0;" vertex="1" parent="fault">
+          <mxGeometry as="geometry" x="10" y="34" width="218" height="18" />
+        </mxCell>
+        <mxCell id="rerun" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;html=0;fillColor=#E6F5F0;strokeColor=#1B8A6B;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="46" y="562" width="816" height="33" />
+        </mxCell>
+        <mxCell id="preserved" value="Original session &amp; process preserved" style="text;html=0;align=left;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#192D47;fontStyle=1;fillColor=none;movable=0;connectable=0;" vertex="1" parent="rerun">
+          <mxGeometry as="geometry" x="12" y="0" width="560" height="33" />
+        </mxCell>
+        <mxCell id="verified" value="Verified rerun" style="text;html=0;align=right;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#176950;fontStyle=1;fillColor=none;movable=0;connectable=0;" vertex="1" parent="rerun">
+          <mxGeometry as="geometry" x="580" y="0" width="224" height="33" />
+        </mxCell>
+        <mxCell id="metric-1" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;html=0;fillColor=#FFFFFF;strokeColor=#C8D4E3;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="46" y="606" width="192" height="62" />
+        </mxCell>
+        <mxCell id="metric-1-title" value="In-session activation" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#192D47;fontStyle=1;fillColor=none;movable=0;connectable=0;" vertex="1" parent="metric-1">
+          <mxGeometry as="geometry" x="10" y="11" width="172" height="22" />
+        </mxCell>
+        <mxCell id="metric-1-sub" value="0.932 s · 10/10" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#465C76;fontStyle=0;fillColor=none;movable=0;connectable=0;" vertex="1" parent="metric-1">
+          <mxGeometry as="geometry" x="10" y="34" width="172" height="18" />
+        </mxCell>
+        <mxCell id="metric-2" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;html=0;fillColor=#FFFFFF;strokeColor=#C8D4E3;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="254" y="606" width="192" height="62" />
+        </mxCell>
+        <mxCell id="metric-2-title" value="Cold restart" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#192D47;fontStyle=1;fillColor=none;movable=0;connectable=0;" vertex="1" parent="metric-2">
+          <mxGeometry as="geometry" x="10" y="11" width="172" height="22" />
+        </mxCell>
+        <mxCell id="metric-2-sub" value="30.973 s · 10/10" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#465C76;fontStyle=0;fillColor=none;movable=0;connectable=0;" vertex="1" parent="metric-2">
+          <mxGeometry as="geometry" x="10" y="34" width="172" height="18" />
+        </mxCell>
+        <mxCell id="metric-3" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;html=0;fillColor=#FFFFFF;strokeColor=#C8D4E3;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="462" y="606" width="192" height="62" />
+        </mxCell>
+        <mxCell id="metric-3-title" value="Fault rollback" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#192D47;fontStyle=1;fillColor=none;movable=0;connectable=0;" vertex="1" parent="metric-3">
+          <mxGeometry as="geometry" x="10" y="11" width="172" height="22" />
+        </mxCell>
+        <mxCell id="metric-3-sub" value="1.131 s · 5/5" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#465C76;fontStyle=0;fillColor=none;movable=0;connectable=0;" vertex="1" parent="metric-3">
+          <mxGeometry as="geometry" x="10" y="34" width="172" height="18" />
+        </mxCell>
+        <mxCell id="metric-4" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;html=0;fillColor=#FFFFFF;strokeColor=#C8D4E3;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="670" y="606" width="192" height="62" />
+        </mxCell>
+        <mxCell id="metric-4-title" value="Evidence chain" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#192D47;fontStyle=1;fillColor=none;movable=0;connectable=0;" vertex="1" parent="metric-4">
+          <mxGeometry as="geometry" x="10" y="11" width="172" height="22" />
+        </mxCell>
+        <mxCell id="metric-4-sub" value="10/10 complete" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#465C76;fontStyle=0;fillColor=none;movable=0;connectable=0;" vertex="1" parent="metric-4">
+          <mxGeometry as="geometry" x="10" y="34" width="172" height="18" />
+        </mxCell>
+        <mxCell id="research-to-defect" style="rounded=1;arcSize=9;curved=0;endArrow=block;endFill=1;endSize=6;strokeWidth=1.65;strokeColor=#526D89;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="session" target="defect">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="agent-to-evaluation" style="rounded=1;arcSize=9;curved=0;endArrow=block;endFill=1;endSize=6;strokeWidth=1.65;strokeColor=#526D89;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="agent" target="evaluator">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="evaluation-to-signing" style="rounded=1;arcSize=9;curved=0;endArrow=block;endFill=1;endSize=6;strokeWidth=1.65;strokeColor=#526D89;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="evaluator" target="candidate">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="approval-to-activation" style="rounded=1;arcSize=9;curved=0;endArrow=block;endFill=1;endSize=6;strokeWidth=1.65;strokeColor=#526D89;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="approval" target="manager">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="defect-to-agent" style="rounded=1;arcSize=9;curved=0;endArrow=block;endFill=1;endSize=6;strokeWidth=1.65;strokeColor=#526D89;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="defect" target="agent">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="670.5" y="192" />
+              <mxPoint x="12" y="192" />
+              <mxPoint x="12" y="275" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="failure-feedback" style="rounded=1;arcSize=9;curved=0;endArrow=block;endFill=1;endSize=6;strokeWidth=1.65;strokeColor=#D97706;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=1;entryPerimeter=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="evaluator" target="agent">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="454" y="336" />
+              <mxPoint x="165" y="336" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="failure-label" value="Failure feedback" style="text;html=0;align=center;verticalAlign=middle;resizable=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#895009;fontStyle=0;fillColor=#F7F9FC;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="232" y="325" width="156" height="22" />
+        </mxCell>
+        <mxCell id="signing-to-approval" style="rounded=1;arcSize=9;curved=0;endArrow=block;endFill=1;endSize=6;strokeWidth=1.65;strokeColor=#526D89;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="candidate" target="approval">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="743" y="373" />
+              <mxPoint x="12" y="373" />
+              <mxPoint x="12" y="456" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="activation-to-fault" style="rounded=1;arcSize=9;curved=0;endArrow=block;endFill=1;endSize=6;strokeWidth=1.65;strokeColor=#D97706;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="manager" target="fault">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="activation-to-rerun" style="rounded=1;arcSize=9;curved=0;endArrow=block;endFill=1;endSize=6;strokeWidth=1.65;strokeColor=#1B8A6B;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="manager" target="rerun">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="rollback-to-rerun" style="rounded=1;arcSize=9;curved=0;endArrow=block;endFill=1;endSize=6;strokeWidth=1.65;strokeColor=#D97706;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.8541666666666666;entryY=0;entryPerimeter=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="fault" target="rerun">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

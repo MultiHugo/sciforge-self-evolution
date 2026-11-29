@@ -12,11 +12,11 @@ In-session activation reached version readiness in a median of 0.932 s, compared
 
 ![Fig. H2. Public acceptance, paired evolution cost, and activation and rollback timings.](outputs/figures/figure_H2.png)
 
-[Fig. H1 PDF](outputs/figures/figure_H1.pdf) · [Fig. H1 SVG](outputs/figures/figure_H1.svg) · [Fig. H2 PDF](outputs/figures/figure_H2.pdf) · [Fig. H2 SVG](outputs/figures/figure_H2.svg)
+[Fig. H1 editable draw.io source](outputs/figures/figure_H1.drawio) · [Fig. H1 PDF](outputs/figures/figure_H1.pdf) · [Fig. H1 SVG](outputs/figures/figure_H1.svg) · [Fig. H2 PDF](outputs/figures/figure_H2.pdf) · [Fig. H2 SVG](outputs/figures/figure_H2.svg)
 
 ## Reproduce the figures and verify the records
 
-Run the following commands from the repository root with Python 3.14.
+Run the following commands from the repository root with Python 3.14 and the draw.io desktop CLI (`drawio`).
 
 ```bash
 shasum -a 256 -c SHA256SUMS.txt
@@ -24,7 +24,9 @@ python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install matplotlib==3.11.2 numpy==2.5.5 pillow==13.0.0
 out=$(mktemp -d)
-python scripts/plot_figure_H1.py --output-dir "$out"
+drawio --export --theme light --crop --border 20 --output "$out/figure_H1.pdf" outputs/figures/figure_H1.drawio
+drawio --export --theme light --border 20 --output "$out/figure_H1.svg" outputs/figures/figure_H1.drawio
+drawio --export --theme light --border 20 --scale 3 --output "$out/figure_H1.png" outputs/figures/figure_H1.drawio
 python scripts/plot_figure_H2.py --output-dir "$out"
 python scripts/verify_suite.py selfcheck
 python scripts/reference.py --output-dir "$out"
@@ -32,7 +34,7 @@ cmp scripts/calibration.csv "$out/calibration.csv"
 SCIENTIFIC_FIGURES_INPUT_DIR="$out" SCIENTIFIC_FIGURES_OUTPUT_DIR="$out" python scripts/calibration_plot.py
 ```
 
-The figure-generation scripts each produce a LaTeX-ready vector PDF, an SVG, and a 600 dpi PNG. The offline verifier checks the recorded calibration artifacts and rendering geometry and recomputes paired summaries from the archived measurements and verdicts. Repeating the activation and blind evaluations requires the original release environment and evaluator-held inputs. [Calibration artifact checksums](provenance/SHA256SUMS_phase0.txt) · [Protocol checksums](provenance/SHA256SUMS_protocol.txt)
+Both figures are available as vector PDF and SVG. The draw.io CLI exports Fig. H1 as a 3× PNG, and the plotting script exports Fig. H2 as a 600 dpi PNG. The offline verifier checks the recorded calibration artifacts and rendering geometry and recomputes paired summaries from the archived measurements and verdicts. Repeating the activation and blind evaluations requires the original release environment and evaluator-held inputs. [Calibration artifact checksums](provenance/SHA256SUMS_phase0.txt) · [Protocol checksums](provenance/SHA256SUMS_protocol.txt)
 
 ## Public materials
 
