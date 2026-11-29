@@ -1,70 +1,68 @@
-# Appendix H: Live in-session repair and hot-swap evolution of a scientific plotting plugin
+# Appendix H: Runtime self-evolution of SciForge capabilities within active sessions
 
-## H.1 Research background and roles
+## Research background and roles
 
-Scientific plotting is a useful setting for studying whether a research system can correct a capability while retaining the context and provenance of an ongoing analysis. A calibration task in SciForge used simulated instrument measurements to generate a figure and a table of bias and uncertainty. The installed plotting plugin rendered uncertainty bars for a standalone line but omitted them when the same series appeared inside a multi-panel figure. This discrepancy motivated a repair of how the plugin handled nested series.
+SciForge supports controlled evolution of runtime capabilities during an active analysis while preserving the research session and its chain of evidence. This case uses a scientific plotting plugin as a controlled instance of the self-evolution workflow. A calibration task used 960 simulated observations from three instruments and 10,000 bootstrap resamples to produce a figure and a table of bias and uncertainty. The installed plugin rendered uncertainty bars for a standalone line but omitted them when the same series appeared in a multi-panel figure.
 
-The experiment assigned repair, assessment and deployment to distinct roles. The in-session agent edited and built the plotting plugin in an isolated workspace. An independent evaluator scored candidate behavior against predefined assertions and returned structured counterexamples in the feedback-guided branch. A human authorized the exact signed package for runtime activation.
+Separate roles for autonomous improvement, independent acceptance, and human authorization make runtime self-evolution auditable and controllable. The in-session agent edits and builds the capability in an isolated workspace. An independent evaluator scores candidates against predefined assertions and returns structured counterexamples in the feedback-guided branch. A human authorizes the exact signed package for activation.
 
-## H.2 Self-evolution workflow and behavioral contract
+## Self-evolution workflow and behavioral contract
 
-The DSH plugin architecture described in Methods lets SciForge replace the plotting capability within an active session (Fig. H1). The agent revises the plugin implementation and builds the candidate locally. Once the candidate passes acceptance and a human approves the signed package, the plugin lifecycle management interface verifies the package and advances the active runtime version. SciForge reruns the research task in the original session and completes the provenance record. If activation fails, the host intercepts the fault and restores the previous stable version before replaying the task.
+The DSH plugin architecture lets SciForge complete the self-evolution loop in place and recover automatically from activation faults (Fig. H1). The agent revises and builds the capability locally. Once the candidate passes independent acceptance and a human approves the signed package, the plugin lifecycle management interface verifies the package and advances the active runtime version. If activation fails, the host intercepts the fault and restores the previous stable version. SciForge then reruns the research task with the active version in the original session and records the resulting artifacts and their provenance.
 
-The behavioral contract preserves the tool interface, workspace permissions and provenance of existing figures while allowing changes to plugin source, validation and templates. Each plotted point must retain its corresponding uncertainty across nested panels and independent series. The plugin must handle symmetric and asymmetric intervals and provide structured diagnostics for malformed inputs. A public scenario passes when all its registered assertions succeed. Lifecycle checks in the isolated acceptance environment use pre-authorized automated approvals. The runtime activation benchmark uses human approval of the signed packages.
+The behavioral contract gives the agent room to improve a capability while preserving tool interfaces, workspace permissions, and existing artifact provenance. For plotting, each point must retain its corresponding uncertainty across panels and independent series. The plugin must render symmetric and asymmetric intervals and return structured diagnostics for malformed inputs. A public scenario passes when all its registered assertions succeed. Isolated acceptance runs use pre-authorized automated approvals for lifecycle checks, while the runtime benchmark requires human approval of the signed packages.
 
-![Fig. H1. DSH plugin repair, live activation and automatic rollback in an active SciForge session.](https://raw.githubusercontent.com/jiweichen28-web/sciforge-self-evolution/main/outputs/figures/figure_H1.png)
+![Fig. H1. The DSH self-evolution loop in an active SciForge session.](figures/figure_H1.png)
 
-**Fig. H1 | DSH workflow for in-session repair and activation.** A plotting defect encountered during a research task initiates an agent-led source edit and local build. Independent acceptance checks return counterexamples for another repair iteration. A candidate that passes can proceed to human approval of the signed package. The host verifies the package and activates the new runtime version in the existing session. If activation fails, the host restores the previous stable version. The session reruns the task with the active version and records the provenance of the resulting artifacts. The paired repair trial design is described below.
+**Fig. H1 | Runtime self-evolution under DSH.** Independent acceptance gates a candidate’s progression to human-authorized activation. The workflow connects improvement and fault recovery to a single research session and its evidence record.
 
-## H.3 Key results
+## Key results
 
-### Live activation, restart comparison, and fault-tolerant rollback
+### Autonomous capability repair across five independent trials
 
-Live activation shortened version readiness while preserving both the research session and the application process. In ten counterbalanced AB/BA comparisons using the same signed package, the median within-pair difference was −30.032 s (live activation minus cold application restart, Fig. H2c and Table H2). The cold path measured end-to-end latency from installation submission through application shutdown, restart and version readiness. Both paths retained the original research session, which the cold path reopened in a new process. The installed signed baseline and the rebuilt source baseline used for acceptance scoring had distinct package digests.
+All five independent trials completed autonomous repair attempts without human source edits or debugging prompts, and the feedback-guided branch passed all eight public scenarios in three of five trials, compared with one of five without feedback (Fig. H2a,b). The trials ran in SciForge’s internal Codex sessions using Codex Coding Plan and `gpt-6.2-sol`. The installed signed baseline and the rebuilt source baseline used for acceptance scoring had distinct package digests and reproduced the same behavior in the smoke tests. The first round allowed 25 minutes and 30,000 output tokens for one submission. Each follow-up branch started from the same first-round source state and equivalent session context, with up to 35 minutes, 50,000 output tokens, and three additional submissions. The evaluator sent counterexamples to the feedback-guided branch. Feedback improved public acceptance in two of five paired trials and tied in the other three. In T02, the score rose from three passes to eight, with the multi-series interval and legend checks passing on the final submission.
 
-Controlled activation faults were intercepted and rolled back in all five runs, with the stable version restored and the provenance record completed. The first verified plot followed readiness by approximately 10.0 s across paths. This interval primarily reflects the fixed workload of 10,000 bootstrap resamples and Matplotlib rendering in a separate Python process, along with verification of the result. The workload made zero model calls. For rollback, the reported endpoint includes verification of the restored plot and its provenance.
+All five trials ran under fixed resource budgets, and feedback improved public and blind acceptance across trials at the cost of additional compute in four trials (Table H1). In those four trials, feedback used 2.3–5.3 times as many follow-up output tokens and 2.1–3.9 times as much agent time as no feedback. In T03, both branches passed all eight public scenarios, while the feedback branch used 3,497 output tokens and 3.0 minutes of agent time, compared with 12,731 tokens and 7.8 minutes without feedback. T03’s first round exceeded the 30,000-output-token cap by 195 tokens (0.65%) and received a protocol score of zero. Its paired comparison uses the two eligible follow-up endpoints.
 
-### Autonomous defect repair across five independent trials
+Independent blind evaluation found stronger generalization with feedback in three of five paired trials, with two ties and no declines. The five hidden plotting scenarios tested asymmetric uncertainty intervals on negative coordinates, multiple series sharing x positions across multiple panels, mixed zero and nonzero interval widths, rejection of malformed uncertainty inputs while keeping published revisions readable, and lifecycle behavior under replays, revision conflicts, and independent reruns. The rebuilt source baseline scored 0/5 and the best endpoint scored 2/5. Even the strongest endpoint that passed all eight public scenarios missed three hidden cases involving stricter combinations and assertions for panel geometry and series identity, invalid-input handling, and lifecycle behavior beyond the public counterexamples.
 
-Structured feedback improved public acceptance in two of five paired trials and tied in the other three. Each trial forked the shared first-round source state and equivalent session context into two follow-up branches with equal budgets. Only the feedback-guided branch received the evaluator’s counterexamples. In T02, feedback took public acceptance from three passes to all eight, with the multi-series interval and legend checks passing on the final submission (Fig. H2a,b). All five trials proceeded with no human source edits or debugging prompts.
+![Fig. H2. Public acceptance, paired repair cost, and matched activation and rollback timings.](figures/figure_H2.png)
 
-Feedback increased follow-up compute in four trials. In those trials, it used 2.3–5.3 times as many output tokens and 2.1–3.9 times as much agent time as the no-feedback branch. T03 used fewer tokens and less agent time with feedback, with both endpoints passing all eight public scenarios (Table H1). The T03 first round exceeded the 30,000-output-token cap by 195 tokens (0.65%) and received a protocol score of zero. The paired comparison for T03 therefore uses the two eligible follow-up endpoints.
+**Fig. H2 | Public acceptance, repair cost and update latency.** **a**, Scenario outcomes for the rebuilt source baseline and the final feedback-guided endpoint of each trial, with the T02 feedback trajectory below. **b**, Lines connect the shared first-round and two follow-up scores within each trial. T03’s first-round zero denotes the token-cap stop. Bars show branch output tokens and feedback-to-no-feedback ratios. **c**, Lines join readiness measurements for the same signed package in counterbalanced pairs. Diamonds mark medians. Rollback points show when the stable version became ready, and the rollback verified-plot time includes the full recovery checks.
 
-![Fig. H2. Public scenario acceptance, paired agent cost, and matched activation and rollback timings.](https://raw.githubusercontent.com/jiweichen28-web/sciforge-self-evolution/main/outputs/figures/figure_H2.png)
+**Table H1 | Public acceptance, blind plotting scores and agent cost.**
 
-**Fig. H2 | Public acceptance, repair cost and update latency.** **a**, Scenario outcomes for the rebuilt source baseline and the final feedback-guided endpoint of each trial, with the T02 feedback trajectory below. **b**, Lines connect the shared first-round and two follow-up scores within each trial. T03’s first-round zero denotes the token-cap stop. Bars show branch output tokens, with feedback-to-no-feedback ratios. **c**, Lines join readiness measurements for the same signed package in counterbalanced pairs. Diamonds mark medians. Rollback points show restoration of the stable version. Its verified-plot value includes the full recovery checks.
-
-**Table H1 | Public acceptance, plugin-scoped blind scores and agent cost.**
-
-| Trial | Round 1 (public /8) | No-feedback (public /8) | Feedback-guided (public /8) | Plugin-scoped hidden (WF vs. NF, /5) | Output tokens (NF / WF) | Agent time, min (NF / WF) |
+| Trial | Baseline / Round 1 (public /8) | No-feedback (public /8) | Feedback-guided (public /8) | Hidden plotting (NF / WF, /5) | Output tokens (NF / WF) | Agent time, min (NF / WF) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Baseline | 5/8 | — | — | 0/5 | — | — |
-| T01 | 7/8 | 7/8 | 7/8 | 2 vs. 1 | 15,494 / 37,013 | 11.7 / 24.6 |
-| T02 | 3/8 | 3/8 | 8/8 | 1 vs. 0 | 14,041 / 46,572 | 9.3 / 33.5 |
-| T03 | 0/8* | 8/8 | 8/8 | 1 vs. 1 | 12,731 / 3,497 | 7.8 / 3.0 |
-| T04 | 7/8 | 7/8 | 8/8 | 2 vs. 1 | 8,051 / 42,746 | 6.2 / 24.4 |
-| T05 | 7/8 | 7/8 | 7/8 | 1 vs. 1 | 17,325 / 39,084 | 11.0 / 26.5 |
+| T01 | 7/8 | 7/8 | 7/8 | 1 / 2 | 15,494 / 37,013 | 11.7 / 24.6 |
+| T02 | 3/8 | 3/8 | 8/8 | 0 / 1 | 14,041 / 46,572 | 9.3 / 33.5 |
+| T03 | 0/8* | 8/8 | 8/8 | 1 / 1 | 12,731 / 3,497 | 7.8 / 3.0 |
+| T04 | 7/8 | 7/8 | 8/8 | 1 / 2 | 8,051 / 42,746 | 6.2 / 24.4 |
+| T05 | 7/8 | 7/8 | 7/8 | 1 / 1 | 17,325 / 39,084 | 11.0 / 26.5 |
 
-The rebuilt source baseline precedes agent repair. *T03 Round 1 was scored zero under the token-cap rule. Branch costs cover the follow-up window. NF, no feedback. WF, feedback-guided.
+The rebuilt source baseline precedes agent repair. \*T03 Round 1 was scored zero under the token-cap rule. Branch costs cover the follow-up window. NF denotes no feedback and WF denotes feedback-guided.
+
+### In-session activation, cold restart comparison, and fault-tolerant rollback
+
+In-session self-evolution brought the updated capability to readiness in a median of 0.932 s while preserving the research session and application process in all ten runs. The preregistered rule selected the lowest-numbered trial whose feedback-guided endpoint passed all eight public scenarios and whose signed package received human approval. This was Trial 2’s third submission in the feedback branch. Ten counterbalanced AB/BA pairs compared the same signed package using in-session activation and cold application restart (Fig. H2c and Table H2). The cold path measured latency from installation submission through application shutdown, restart, and version readiness, with a median of 30.973 s. The median within-pair difference was −30.032 s. Both paths retained the original research session and complete provenance in all ten runs, with the cold path reopening the session in a new application process.
+
+Automatic rollback recovered from all five controlled activation faults, restoring stable-version readiness in a median of 1.131 s and completing recovery verification in 11.148 s. The first verified plot followed readiness by about 10.0 s across paths, primarily reflecting the fixed bootstrap workload, Matplotlib rendering in a separate Python process, and verification of the result, all without language-model calls. Full recovery verification covered the restored plot and its provenance.
 
 **Table H2 | Same-package activation and recovery from controlled faults.**
 
-| Update path | Verified runs | Version readiness, s (median [range]) | First verified plot, s (median [range]) | Session & process preserved | Provenance complete |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| In-session hot activation | 10/10 | 0.932 [0.923–0.964] | 10.947 [10.883–11.436] | 10/10 & 10/10 | 10/10 |
-| Cold application restart | 10/10 | 30.973 [30.627–31.729] | 40.946 [40.601–41.653] | 10/10 & 0/10 | 10/10 |
-| Faulty-package rollback | 5/5 | 1.131 [1.126–1.140] | 11.148 [11.106–11.619]* | 5/5 & 5/5 | 5/5 |
+| Update path | Verified runs | Version readiness, s (median [range]) | First verified plot, s (median [range]) | Session preserved | Process preserved | Provenance complete |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| In-session activation | 10/10 | 0.932 [0.923–0.964] | 10.947 [10.883–11.436] | 10/10 | 10/10 | 10/10 |
+| Cold application restart | 10/10 | 30.973 [30.627–31.729] | 40.946 [40.601–41.653] | 10/10 | 0/10 | 10/10 |
+| Faulty-package rollback | 5/5 | 1.131 [1.126–1.140] | 11.148 [11.106–11.619]* | 5/5 | 5/5 | 5/5 |
 
-Session continuity refers to the original research thread, and process continuity refers to the original application process. *The rollback value marks completion of full recovery verification, including the first plot.
+Session and process preservation refer to the original research thread and application process, respectively. For faulty-package rollback, version readiness measures the time to restore the previous stable version to readiness (median 1.131 s). \*The rollback verified-plot time includes full recovery verification.
 
-Blind evaluation on the five scenarios that directly exercised the plotting plugin (H03, H04, H09, H10 and H12) favored feedback in three of five trials, with no declines, a highest endpoint score of 2/5 and a source baseline of 0/5. The other seven scenarios, whose verdicts are also archived in the public repository, tested axis limits and empty-input behavior in a calibration script held fixed across plugin versions and did not distinguish those versions.
+## Case value
 
-## H.4 Case value
+Runtime self-evolution lets a research workspace extend and refine its capabilities during ongoing analysis, avoiding an application restart while preserving the full chain of evidence. Both in-session activation and cold restart preserved the research session and complete provenance in 10/10 runs. In-session activation kept the application process and live interface continuous and reduced the median wait for capability readiness from 30.973 s to 0.932 s. Researchers could rerun the analysis in the original session and compare new and earlier artifacts using the recorded inputs, invocations, and active capability versions.
 
-Live in-session activation lets researchers correct a plotting capability at the point where the defect affects their work. Through the DSH plugin interface, a signed repair can become available in the original session, where the researcher can rerun the analysis and inspect the updated artifacts alongside earlier results. The provenance record connects each artifact to its inputs, invocation and active plugin version, allowing the two results to be reviewed under their respective execution conditions.
-
-The measurements cover one plotting plugin on one host. The experiment used sandboxed workspaces under a single user account, and its isolation evidence applies to that boundary.
-
-## H.5 Data and code availability
+## Data and code availability
 
 The public repository archives the calibration inputs and reference implementation, acceptance specifications and verdicts, paired timing measurements, provenance summaries and figure source. [SciForge self-evolution repository](https://github.com/jiweichen28-web/sciforge-self-evolution)

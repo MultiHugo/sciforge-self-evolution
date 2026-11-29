@@ -157,7 +157,7 @@ def update(fig, ax, metrics, h2):
     ax.text(.74, .53, f"Paired median A − B  {delta:.3f} s".replace("-", "−"),
             transform=ax.transAxes, ha="center", va="center", color=INK)
     ax.set(xlim=(-.38, 2.38), ylim=(0, 36), ylabel="Version readiness (s)")
-    ax.set_xticks([0, 1, 2], ["A\nLive activation", "B\nCold restart", "Rollback"])
+    ax.set_xticks([0, 1, 2], ["A\nIn-session activation", "B\nCold restart", "Rollback"])
     ax.set_yticks([0, 10, 20, 30])
     style_axis(ax)
     handles = [Line2D([], [], color=color, lw=1.3) for color in colors.values()]
@@ -172,7 +172,7 @@ def update(fig, ax, metrics, h2):
     metrics.text(.56, .81, "Version\nready", ha="center", va="center", weight="bold")
     metrics.text(.86, .81, "Verified\nplot*", ha="center", va="center", weight="bold")
     metrics.plot([0, 1], [.68, .68], color="#c9d5da", lw=.65)
-    for i, label in enumerate(("Live activation", "Cold restart", "Rollback")):
+    for i, label in enumerate(("In-session activation", "Cold restart", "Rollback")):
         y = .56 - .17 * i
         metrics.text(0, y, label, va="center")
         for x, value in zip((.56, .86), (readiness[i], first[i])):
@@ -200,7 +200,7 @@ def main():
     heading(fig, .689, "b", "Paired public acceptance and compute cost")
     paired_cost(fig, fig.add_axes([.081, .374, .387, .239]),
                 fig.add_axes([.565, .374, .398, .239]), h1)
-    heading(fig, .313, "c", f"Same-package live activation and cold restart ({h2['ab']['complete_pairs']} pairs), and rollback")
+    heading(fig, .313, "c", f"Same-package in-session activation and cold restart ({h2['ab']['complete_pairs']} pairs), and rollback")
     update(fig, fig.add_axes([.081, .103, .449, .144]),
            fig.add_axes([.590, .099, .364, .163]), h2)
     save_figure(fig, args.output_dir, "figure_H2")

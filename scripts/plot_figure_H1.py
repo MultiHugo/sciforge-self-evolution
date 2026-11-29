@@ -86,7 +86,7 @@ def workflow():
     box(center, upper, "Agent repair", "Edit plugin source and\nbuild the candidate locally")
     box(right, upper, "Independent acceptance", "Run automated checks on\nthe candidate", TEAL, "#eaf5f2")
     box(right, lower, "Human approval", "Review and authorize\nthe signed package")
-    box(center, lower, "Live in-session activation", "Verify the signed package\nand advance the runtime version")
+    box(center, lower, "In-session activation", "Verify the signed package\nand advance the runtime version")
     box(left, lower, "Rerun the research task", "Use the active plugin and\ncomplete artifact provenance", TEAL, "#eaf5f2")
     box(center, .19, "Automatic rollback", "Block the failed activation\nand restore the stable version", RUST, "#fbf1eb")
 

@@ -1,14 +1,14 @@
-# SciForge live in-session plugin repair
+# SciForge runtime self-evolution within active sessions
 
-Appendix H examines whether SciForge can repair a scientific plotting plugin, activate a signed revision in an active research session and preserve the provenance of earlier figures. The calibration case starts with uncertainty bars omitted from a multi-panel plot. A research agent repairs the plugin, an independent evaluator checks candidate behavior and a human approves the signed package for activation. [Appendix H](outputs/appendix_H_final.en.md)
+The DSH plugin architecture enables SciForge to improve runtime capabilities in an active research session while preserving its chain of evidence. Appendix H uses a scientific plotting plugin to demonstrate the loop from autonomous repair and independent acceptance to human-authorized in-session activation and automatic rollback. [Appendix H](outputs/appendix_H_final.en.md)
 
-![Fig. H1. DSH plugin repair, live activation and automatic rollback.](outputs/figures/figure_H1.png)
+![Fig. H1. DSH runtime self-evolution within an active SciForge session.](outputs/figures/figure_H1.png)
 
 ## Results
 
-Live activation reached version readiness in a median of 0.932 s, compared with 30.973 s for installation and cold application restart in ten counterbalanced comparisons of the same signed package. The median paired difference was −30.032 s. All five controlled activation faults restored the stable version, with a median readiness time of 1.131 s and full recovery verification at 11.148 s. The cold path recovered the research thread in a new application process. [Timing and continuity records](outputs/tables/table_H2_summary.json)
+Three of five feedback-guided endpoints and one of five no-feedback endpoints passed all eight public scenarios, compared with five passes for the rebuilt source baseline. On five hidden plotting scenarios, feedback improved the score in three paired trials and tied in two. The highest endpoint score was 2/5, with a baseline of 0/5. Feedback used 2.3–5.3 times as many follow-up output tokens in four trials. [Public trial data](outputs/tables/table_H1_data.json) · [Per-scenario blind verdicts](outputs/tables/blind_eval_summary.json)
 
-Three of five feedback-guided endpoints and one of five no-feedback endpoints passed all eight public scenarios, compared with five passes for the rebuilt source baseline. On the five plugin-scoped blind scenarios, feedback improved the score in three paired trials and tied in two. Table H1 reports paired token and agent-time costs. [Public trial data](outputs/tables/table_H1_data.json) · [Per-scenario blind verdicts](outputs/tables/blind_eval_summary.json)
+In-session activation reached version readiness in a median of 0.932 s, compared with 30.973 s for installation and cold application restart in ten counterbalanced comparisons of the same signed package. The median paired difference was −30.032 s. Both paths preserved the research session and its provenance in all ten runs. In-session activation also kept the application process and live interface continuous. All five controlled activation faults restored the stable version, with median readiness at 1.131 s and full recovery verification at 11.148 s. [Timing and continuity records](outputs/tables/table_H2_summary.json)
 
 ![Fig. H2. Public acceptance, paired repair cost, and activation and rollback timings.](outputs/figures/figure_H2.png)
 
