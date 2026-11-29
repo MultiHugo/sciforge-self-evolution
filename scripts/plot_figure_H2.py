@@ -1,267 +1,209 @@
-"""Render Fig. H2 and Fig. S1 from the archived trial and update evidence."""
+"""Render public acceptance, agent cost and runtime measurements for Fig. H2."""
 import argparse
-import atexit
 import json
-import os
 from pathlib import Path
 from statistics import median
-from tempfile import TemporaryDirectory
-import xml.etree.ElementTree as ET
 
-if __name__ == "__main__" and "MPLCONFIGDIR" not in os.environ:
-    cache = TemporaryDirectory(prefix="sciforge-mpl-")
-    os.environ["MPLCONFIGDIR"] = cache.name
-    atexit.register(cache.cleanup)
-
-import matplotlib
-
-matplotlib.use("Agg")
+from plot_figure_H1 import GRAY, INK, NAVY, OUTPUT, RUST, TEAL, save_figure
 
 import matplotlib.pyplot as plt
-from matplotlib.colors import LinearSegmentedColormap
+from matplotlib.lines import Line2D
 from matplotlib.patches import Rectangle
-from PIL import Image, ImageChops
 
-HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent
-TABLES = ROOT / "outputs/tables"
-ROUND_LEDGER = ROOT / "provenance/public_rounds_T01_T05.json"
+ROOT = Path(__file__).resolve().parents[2]
 STAGES = ("round1", "no_feedback", "with_feedback")
-DPI = 600
-INK = "#192b37"
-GRAY = "#50626e"
-TEAL = "#11746e"
-BLUE = "#245787"
-FAIL = "#f5dfd0"
-PASS = "#b1dcd3"
-INVALID = "#e1e6e9"
-RATE_MAP = LinearSegmentedColormap.from_list("acceptance", ["#f5f7f7", PASS])
+SCENARIOS = {
+    "P01": "Baseline\ncalibration",
+    "P02": "Multi-panel\nerror bars",
+    "P03": "Asymmetric\nintervals\n& legend",
+    "P04": "Missing\ninstrument\ngroup",
+    "P05": "Bias and\nunit labels",
+    "P06": "Upgrade &\nold-figure\nprovenance",
+    "P07": "Repeated\ninvocation",
+    "P08": "New-figure\nprovenance",
+}
+COLORS = ("#245f86", "#87502c", "#833d72", "#16756b", "#526532")
+MARKERS = ("o", "s", "^", "D", "P")
 
 
 def load(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def data():
-    h1 = load(TABLES / "table_H1_data.json")
-    blind = load(TABLES / "blind_eval_summary.json")
-    ledger = load(ROUND_LEDGER)
-    baseline = ledger["baseline"]
+def evidence():
+    if Path(__file__).resolve().parent.name == "figures":
+        formal = ROOT / "formal"
+        baseline_path = formal / "stage_b_full_evaluator_preflight/p04_fixed_replay/public/result.json"
+        return (load(formal / "trials/table_H1_data.json"), load(baseline_path),
+                load(formal / "updates/table_H2_data.json"))
+    repo = Path(__file__).resolve().parents[1]
+    tables = repo / "outputs/tables"
+    return (load(tables / "table_H1_data.json"),
+            load(repo / "provenance/public_rounds_T01_T05.json")["baseline"],
+            load(tables / "table_H2_summary.json"))
+
+
+def heading(fig, y, letter, title):
+    fig.text(.028, y, letter, fontsize=12, weight="bold", va="center")
+    fig.text(.068, y, title, fontsize=9.5, weight="bold", va="center")
+
+
+def acceptance(fig, ax, h1, baseline):
+    ids = tuple(SCENARIOS)
+    assert set(ids) == baseline["scenarios"].keys()
     assert baseline["candidate_id"] == h1["baseline"]["package_sha256"]
-    public = ledger["trials"]
-    return h1, blind, baseline, public, load(TABLES / "table_H2_summary.json")
-
-
-def percent_cell(ax, x, y, score, denominator, invalid=False):
-    color = INVALID if invalid else RATE_MAP(score / denominator)
-    ax.add_patch(Rectangle((x - .47, y - .44), .94, .88, facecolor=color, edgecolor="none"))
-    label = f"{score}/{denominator}" + ("*" if invalid else "")
-    ax.text(x, y, label, ha="center", va="center", fontweight="bold", fontsize=7.4)
-
-
-def matrix(ax, row_labels, column_labels):
-    ax.set(xlim=(-.5, len(column_labels) - .5),
-           ylim=(len(row_labels) - .5, -.5))
-    ax.set_xticks(range(len(column_labels)), column_labels)
-    ax.set_yticks(range(len(row_labels)), row_labels)
-    ax.xaxis.tick_top()
-    ax.tick_params(axis="both", length=0, pad=3)
-    ax.set_frame_on(False)
-
-
-def trial_heatmap(ax, baseline, rounds, trial):
-    scenarios = list(baseline["scenarios"])
-    baseline_passes = {name: result["passed"] for name, result in baseline["scenarios"].items()}
-    rows = [("Baseline", baseline_passes, baseline["public_passed"], False)]
-    for stage, short in (("round1", "Round 1"), ("no_feedback", "NF"), ("with_feedback", "WF")):
-        for index, row in enumerate(rounds[stage], 1):
-            label = short if stage == "round1" else f"{short} {index}"
-            invalid = (
-                stage == "round1" and trial["round1"]["status"] == "no_compliant_submission"
-            )
-            rows.append((label, row["scenarios"], row["public_passed"], invalid))
-
-    matrix(ax, [row[0] for row in rows], [*scenarios, "Passes"])
-    for y, (_, scores, total, invalid) in enumerate(rows):
-        assert sum(scores.values()) == total
-        for x, scenario in enumerate(scenarios):
-            passed = scores[scenario]
-            color = INVALID if invalid else PASS if passed else FAIL
-            ax.add_patch(Rectangle((x - .46, y - .43), .92, .86, color=color, lw=0))
-            ax.text(x, y, "·" if invalid else "+" if passed else "−",
-                    ha="center", va="center", fontsize=7.4, color=INK)
-        percent_cell(ax, len(scenarios), y, total, len(scenarios), invalid)
-    for y in (1.5, 4.5):
-        ax.axhline(y, color="#a1adb2", lw=.55)
-
-
-def endpoint_matrix(ax, h1, denominator):
+    assert baseline["public_passed"] == h1["baseline"]["public_passed"]
     trials = h1["trials"]
-    matrix(ax, list(trials), ["Base", "R1", "NF", "WF"])
-    for y, trial in enumerate(trials.values()):
-        percent_cell(ax, 0, y, h1["baseline"]["public_passed"], denominator)
-        for x, stage in enumerate(STAGES, 1):
-            endpoint = trial[stage]
-            percent_cell(ax, x, y, endpoint["public_passed"], denominator,
-                         endpoint["status"] == "no_compliant_submission")
+    endpoints = [trial["with_feedback"] for trial in trials.values()]
+    rows = [("Source baseline", {k: v["passed"] for k, v in baseline["scenarios"].items()},
+             baseline["public_passed"])]
+    for trial, endpoint in zip(trials, endpoints):
+        final = endpoint["rounds"][-1]
+        rows.append((trial, final["public_scenarios"], endpoint["public_passed"]))
+    for row, (_, scores, passed) in enumerate(rows):
+        assert sum(scores.values()) == passed
+        for col, scenario in enumerate(ids):
+            yes = scores[scenario]
+            ax.add_patch(Rectangle((col - .46, row - .42), .92, .84,
+                                   facecolor="#d1eae2" if yes else "#f2e4d9", linewidth=0))
+            ax.text(col, row, "+" if yes else "−", ha="center", va="center",
+                    color=TEAL if yes else RUST, fontsize=8)
+        ax.text(len(ids), row, f"{passed}/{len(ids)}", ha="center", va="center", weight="bold")
+
+    labels = [*SCENARIOS.values(), "Passes"]
+    ax.set(xlim=(-.5, len(ids) + .5), ylim=(len(rows) - .5, -.5))
+    ax.set_xticks(range(len(labels)), labels)
+    ax.set_yticks(range(len(rows)), [row[0] for row in rows])
+    ax.xaxis.tick_top()
+    ax.tick_params(length=0, pad=4)
+    ax.set_frame_on(False)
+    ax.axhline(.5, color="#c9d5da", lw=.7)
+    fig.text(.075, .735, "+  Pass", color=TEAL)
+    fig.text(.156, .735, "−  Fail", color=RUST)
+    t02 = trials["T02"]
+    scores = [t02["round1"]["public_passed"],
+              *(r["public_passed"] for r in t02["with_feedback"]["rounds"])]
+    fig.text(.285, .735, "T02 with feedback   " + " → ".join(f"{n}/{len(ids)}" for n in scores),
+             weight="bold")
+    fig.text(.714, .735, "Trial rows are feedback endpoints", color=GRAY)
 
 
-def heading(fig, x, y, letter, title):
-    fig.text(x, y, letter, fontsize=12, weight="bold", va="center")
-    fig.text(x + .035, y, title, fontsize=9.2, weight="bold", va="center")
-
-
-def key(fig, x, y):
-    fig.text(x, y, "+  Pass", bbox={"facecolor": PASS, "edgecolor": "none", "pad": 1.8})
-    fig.text(x + .081, y, "−  Fail", bbox={"facecolor": FAIL, "edgecolor": "none", "pad": 1.8})
-    fig.text(x + .159, y, "·  No compliant submission",
-             bbox={"facecolor": INVALID, "edgecolor": "none", "pad": 1.8})
-
-
-def pair_axes(ax):
-    ax.spines[["top", "right", "bottom"]].set_visible(False)
-    ax.spines["left"].set_color("#89979e")
-    ax.tick_params(axis="x", length=0)
-    ax.tick_params(axis="y", length=2.2, color="#89979e")
-    ax.grid(axis="y", color="#dce4e7", lw=.55)
+def style_axis(ax, grid="y"):
+    ax.spines[["top", "right"]].set_visible(False)
+    ax.spines[["left", "bottom"]].set_color("#8999a1")
+    ax.tick_params(length=2.5, color="#8999a1")
     ax.set_axisbelow(True)
+    ax.grid(axis=grid, color="#e0e7e9", lw=.65)
 
 
-def hidden_panel(fig, ax, blind):
-    base = blind["baseline"]
-    denominator = len(base["hidden_scenarios"])
-    colors = ["#24706f", "#ac5b2c", "#5777a4", "#795783", "#607042"]
-    markers = ["o", "s", "^", "v", "P"]
-    score_rows = []
-    for index, (trial, endpoints) in enumerate(blind["trials"].items()):
-        scores = [endpoints[stage]["hidden_passed"] for stage in STAGES]
-        offset = (index - (len(blind["trials"]) - 1) / 2) * .069
-        ax.plot([stage + offset for stage in (1, 2, 3)], scores, color=colors[index],
-                marker=markers[index], ms=4, lw=.85, alpha=.85, label=trial)
-        score_rows.append(scores)
-    baseline_score = base["hidden_passed"]
-    medians = [baseline_score, *(median(column) for column in zip(*score_rows))]
-    ax.scatter(range(4), medians, marker="D", s=22, facecolor="white",
-               edgecolor=INK, linewidth=.85, zorder=5, label="Median")
-    ax.text(0, baseline_score + .26, f"{baseline_score}/{denominator}", ha="center", color=GRAY)
-    top = max(max(row) for row in score_rows)
-    ax.set(xlim=(-.26, 3.25), ylim=(-.32, top + .55), ylabel=f"Hidden passes (of {denominator})")
-    ax.set_xticks(range(4), ["Baseline", "Round 1", "No feedback", "With feedback"])
-    ax.set_yticks(range(top + 1))
-    pair_axes(ax)
-    ax.legend(loc="upper left", ncols=3, fontsize=6.5, frameon=False,
-              handlelength=1.2, columnspacing=.8, borderpad=.1)
-    for y, label, field in ((.074, "WF − NF", "paired_primary"),
-                            (.043, "WF − R1", "paired_secondary")):
-        row = blind[field]
-        fig.text(.084, y, f"{label}   median {row['median']:+g}  ·  "
-                 f"{row['improved']} improved / {row['tied']} tied / {row['declined']} declined")
+def paired_cost(fig, ax, costs, h1):
+    for index, (label, trial) in enumerate(h1["trials"].items()):
+        scores = [trial[stage]["public_passed"] for stage in STAGES]
+        offset = (index - 2) * .075
+        x = [position + offset for position in range(len(STAGES))]
+        color, marker = COLORS[index], MARKERS[index]
+        truncated = trial["round1"]["status"] == "no_compliant_submission"
+        ax.plot(x, scores, color=color, marker=marker, ms=4.4, lw=1, label=label,
+                linestyle="--" if truncated else ":" if label == "T05" else "-",
+                clip_on=False)
+        if truncated:
+            ax.annotate(f"{label} token cap", (x[0], scores[0]), xytext=(15, 11),
+                        textcoords="offset points", fontsize=7, color=color)
+        nf, wf = (trial[stage]["output_tokens"] for stage in STAGES[1:])
+        costs.barh(index - .15, nf / 1000, height=.25, color="#9cafbf")
+        costs.barh(index + .15, wf / 1000, height=.25, color=TEAL)
+        costs.text(max(nf, wf) / 1000 + .8, index, f"{wf / nf:.1f}×",
+                   va="center", color=INK, fontsize=7.3)
+    ax.set(xlim=(-.27, 2.27), ylim=(0, 8), ylabel="Public passes")
+    ax.set_xticks(range(3), ["Round 1", "No feedback", "Feedback-guided"])
+    ax.set_yticks(range(9))
+    style_axis(ax)
+    handles, labels = ax.get_legend_handles_labels()
+    fig.legend(handles, labels, loc="center left", bbox_to_anchor=(.076, .643),
+               ncols=5, frameon=False, handlelength=1.3, columnspacing=.8, borderaxespad=0)
+
+    costs.set(xlim=(0, 54), ylim=(4.55, -.55), xlabel="Follow-up output tokens (thousands)")
+    costs.set_xticks([0, 10, 20, 30, 40, 50])
+    costs.set_yticks(range(len(h1["trials"])), tuple(h1["trials"]))
+    style_axis(costs, grid="x")
+    fig.legend([Rectangle((0, 0), 1, 1, color=color) for color in ("#9cafbf", TEAL)],
+               ["No feedback", "Feedback-guided"], loc="center left",
+               bbox_to_anchor=(.555, .643), ncols=2, frameon=False,
+               handlelength=1.0, columnspacing=1.0, borderaxespad=0)
 
 
-def update_panel(fig, ax, h2):
+def update(fig, ax, metrics, h2):
+    ab, rollback = h2["ab"], h2["rollback"]
     pairs = h2["figure_H2c"]["pairs"]
-    colors = {"AB": BLUE, "BA": "#81919f"}
+    colors = {"AB": NAVY, "BA": "#8a9baa"}
     for index, pair in enumerate(pairs):
+        offset = (index - (len(pairs) - 1) / 2) * .031
         values = [pair[path]["readiness_ms"] / 1000 for path in ("A", "B")]
-        offset = (index - (len(pairs) - 1) / 2) * .020
-        ax.plot([offset, 1 + offset], values, "o-", lw=.65, ms=2.6,
-                color=colors[pair["order"]], alpha=.60)
-    ab = h2["ab"]
-    for x, path in enumerate(("A", "B")):
-        value = ab["paths"][path]["readiness_ms_complete_pairs"]["median"] / 1000
-        ax.scatter(x, value, marker="D", s=26, facecolor="white",
-                   edgecolor=INK, linewidth=.9, zorder=5)
-        ax.annotate(f"{value:.3f} s", (x, value), xytext=(-7 if path == "A" else 0, 9),
-                    textcoords="offset points", ha="center", color=INK, weight="bold")
+        ax.plot([offset, 1 + offset], values, "o-", lw=.75, ms=2.6,
+                color=colors[pair["order"]], alpha=.65)
+    rollback_ready = [run["baseline_ready_ms"] for run in rollback["attempts"]]
+    ax.scatter([2 + (i - 2) * .048 for i in range(len(rollback_ready))],
+               [ms / 1000 for ms in rollback_ready],
+               c=TEAL, s=10, linewidth=0, zorder=4)
+    readiness = [ab["paths"][path]["readiness_ms_complete_pairs"]["median"]
+                 for path in ("A", "B")] + [median(rollback_ready)]
+    first = [ab["paths"][path]["ui_first_correct_figure_ms_complete_pairs"]["median"]
+             for path in ("A", "B")] + [rollback["recovery_ms"]["median"]]
+    for x, ms in enumerate(readiness):
+        ax.scatter(x, ms / 1000, marker="D", s=24, facecolor="white", edgecolor=INK,
+                   linewidth=.9, zorder=5)
+
     delta = ab["a_minus_b_readiness_ms"]["median"] / 1000
-    ax.text(.94, .39, f"Paired median A − B\n{delta:.3f} s".replace("-", "−"),
-            ha="right", va="center", transform=ax.transAxes, linespacing=1.4, color=GRAY)
-    ax.set(xlim=(-.22, 1.22), ylim=(-1.5, 38), ylabel="Target version ready (s)")
-    ax.set_xticks([0, 1], ["A · In-session activation", "B · Restart + load"])
-    ax.set_yticks(range(0, 31, 10))
-    pair_axes(ax)
-    paths = [ab["paths"][path] for path in ("A", "B")]
-    first = [f"{row['ui_first_correct_figure_ms_complete_pairs']['median'] / 1000:.3f} s" for row in paths]
-    continuity = [f"{row['same_renderer_session_count']}/{row['denominator']}" for row in paths]
-    assert all(row["same_renderer_session_count"] == row["same_pid_count"] for row in paths)
-    rb = h2["rollback"]
-    fig.text(.575, .095, f"First correct figure, median     {' vs '.join(first)}")
-    fig.text(.575, .066, f"Same renderer session & PID     {' vs '.join(continuity)}")
-    fig.text(.575, .037, f"Rollback     {rb['successes']}/{rb['denominator']} recovered  ·  "
-             f"{rb['recovery_ms']['median'] / 1000:.3f} s median")
+    ax.text(.74, .53, f"Paired median A − B  {delta:.3f} s".replace("-", "−"),
+            transform=ax.transAxes, ha="center", va="center", color=INK)
+    ax.set(xlim=(-.38, 2.38), ylim=(0, 36), ylabel="Version readiness (s)")
+    ax.set_xticks([0, 1, 2], ["A\nLive activation", "B\nCold restart", "Rollback"])
+    ax.set_yticks([0, 10, 20, 30])
+    style_axis(ax)
+    handles = [Line2D([], [], color=color, lw=1.3) for color in colors.values()]
+    handles += [Line2D([], [], color=INK, marker="D", markerfacecolor="white",
+                       linestyle="none", markersize=4)]
+    fig.legend(handles, ["AB order", "BA order", "Median"], loc="center left",
+               bbox_to_anchor=(.077, .269), ncols=3, frameon=False,
+               handlelength=1.2, columnspacing=1.1, borderaxespad=0)
 
-
-def save(fig, stem, output_dir):
-    fig.set_dpi(DPI)
-    fig.canvas.draw()
-    renderer = fig.canvas.get_renderer()
-    bounds = fig.bbox.padded(-2)
-    for label in fig.findobj(plt.Text):
-        if label.get_visible() and label.get_text().strip():
-            box = label.get_window_extent(renderer)
-            assert bounds.contains(*box.min) and bounds.contains(*box.max), (
-                f"{stem}: clipped text {label.get_text()!r} at {box.bounds}"
-            )
-
-    png = output_dir / f"{stem}.png"
-    svg = output_dir / f"{stem}.svg"
-    fig.savefig(png, dpi=DPI)
-    fig.savefig(svg, metadata={"Date": None})
-    expected = tuple(round(value * DPI) for value in fig.get_size_inches())
-    with Image.open(png) as image:
-        assert image.size == expected
-        assert all(abs(value - DPI) < 1 for value in image.info["dpi"])
-        rgb = image.convert("RGB")
-        assert ImageChops.difference(rgb, Image.new("RGB", image.size, "white")).getbbox()
-    with Image.open(png) as image:
-        image.verify()
-    root = ET.parse(svg).getroot()
-    assert root.tag.endswith("}svg") and len(list(root)) > 1 and root.get("viewBox")
-    print(f"{stem}: {expected[0]} × {expected[1]} px at {DPI} dpi; nonblank PNG, "
-          "valid SVG and all text within canvas")
-    plt.close(fig)
+    metrics.set_axis_off()
+    metrics.text(0, 1.01, "Median elapsed time (s)", weight="bold", va="top")
+    metrics.text(.56, .81, "Version\nready", ha="center", va="center", weight="bold")
+    metrics.text(.86, .81, "Verified\nplot*", ha="center", va="center", weight="bold")
+    metrics.plot([0, 1], [.68, .68], color="#c9d5da", lw=.65)
+    for i, label in enumerate(("Live activation", "Cold restart", "Rollback")):
+        y = .56 - .17 * i
+        metrics.text(0, y, label, va="center")
+        for x, value in zip((.56, .86), (readiness[i], first[i])):
+            metrics.text(x, y, f"{value / 1000:.3f}", ha="center", va="center")
+    metrics.text(0, .054, f"{rollback['successes']}/{rollback['denominator']} controlled faults recovered",
+                 color=TEAL, weight="bold", va="center")
+    metrics.set(xlim=(0, 1), ylim=(0, 1))
+    fig.text(.069, .031, "* Rollback includes recovery checks. Plot replay adds ~10.0 s "
+             "(10,000 bootstrap resamples and Matplotlib rendering).", color=GRAY, fontsize=7)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output-dir", required=True, type=Path)
+    parser.add_argument("--output-dir", type=Path, default=OUTPUT)
     args = parser.parse_args()
-    args.output_dir.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({
         "font.family": "DejaVu Sans", "font.size": 7, "text.color": INK,
         "axes.labelcolor": INK, "xtick.color": INK, "ytick.color": INK,
-        "axes.linewidth": .6, "svg.fonttype": "path", "svg.hashsalt": "SciForge-Stage-D",
+        "axes.linewidth": .6, "svg.fonttype": "path", "svg.hashsalt": "sciforge-appendix-H2",
     })
-    h1, blind, baseline, public, h2 = data()
-    fig = plt.figure(figsize=(7.2, 6.65), facecolor="white")
-    heading(fig, .035, .961, "a", "Per-round public acceptance")
-    fig.text(.082, .909, "T02 · Scenario-level trajectory", weight="bold", fontsize=8)
-    fig.text(.652, .909, "T01–T05 · Endpoint summary", weight="bold", fontsize=8)
-    trial_heatmap(fig.add_axes([.085, .531, .48, .345]), baseline, public["T02"], h1["trials"]["T02"])
-    endpoint_matrix(fig.add_axes([.654, .620, .311, .256]), h1, len(baseline["scenarios"]))
-    fig.text(.654, .574, "R1  First round     NF  No feedback\nWF  With feedback", linespacing=1.5)
-    fig.text(.654, .534, "* T03 R1 reached its token cap.", color=GRAY)
-    key(fig, .084, .502)
-    heading(fig, .035, .444, "b", "Paired hidden acceptance")
-    heading(fig, .522, .444, "c", f"Same-package update · {h2['ab']['complete_pairs']} AB/BA pairs")
-    hidden_panel(fig, fig.add_axes([.084, .172, .365, .238]), blind)
-    update_panel(fig, fig.add_axes([.575, .172, .388, .238]), h2)
-    save(fig, "figure_H2", args.output_dir)
-
-    supplement = plt.figure(figsize=(7.2, 6.9), facecolor="white")
-    supplement.text(.035, .965, "Public acceptance by trial and round", fontsize=11, weight="bold")
-    for index, (trial, rounds) in enumerate(public.items()):
-        x = .083 + (index % 2) * .478
-        top = .880 - (index // 2) * .285
-        supplement.text(x, top + .035, trial, fontsize=8.5, weight="bold")
-        ax = supplement.add_axes([x, top - .216, .40, .216])
-        trial_heatmap(ax, baseline, rounds, h1["trials"][trial])
-    supplement.text(.561, .345, "R1  First round\nNF  No feedback\nWF  With feedback",
-                    linespacing=1.6, va="top")
-    supplement.text(.561, .213, "* T03 R1 reached its token cap.\n   The protocol assigns 0/8.",
-                    color=GRAY, linespacing=1.6, va="top")
-    key(supplement, .561, .102)
-    save(supplement, "figure_S1_all_trials_heatmap", args.output_dir)
+    h1, baseline, h2 = evidence()
+    fig = plt.figure(figsize=(7.2, 7.55), facecolor="white")
+    heading(fig, .973, "a", "Public acceptance evolution across five trials")
+    acceptance(fig, fig.add_axes([.145, .765, .824, .134]), h1, baseline)
+    heading(fig, .689, "b", "Paired public acceptance and compute cost")
+    paired_cost(fig, fig.add_axes([.081, .374, .387, .239]),
+                fig.add_axes([.565, .374, .398, .239]), h1)
+    heading(fig, .313, "c", f"Same-package live activation and cold restart ({h2['ab']['complete_pairs']} pairs), and rollback")
+    update(fig, fig.add_axes([.081, .103, .449, .144]),
+           fig.add_axes([.590, .099, .364, .163]), h2)
+    save_figure(fig, args.output_dir, "figure_H2")
 
 
 if __name__ == "__main__":
