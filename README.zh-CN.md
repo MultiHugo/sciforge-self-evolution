@@ -10,7 +10,7 @@
 - [中文正文](appendix/case_text.zh.txt) · [英文正文](appendix/case_text.en.txt)
 - [中文 LaTeX](appendix/case_appendix.zh.tex) · [英文 LaTeX](appendix/case_appendix.en.tex)
 - [完整材料包](appendix/case-materials.zip)
-- [论文引用的固定版本](https://github.com/MultiHugo/sciforge-self-evolution/tree/appendix-2026-12-10)
+- [论文引用的固定版本](https://github.com/MultiHugo/sciforge-self-evolution/tree/appendix-2026-12-10-v1)
 
 ![受控自进化与用户反馈](appendix/figures/figure_1_feedback_and_evolution.svg)
 

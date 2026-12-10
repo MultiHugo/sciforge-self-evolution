@@ -10,7 +10,7 @@ This repository continues the same SciForge scientific-plotting case from evalua
 - [English text](appendix/case_text.en.txt) · [Chinese text](appendix/case_text.zh.txt)
 - [English LaTeX](appendix/case_appendix.en.tex) · [Chinese LaTeX](appendix/case_appendix.zh.tex)
 - [Complete appendix package](appendix/case-materials.zip)
-- [Frozen snapshot cited by the report](https://github.com/MultiHugo/sciforge-self-evolution/tree/appendix-2026-12-10)
+- [Frozen snapshot cited by the report](https://github.com/MultiHugo/sciforge-self-evolution/tree/appendix-2026-12-10-v1)
 
 ![Controlled evolution and centralized user feedback](appendix/figures/figure_1_feedback_and_evolution.svg)
 

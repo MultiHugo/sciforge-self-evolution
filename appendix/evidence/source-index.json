@@ -1,6 +1,6 @@
 {
   "case_repository": "https://github.com/MultiHugo/sciforge-self-evolution",
-  "case_snapshot": "appendix-2026-12-10",
+  "case_snapshot": "appendix-2026-12-10-v1",
   "base_repository": "https://github.com/jiweichen28-web/sciforge-self-evolution",
   "base_commit": "71f09166e17284c35a1427256ea90976fef25ea5",
   "claims": [

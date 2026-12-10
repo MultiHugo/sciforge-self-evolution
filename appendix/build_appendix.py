@@ -8,7 +8,7 @@ from svglib.svglib import svg2rlg
 import fitz
 
 ROOT = Path(__file__).resolve().parent
-CASE_URL = 'https://github.com/MultiHugo/sciforge-self-evolution/tree/appendix-2026-12-10'
+CASE_URL = 'https://github.com/MultiHugo/sciforge-self-evolution/tree/appendix-2026-12-10-v1'
 for d in ['figures','original-figures','evidence','preview']:
     (ROOT/d).mkdir(exist_ok=True)
 
@@ -133,7 +133,7 @@ CNPKG
 
 evidence={
  'case_repository':'https://github.com/MultiHugo/sciforge-self-evolution',
- 'case_snapshot':'appendix-2026-12-10',
+ 'case_snapshot':'appendix-2026-12-10-v1',
  'base_repository':'https://github.com/jiweichen28-web/sciforge-self-evolution',
  'base_commit':'71f09166e17284c35a1427256ea90976fef25ea5',
  'claims':[
@@ -150,7 +150,7 @@ evidence={
 (ROOT/'evidence/source-index.json').write_text(json.dumps(evidence,ensure_ascii=False,indent=2),encoding='utf-8')
 (ROOT/'preview/figure-qa.json').write_text(json.dumps(qa,indent=2),encoding='utf-8')
 (ROOT/'使用说明.txt').write_text('''本材料是同一科研绘图自进化案例的延续稿。公开仓库：https://github.com/MultiHugo/sciforge-self-evolution
-固定版本：appendix-2026-12-10。
+固定版本：appendix-2026-12-10-v1。
 
 正文：case_text.zh.txt（中文审阅）；case_text.en.txt（英文正文）。
 LaTeX：case_appendix.en.tex / case_appendix.zh.tex，可在技术报告 appendix 块中 input；引用 figures/*.pdf。

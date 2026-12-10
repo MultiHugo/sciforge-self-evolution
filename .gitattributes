@@ -1,0 +1,2 @@
+# Preserve published artifact bytes so SHA256SUMS.json verifies on every OS.
+appendix/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
