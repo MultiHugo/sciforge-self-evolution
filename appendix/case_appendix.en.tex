@@ -1,0 +1,68 @@
+% Appendix fragment: inherits numbering, fonts and caption style from the parent report.
+
+\section{Controlled evolution of a scientific plotting capability: from evaluator feedback to centralized maintenance}
+
+\label{app:plotting-evolution-extension}
+
+\subsection{Research setting and roles}
+
+Scientific plotting capabilities must preserve numerical results and uncertainty across layouts. This case began with a concrete defect: after 10,000 bootstrap resamples of 960 simulated calibration observations from three instruments, a data series displayed error bars in a single plot but lost them in a multi-panel figure. The team used this defect to study controlled capability revision and then added centralized feedback for everyday use. Researchers describe problems and approve report contents, the agent organizes invocation context or revises a candidate in a controlled workspace, an evaluator checks outputs, and maintainers own triage, responses and release decisions.
+
+
+\subsection{Workflow}
+
+The base experiment separated candidate generation, evaluation, further revision, human approval, activation and a verified rerun (Fig.~\ref{fig:plugin-evolution-1}). Each of five independent trials split from the same initial code and session state into paired branches with and without evaluator feedback, assessed on eight public and five hidden scenarios. We subsequently completed the transfer of check results in the revision workbench: when a user requests another revision, the preceding result accompanies the request to the agent. A successful check replaces the earlier result, and restoring a draft clears diagnostics for the discarded candidate. The next revision can thus address the current failure directly.
+
+
+For everyday use, the team centralized reports on a SciForge-owned server. Users describe a problem, review an agent-organized report or the preview in the plugin details page, and confirm submission. Each report is associated with a cloud account, plugin and version. Administrators search reports, assign responsibility, record investigation notes and respond; users follow progress in the desktop application. The deployment test submitted a report through the plugin details page and followed it through server storage, administrator processing, desktop display of the response and retrieval after a service restart (Fig.~\ref{fig:plugin-evolution-3}). This provides a concrete route from a user problem to maintainer follow-up.
+
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/figure_1_feedback_and_evolution.pdf}
+\caption{Controlled evolution and user feedback, extending the original H1 figure. Stages 1–4 show candidate revision, activation and recovery in the base experiment; stage 5 adds the server feedback path. Orange denotes failure feedback or follow-up maintenance, and green denotes verified outcomes and reporter responses. The final dashed box marks planned team repair and release.}
+\label{fig:plugin-evolution-1}
+\end{figure}
+\clearpage
+
+\clearpage
+
+\subsection{Key results}
+
+In the base experiment, the rebuilt baseline passed five of eight public scenarios. Three of the five feedback-guided endpoints passed all eight, compared with one endpoint without feedback. T02 showed the largest difference: public acceptance was 8/8 with feedback and 3/8 without it, with corresponding hidden scores of 1/5 and 0/5. Across the five hidden evaluations, feedback-guided endpoints scored higher in three pairs and equally in two; the highest score was 2/5 (Fig.~\ref{fig:plugin-evolution-2}). Follow-up output-token use was approximately 2.3–5.3 times higher with feedback in four trials, showing how revision gains and invocation cost changed together.
+
+
+The runtime experiment compared the same signed package in ten counterbalanced pairs. Median version readiness was 0.93 s for in-session activation and 30.97 s for installation followed by a cold restart. Both paths retained the research session and complete provenance, while in-session activation also retained the running process. All five injected activation faults restored the stable version, with median readiness of 1.13 s. The feedback-service deployment imported two existing reports, accepted one new test report and recorded two administrator changes. The desktop displayed the public response and final closed status, and the report and response remained available after a service restart.
+
+
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/figure_2_archived_results.pdf}
+\caption{Paired candidate evaluation and version readiness. a, b, Public and hidden scenario counts across five trials; grey-blue and green denote branches without and with feedback, respectively, and orange dashed lines mark the rebuilt baseline. c, Median readiness, observed range and sample size for in-session activation, cold restart and fault rollback. Data are from the archived base experiment.}
+\label{fig:plugin-evolution-2}
+\end{figure}
+
+
+\subsection{Case value}
+
+The case establishes two explicit routes for improvement: an evaluator returns failures to the agent for further candidate revision, and researchers submit usage problems to the server for maintainer processing and responses. The workbench retains check results needed for revision, the feedback service retains reports and processing history, and the desktop presents progress to the reporter. A concrete plotting defect, its revision outcomes and subsequent usage reports therefore have identifiable records and handling points.
+
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/figure_3_server_feedback_sequence.pdf}
+\caption{Server feedback submission, processing and response. Three bands show messages among the user, gateway, database and administrator. The deployment on 8 December 2026 imported two reports, accepted one new test report and retained two administrator changes. Reports and public responses remained available after a service restart.}
+\label{fig:plugin-evolution-3}
+\end{figure}
+
+
+\subsection{Data and material availability}
+
+The bilingual reports, figures, data and generation scripts for this case are available at \url{https://github.com/MultiHugo/sciforge-self-evolution/tree/appendix-2026-12-10}.
+
+The repository preserves the original experimental records and attribution, together with a public acceptance summary for the feedback-service deployment.
+
+\FloatBarrier

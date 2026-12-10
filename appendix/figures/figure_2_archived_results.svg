@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="720" viewBox="0 0 1080 720" role="img"><title>Paired evaluation and runtime readiness</title><rect width="1080" height="720" fill="white"/>
+<text x="24" y="43" font-family="Arial" font-size="30" font-weight="bold" text-anchor="start" fill="#1B365D">Evaluation results &amp; runtime readiness</text>
+<rect x="26" y="74" width="18" height="12" rx="2" fill="#8492B4" stroke="none" stroke-width="1.2"/>
+<text x="54" y="86" font-family="Arial" font-size="16" font-weight="normal" text-anchor="start" fill="#465C76">No feedback</text>
+<rect x="208" y="74" width="18" height="12" rx="2" fill="#1B8A6B" stroke="none" stroke-width="1.2"/>
+<text x="236" y="86" font-family="Arial" font-size="16" font-weight="normal" text-anchor="start" fill="#465C76">Feedback-guided</text>
+<line x1="440" y1="80" x2="477" y2="80" stroke="#D97706" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="488" y="86" font-family="Arial" font-size="16" font-weight="normal" text-anchor="start" fill="#465C76">Rebuilt baseline</text>
+<text x="1056" y="86" font-family="Arial" font-size="16" font-weight="normal" text-anchor="end" fill="#465C76">5 paired trials</text>
+<rect x="24" y="112" width="504" height="376" rx="10" fill="#F7F9FC" stroke="#C8D4E3" stroke-width="1.2"/>
+<text x="46" y="146" font-family="Arial" font-size="22" font-weight="bold" text-anchor="start" fill="#1B365D">a   Public scenarios</text>
+<text x="506" y="146" font-family="Arial" font-size="15" font-weight="normal" text-anchor="end" fill="#465C76">Passed / 8</text>
+<line x1="96.0" y1="170" x2="96.0" y2="440" stroke="#DFE6EF" stroke-width="1"/>
+<text x="96.0" y="466" font-family="Arial" font-size="15" font-weight="normal" text-anchor="middle" fill="#465C76">0</text>
+<line x1="141.75" y1="170" x2="141.75" y2="440" stroke="#DFE6EF" stroke-width="1"/>
+<text x="141.75" y="466" font-family="Arial" font-size="15" font-weight="normal" text-anchor="middle" fill="#465C76">1</text>
+<line x1="187.5" y1="170" x2="187.5" y2="440" stroke="#DFE6EF" stroke-width="1"/>
+<text x="187.5" y="466" font-family="Arial" font-size="15" font-weight="normal" text-anchor="middle" fill="#465C76">2</text>
+<line x1="233.25" y1="170" x2="233.25" y2="440" stroke="#DFE6EF" stroke-width="1"/>
+<text x="233.25" y="466" font-family="Arial" font-size="15" font-weight="normal" text-anchor="middle" fill="#465C76">3</text>
+<line x1="279.0" y1="170" x2="279.0" y2="440" stroke="#DFE6EF" stroke-width="1"/>
+<text x="279.0" y="466" font-family="Arial" font-size="15" font-weight="normal" text-anchor="middle" fill="#465C76">4</text>
+<line x1="324.75" y1="170" x2="324.75" y2="440" stroke="#DFE6EF" stroke-width="1"/>
+<text x="324.75" y="466" font-family="Arial" font-size="15" font-weight="normal" text-anchor="middle" fill="#465C76">5</text>
+<line x1="370.5" y1="170" x2="370.5" y2="440" stroke="#DFE6EF" stroke-width="1"/>
+<text x="370.5" y="466" font-family="Arial" font-size="15" font-weight="normal" text-anchor="middle" fill="#465C76">6</text>
+<line x1="416.25" y1="170" x2="416.25" y2="440" stroke="#DFE6EF" stroke-width="1"/>
+<text x="416.25" y="466" font-family="Arial" font-size="15" font-weight="normal" text-anchor="middle" fill="#465C76">7</text>
+<line x1="462.0" y1="170" x2="462.0" y2="440" stroke="#DFE6EF" stroke-width="1"/>
+<text x="462.0" y="466" font-family="Arial" font-size="15" font-weight="normal" text-anchor="middle" fill="#465C76">8</text>
+<text x="78" y="204" font-family="Arial" font-size="16" font-weight="bold" text-anchor="end" fill="#192D47">T01</text>
+<rect x="96" y="184" width="320.25" height="13" rx="0" fill="#8492B4" stroke="none" stroke-width="1.2"/>
+<text x="424.25" y="196" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#192D47">7</text>
+<rect x="96" y="202" width="320.25" height="13" rx="0" fill="#1B8A6B" stroke="none" stroke-width="1.2"/>
+<text x="424.25" y="214" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#192D47">7</text>
+<text x="78" y="256" font-family="Arial" font-size="16" font-weight="bold" text-anchor="end" fill="#192D47">T02</text>
+<rect x="96" y="236" width="137.25" height="13" rx="0" fill="#8492B4" stroke="none" stroke-width="1.2"/>
+<text x="241.25" y="248" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#192D47">3</text>
+<rect x="96" y="254" width="366.0" height="13" rx="0" fill="#1B8A6B" stroke="none" stroke-width="1.2"/>
+<text x="470.0" y="266" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#192D47">8</text>
+<text x="78" y="308" font-family="Arial" font-size="16" font-weight="bold" text-anchor="end" fill="#192D47">T03</text>
+<rect x="96" y="288" width="366.0" height="13" rx="0" fill="#8492B4" stroke="none" stroke-width="1.2"/>
+<text x="470.0" y="300" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#192D47">8</text>
+<rect x="96" y="306" width="366.0" height="13" rx="0" fill="#1B8A6B" stroke="none" stroke-width="1.2"/>
+<text x="470.0" y="318" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#192D47">8</text>
+<text x="78" y="360" font-family="Arial" font-size="16" font-weight="bold" text-anchor="end" fill="#192D47">T04</text>
+<rect x="96" y="340" width="320.25" height="13" rx="0" fill="#8492B4" stroke="none" stroke-width="1.2"/>
+<text x="424.25" y="352" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#192D47">7</text>
+<rect x="96" y="358" width="366.0" height="13" rx="0" fill="#1B8A6B" stroke="none" stroke-width="1.2"/>
+<text x="470.0" y="370" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#192D47">8</text>
+<text x="78" y="412" font-family="Arial" font-size="16" font-weight="bold" text-anchor="end" fill="#192D47">T05</text>
+<rect x="96" y="392" width="320.25" height="13" rx="0" fill="#8492B4" stroke="none" stroke-width="1.2"/>
+<text x="424.25" y="404" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#192D47">7</text>
+<rect x="96" y="410" width="320.25" height="13" rx="0" fill="#1B8A6B" stroke="none" stroke-width="1.2"/>
+<text x="424.25" y="422" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#192D47">7</text>
+<line x1="324.75" y1="167" x2="324.75" y2="440" stroke="#D97706" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="552" y="112" width="504" height="376" rx="10" fill="#F7F9FC" stroke="#C8D4E3" stroke-width="1.2"/>
+<text x="574" y="146" font-family="Arial" font-size="22" font-weight="bold" text-anchor="start" fill="#1B365D">b   Hidden scenarios</text>
+<text x="1034" y="146" font-family="Arial" font-size="15" font-weight="normal" text-anchor="end" fill="#465C76">Passed / 5</text>
+<line x1="624.0" y1="170" x2="624.0" y2="440" stroke="#DFE6EF" stroke-width="1"/>
+<text x="624.0" y="466" font-family="Arial" font-size="15" font-weight="normal" text-anchor="middle" fill="#465C76">0</text>
+<line x1="697.2" y1="170" x2="697.2" y2="440" stroke="#DFE6EF" stroke-width="1"/>
+<text x="697.2" y="466" font-family="Arial" font-size="15" font-weight="normal" text-anchor="middle" fill="#465C76">1</text>
+<line x1="770.4" y1="170" x2="770.4" y2="440" stroke="#DFE6EF" stroke-width="1"/>
+<text x="770.4" y="466" font-family="Arial" font-size="15" font-weight="normal" text-anchor="middle" fill="#465C76">2</text>
+<line x1="843.6" y1="170" x2="843.6" y2="440" stroke="#DFE6EF" stroke-width="1"/>
+<text x="843.6" y="466" font-family="Arial" font-size="15" font-weight="normal" text-anchor="middle" fill="#465C76">3</text>
+<line x1="916.8" y1="170" x2="916.8" y2="440" stroke="#DFE6EF" stroke-width="1"/>
+<text x="916.8" y="466" font-family="Arial" font-size="15" font-weight="normal" text-anchor="middle" fill="#465C76">4</text>
+<line x1="990.0" y1="170" x2="990.0" y2="440" stroke="#DFE6EF" stroke-width="1"/>
+<text x="990.0" y="466" font-family="Arial" font-size="15" font-weight="normal" text-anchor="middle" fill="#465C76">5</text>
+<text x="606" y="204" font-family="Arial" font-size="16" font-weight="bold" text-anchor="end" fill="#192D47">T01</text>
+<rect x="624" y="184" width="73.2" height="13" rx="0" fill="#8492B4" stroke="none" stroke-width="1.2"/>
+<text x="705.2" y="196" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#192D47">1</text>
+<rect x="624" y="202" width="146.4" height="13" rx="0" fill="#1B8A6B" stroke="none" stroke-width="1.2"/>
+<text x="778.4" y="214" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#192D47">2</text>
+<text x="606" y="256" font-family="Arial" font-size="16" font-weight="bold" text-anchor="end" fill="#192D47">T02</text>
+<text x="632.0" y="248" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#192D47">0</text>
+<rect x="624" y="254" width="73.2" height="13" rx="0" fill="#1B8A6B" stroke="none" stroke-width="1.2"/>
+<text x="705.2" y="266" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#192D47">1</text>
+<text x="606" y="308" font-family="Arial" font-size="16" font-weight="bold" text-anchor="end" fill="#192D47">T03</text>
+<rect x="624" y="288" width="73.2" height="13" rx="0" fill="#8492B4" stroke="none" stroke-width="1.2"/>
+<text x="705.2" y="300" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#192D47">1</text>
+<rect x="624" y="306" width="73.2" height="13" rx="0" fill="#1B8A6B" stroke="none" stroke-width="1.2"/>
+<text x="705.2" y="318" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#192D47">1</text>
+<text x="606" y="360" font-family="Arial" font-size="16" font-weight="bold" text-anchor="end" fill="#192D47">T04</text>
+<rect x="624" y="340" width="73.2" height="13" rx="0" fill="#8492B4" stroke="none" stroke-width="1.2"/>
+<text x="705.2" y="352" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#192D47">1</text>
+<rect x="624" y="358" width="146.4" height="13" rx="0" fill="#1B8A6B" stroke="none" stroke-width="1.2"/>
+<text x="778.4" y="370" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#192D47">2</text>
+<text x="606" y="412" font-family="Arial" font-size="16" font-weight="bold" text-anchor="end" fill="#192D47">T05</text>
+<rect x="624" y="392" width="73.2" height="13" rx="0" fill="#8492B4" stroke="none" stroke-width="1.2"/>
+<text x="705.2" y="404" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#192D47">1</text>
+<rect x="624" y="410" width="73.2" height="13" rx="0" fill="#1B8A6B" stroke="none" stroke-width="1.2"/>
+<text x="705.2" y="422" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#192D47">1</text>
+<line x1="624.0" y1="167" x2="624.0" y2="440" stroke="#D97706" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="24" y="510" width="1032" height="187" rx="10" fill="#EBF8F3" stroke="#9CCBBA" stroke-width="1.2"/>
+<text x="46" y="544" font-family="Arial" font-size="22" font-weight="bold" text-anchor="start" fill="#1B365D">c   Version readiness</text>
+<text x="1034" y="544" font-family="Arial" font-size="16" font-weight="normal" text-anchor="end" fill="#465C76">Median and full range · seconds</text>
+<rect x="46" y="564" width="318" height="111" rx="8" fill="#FFFFFF" stroke="#C8D4E3" stroke-width="1.2"/>
+<text x="62" y="589" font-family="Arial" font-size="17" font-weight="bold" text-anchor="start" fill="#192D47">In-session activation</text>
+<text x="62" y="628" font-family="Arial" font-size="30" font-weight="bold" text-anchor="start" fill="#1B8A6B">0.93 s</text>
+<text x="348" y="626" font-family="Arial" font-size="15" font-weight="normal" text-anchor="end" fill="#465C76">n = 10</text>
+<text x="62" y="655" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#465C76">Range 0.923–0.964 s</text>
+<rect x="381" y="564" width="318" height="111" rx="8" fill="#FFFFFF" stroke="#C8D4E3" stroke-width="1.2"/>
+<text x="397" y="589" font-family="Arial" font-size="17" font-weight="bold" text-anchor="start" fill="#192D47">Cold restart</text>
+<text x="397" y="628" font-family="Arial" font-size="30" font-weight="bold" text-anchor="start" fill="#1B365D">30.97 s</text>
+<text x="683" y="626" font-family="Arial" font-size="15" font-weight="normal" text-anchor="end" fill="#465C76">n = 10</text>
+<text x="397" y="655" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#465C76">Range 30.627–31.729 s</text>
+<rect x="716" y="564" width="318" height="111" rx="8" fill="#FFFFFF" stroke="#C8D4E3" stroke-width="1.2"/>
+<text x="732" y="589" font-family="Arial" font-size="17" font-weight="bold" text-anchor="start" fill="#192D47">Fault rollback</text>
+<text x="732" y="628" font-family="Arial" font-size="30" font-weight="bold" text-anchor="start" fill="#1B8A6B">1.13 s</text>
+<text x="1018" y="626" font-family="Arial" font-size="15" font-weight="normal" text-anchor="end" fill="#465C76">n = 5</text>
+<text x="732" y="655" font-family="Arial" font-size="15" font-weight="normal" text-anchor="start" fill="#465C76">Range 1.126–1.140 s</text>
+</svg>

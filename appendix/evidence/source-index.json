@@ -1,0 +1,42 @@
+{
+  "case_repository": "https://github.com/MultiHugo/sciforge-self-evolution",
+  "case_snapshot": "appendix-2026-12-10",
+  "base_repository": "https://github.com/jiweichen28-web/sciforge-self-evolution",
+  "base_commit": "71f09166e17284c35a1427256ea90976fef25ea5",
+  "claims": [
+    {
+      "claim": "Calibration task and multi-panel error-bar defect",
+      "source": "provenance/phase0_probe_report.md; outputs/appendix_H_final.en.md",
+      "scope": "archived base experiment"
+    },
+    {
+      "claim": "Paired public/hidden scenario counts and follow-up token use",
+      "source": "evidence/table_H1_data.json",
+      "scope": "archived base experiment, redrawn without rerunning trials"
+    },
+    {
+      "claim": "Activation/cold-restart/rollback readiness",
+      "source": "evidence/table_H2_summary.json",
+      "scope": "archived base experiment, no new timing benchmark"
+    },
+    {
+      "claim": "Previous check result provided to further revision; stale feedback cleared",
+      "source": "evidence/workbench-update.json",
+      "scope": "implementation and focused regression; not a repeated five-trial experiment"
+    },
+    {
+      "claim": "2 migrated reports, 1 new report, 2 admin changes, reply persistence",
+      "source": "evidence/deployment-verification.json",
+      "scope": "live deployment acceptance on 2026-12-08"
+    }
+  ],
+  "not_demonstrated": [
+    "Multiple real reporters aggregated into a repair experiment",
+    "Scheduled daily reproduction",
+    "New plugin generated and released from the new server reports",
+    "Fresh full dialogue summarization recheck after this deployment",
+    "Windows local candidate isolation and self-evolution"
+  ],
+  "operational_note": "Fresh model execution encountered HTTP 429. This deployment acceptance submitted through the plugin detail form. Prior dialogue feedback was tested before the storage migration. No credentials, user tokens, server administrator notes or private report contents are packaged.",
+  "original_figures": "Unmodified copies, attributed to the base case and identified by repository commit."
+}

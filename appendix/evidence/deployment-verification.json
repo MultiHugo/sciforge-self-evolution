@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "version": "0.2.0",
+  "sourceState": "working tree snapshot bundled with source.zip; not a committed Cloud release",
+  "githubTokenInRuntime": false,
+  "databaseIntegrity": "ok",
+  "importedExistingReports": 2,
+  "httpChecks": {
+    "privateHealth": 200,
+    "cloudReadyz": 200,
+    "adminPage": 200,
+    "unauthenticatedAdmin": 401,
+    "secureCookieLogin": 200,
+    "afterLogout": 401,
+    "updateWithoutCsrf": 403,
+    "validUpdate": 200,
+    "staleUpdate": 409
+  },
+  "desktopFeedback": {
+    "entryPoint": "plugin detail form, native UI preview and confirmation",
+    "receiptObserved": true,
+    "publicResponseObserved": true,
+    "internalNoteAbsentFromRenderedUserHistory": true,
+    "survivedServiceRestart": true,
+    "finalStatus": "closed",
+    "revision": 2,
+    "auditEntries": 2,
+    "finalStatusObservedInDesktop": true
+  },
+  "limitations": [
+    "Fresh conversation/plugin execution was blocked by upstream model HTTP 429 after retries; Agent summarization was not revalidated in this deployment run.",
+    "Production administrator login and updates were tested over the same HTTPS session/API used by the admin UI. Interactive UI editing was tested locally before deployment; the deployed login page was visually verified."
+  ],
+  "publication_note": "Public acceptance summary. Deployment locations, credentials and report identifiers are omitted."
+}

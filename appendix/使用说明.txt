@@ -1,0 +1,13 @@
+本材料是同一科研绘图自进化案例的延续稿。公开仓库：https://github.com/MultiHugo/sciforge-self-evolution
+固定版本：appendix-2026-12-10。
+
+正文：case_text.zh.txt（中文审阅）；case_text.en.txt（英文正文）。
+LaTeX：case_appendix.en.tex / case_appendix.zh.tex，可在技术报告 appendix 块中 input；引用 figures/*.pdf。
+PDF：preview.en.pdf / preview.zh.pdf，为独立预览。预览暂从 Appendix A 编号，集成时继承报告编号，不擅自确定它为 H 或新案例编号。
+新增配图：figures 内三张 SVG，文字、线条和形状可编辑，同时提供矢量 PDF。
+原始配图：original-figures 内原仓库 H1、H2 SVG；H1 另有 draw.io 源。原图未改动，不代表新部署结果。
+证据：evidence/source-index.json 对应正文事实；paired-results.csv 是图 2 的精简数据。
+复现：python -X utf8 build_appendix.py；xelatex -interaction=nonstopmode -halt-on-error preview.en.tex（两次），中文同理。
+
+制作口径：基础实验是本案例已有证据，不冒充本次新跑结果。新扩展已验证上报与管理员回复，尚未证明多用户反馈驱动新版本发布。图 1 直接沿用原版 H1 的前四层，在第五层扩展用户反馈；末尾虚线框标出这一步。
+编辑说明：图 1 在原版 H1 SVG 上扩展，由 redesign_figure1.py 生成；图 2、3 由 redesign_figures23.py 生成；图 2 直接读取归档 JSON。中英文正文由 report_content.py 维护。英文字体 Arial，白底、低饱和色、无位图。原始配图保留来源与固定版本信息。

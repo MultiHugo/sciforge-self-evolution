@@ -1,0 +1,26 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\setsansfont{Arial}
+\usepackage[UTF8,fontset=windows]{ctex}
+\usepackage[margin=1.9cm]{geometry}
+\usepackage{graphicx,booktabs,array,xcolor,flafter,placeins}
+\usepackage{titlesec,caption,fancyhdr}
+\usepackage{xurl}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=black]{hyperref}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{3pt}
+\linespread{1.06}
+\titleformat{\section}{\sffamily\large\bfseries\color{blue!45!black}}{Appendix \thesection}{0.6em}{}
+\titleformat{\subsection}{\sffamily\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{9pt}{3pt}
+\captionsetup{font={small,sf},labelfont=bf,justification=raggedright,singlelinecheck=false}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily SciForge | Technical report appendix draft}\fancyhead[R]{\small\sffamily 10 December 2026}\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}
+\setcounter{secnumdepth}{1}
+\emergencystretch=2em
+\renewcommand{\topfraction}{0.95}\renewcommand{\bottomfraction}{0.95}\renewcommand{\textfraction}{0.05}\renewcommand{\floatpagefraction}{0.75}
+\begin{document}\appendix
+\renewcommand{\thefigure}{\thesection\arabic{figure}}
+\input{case_appendix.zh.tex}
+\end{document}

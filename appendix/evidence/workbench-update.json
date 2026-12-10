@@ -1,0 +1,20 @@
+{
+  "change": "Pass the current structured Host check result to the next user-requested candidate revision.",
+  "diagnostic_lifecycle": [
+    "A successful verification supersedes earlier failures.",
+    "Restoring a draft clears diagnostics for the discarded candidate.",
+    "Ownership and disposal bound the lifetime of the feedback snapshot."
+  ],
+  "verification": {
+    "focused_regressions_passed": 47,
+    "checks": [
+      "Node and Web typechecks",
+      "Changed-file ESLint",
+      "Diff check",
+      "Architecture gate",
+      "Source bundle",
+      "Electron source startup smoke"
+    ]
+  },
+  "record_type": "Public summary of implementation and local regression results recorded on 2026-12-04."
+}

@@ -1,0 +1,1047 @@
+{
+  "stage": "C",
+  "status": "completed",
+  "assembled_at_utc": "2026-11-28T18:28:41.081575+00:00",
+  "figure_H2c": {
+    "pair_order": [
+      "BA",
+      "BA",
+      "AB",
+      "AB",
+      "BA",
+      "BA",
+      "AB",
+      "AB",
+      "BA",
+      "AB"
+    ],
+    "timing_unit": "ms",
+    "observation_limit_seconds": 120,
+    "primary_metric": "candidate_readiness",
+    "readiness_definition": {
+      "A": "Renderer monotonic time from market IPC submission to observed candidate readiness.",
+      "B": "Market install IPC time plus controller monotonic time from receipt to readiness after restart."
+    },
+    "secondary_metric": "trigger to first figure receipt, accepted after independent PNG, CSV and binding validation",
+    "secondary_call_path": "renderer capability IPC replay in the UI session",
+    "model_turns_sent": 0,
+    "pairs": [
+      {
+        "pair": 1,
+        "order": "BA",
+        "A": {
+          "readiness_ok": true,
+          "readiness_ms": 925,
+          "first_correct_figure_ok": true,
+          "ui_first_correct_figure_ms": 10946.554959053174,
+          "session_retained": true,
+          "same_pid": true,
+          "version_evidence_closed": true,
+          "failure": null
+        },
+        "B": {
+          "readiness_ok": true,
+          "readiness_ms": 30861.99254206661,
+          "first_correct_figure_ok": true,
+          "ui_first_correct_figure_ms": 40806.39554199297,
+          "session_retained": true,
+          "same_pid": false,
+          "version_evidence_closed": true,
+          "failure": null
+        },
+        "a_minus_b_readiness_ms": -29936.99254206661,
+        "a_minus_b_ui_first_correct_figure_ms": -29859.840582939796
+      },
+      {
+        "pair": 2,
+        "order": "BA",
+        "A": {
+          "readiness_ok": true,
+          "readiness_ms": 923.3999999761581,
+          "first_correct_figure_ok": true,
+          "ui_first_correct_figure_ms": 10892.666375031695,
+          "session_retained": true,
+          "same_pid": true,
+          "version_evidence_closed": true,
+          "failure": null
+        },
+        "B": {
+          "readiness_ok": true,
+          "readiness_ms": 31100.483166040853,
+          "first_correct_figure_ok": true,
+          "ui_first_correct_figure_ms": 41007.84120801836,
+          "session_retained": true,
+          "same_pid": false,
+          "version_evidence_closed": true,
+          "failure": null
+        },
+        "a_minus_b_readiness_ms": -30177.083166064695,
+        "a_minus_b_ui_first_correct_figure_ms": -30115.174832986668
+      },
+      {
+        "pair": 3,
+        "order": "AB",
+        "A": {
+          "readiness_ok": true,
+          "readiness_ms": 926.3999999761581,
+          "first_correct_figure_ok": true,
+          "ui_first_correct_figure_ms": 10951.33591699414,
+          "session_retained": true,
+          "same_pid": true,
+          "version_evidence_closed": true,
+          "failure": null
+        },
+        "B": {
+          "readiness_ok": true,
+          "readiness_ms": 30687.43016690202,
+          "first_correct_figure_ok": true,
+          "ui_first_correct_figure_ms": 40800.86287506856,
+          "session_retained": true,
+          "same_pid": false,
+          "version_evidence_closed": true,
+          "failure": null
+        },
+        "a_minus_b_readiness_ms": -29761.030166925862,
+        "a_minus_b_ui_first_correct_figure_ms": -29849.52695807442
+      },
+      {
+        "pair": 4,
+        "order": "AB",
+        "A": {
+          "readiness_ok": true,
+          "readiness_ms": 924.7999999523163,
+          "first_correct_figure_ok": true,
+          "ui_first_correct_figure_ms": 10882.95458292123,
+          "session_retained": true,
+          "same_pid": true,
+          "version_evidence_closed": true,
+          "failure": null
+        },
+        "B": {
+          "readiness_ok": true,
+          "readiness_ms": 30949.65308391489,
+          "first_correct_figure_ok": true,
+          "ui_first_correct_figure_ms": 40973.89216709416,
+          "session_retained": true,
+          "same_pid": false,
+          "version_evidence_closed": true,
+          "failure": null
+        },
+        "a_minus_b_readiness_ms": -30024.853083962575,
+        "a_minus_b_ui_first_correct_figure_ms": -30090.937584172934
+      },
+      {
+        "pair": 5,
+        "order": "BA",
+        "A": {
+          "readiness_ok": true,
+          "readiness_ms": 933.1999999284744,
+          "first_correct_figure_ok": true,
+          "ui_first_correct_figure_ms": 10968.706208048388,
+          "session_retained": true,
+          "same_pid": true,
+          "version_evidence_closed": true,
+          "failure": null
+        },
+        "B": {
+          "readiness_ok": true,
+          "readiness_ms": 31009.91125003714,
+          "first_correct_figure_ok": true,
+          "ui_first_correct_figure_ms": 40928.3099580789,
+          "session_retained": true,
+          "same_pid": false,
+          "version_evidence_closed": true,
+          "failure": null
+        },
+        "a_minus_b_readiness_ms": -30076.711250108667,
+        "a_minus_b_ui_first_correct_figure_ms": -29959.60375003051
+      },
+      {
+        "pair": 6,
+        "order": "BA",
+        "A": {
+          "readiness_ok": true,
+          "readiness_ms": 934.3000000715256,
+          "first_correct_figure_ok": true,
+          "ui_first_correct_figure_ms": 10940.06237492431,
+          "session_retained": true,
+          "same_pid": true,
+          "version_evidence_closed": true,
+          "failure": null
+        },
+        "B": {
+          "readiness_ok": true,
+          "readiness_ms": 31026.85254107602,
+          "first_correct_figure_ok": true,
+          "ui_first_correct_figure_ms": 40963.567874976434,
+          "session_retained": true,
+          "same_pid": false,
+          "version_evidence_closed": true,
+          "failure": null
+        },
+        "a_minus_b_readiness_ms": -30092.552541004494,
+        "a_minus_b_ui_first_correct_figure_ms": -30023.505500052124
+      },
+      {
+        "pair": 7,
+        "order": "AB",
+        "A": {
+          "readiness_ok": true,
+          "readiness_ms": 929.9000000953674,
+          "first_correct_figure_ok": true,
+          "ui_first_correct_figure_ms": 10923.825707985088,
+          "session_retained": true,
+          "same_pid": true,
+          "version_evidence_closed": true,
+          "failure": null
+        },
+        "B": {
+          "readiness_ok": true,
+          "readiness_ms": 30921.455125038512,
+          "first_correct_figure_ok": true,
+          "ui_first_correct_figure_ms": 40815.493916976266,
+          "session_retained": true,
+          "same_pid": false,
+          "version_evidence_closed": true,
+          "failure": null
+        },
+        "a_minus_b_readiness_ms": -29991.555124943145,
+        "a_minus_b_ui_first_correct_figure_ms": -29891.668208991177
+      },
+      {
+        "pair": 8,
+        "order": "AB",
+        "A": {
+          "readiness_ok": true,
+          "readiness_ms": 964.1999999284744,
+          "first_correct_figure_ok": true,
+          "ui_first_correct_figure_ms": 10948.14745907206,
+          "session_retained": true,
+          "same_pid": true,
+          "version_evidence_closed": true,
+          "failure": null
+        },
+        "B": {
+          "readiness_ok": true,
+          "readiness_ms": 30626.670499926433,
+          "first_correct_figure_ok": true,
+          "ui_first_correct_figure_ms": 40600.742875016294,
+          "session_retained": true,
+          "same_pid": false,
+          "version_evidence_closed": true,
+          "failure": null
+        },
+        "a_minus_b_readiness_ms": -29662.47049999796,
+        "a_minus_b_ui_first_correct_figure_ms": -29652.595415944234
+      },
+      {
+        "pair": 9,
+        "order": "BA",
+        "A": {
+          "readiness_ok": true,
+          "readiness_ms": 935.8000000715256,
+          "first_correct_figure_ok": true,
+          "ui_first_correct_figure_ms": 11435.814583906904,
+          "session_retained": true,
+          "same_pid": true,
+          "version_evidence_closed": true,
+          "failure": null
+        },
+        "B": {
+          "readiness_ok": true,
+          "readiness_ms": 31729.145667036064,
+          "first_correct_figure_ok": true,
+          "ui_first_correct_figure_ms": 41653.37724995334,
+          "session_retained": true,
+          "same_pid": false,
+          "version_evidence_closed": true,
+          "failure": null
+        },
+        "a_minus_b_readiness_ms": -30793.34566696454,
+        "a_minus_b_ui_first_correct_figure_ms": -30217.562666046433
+      },
+      {
+        "pair": 10,
+        "order": "AB",
+        "A": {
+          "readiness_ok": true,
+          "readiness_ms": 955.8999999761581,
+          "first_correct_figure_ok": true,
+          "ui_first_correct_figure_ms": 11041.748291929252,
+          "session_retained": true,
+          "same_pid": true,
+          "version_evidence_closed": true,
+          "failure": null
+        },
+        "B": {
+          "readiness_ok": true,
+          "readiness_ms": 30995.764208030887,
+          "first_correct_figure_ok": true,
+          "ui_first_correct_figure_ms": 40976.43708297983,
+          "session_retained": true,
+          "same_pid": false,
+          "version_evidence_closed": true,
+          "failure": null
+        },
+        "a_minus_b_readiness_ms": -30039.86420805473,
+        "a_minus_b_ui_first_correct_figure_ms": -29934.688791050576
+      }
+    ]
+  },
+  "ab": {
+    "status": "completed",
+    "seed": 121067,
+    "pair_order": [
+      "BA",
+      "BA",
+      "AB",
+      "AB",
+      "BA",
+      "BA",
+      "AB",
+      "AB",
+      "BA",
+      "AB"
+    ],
+    "baseline_sha256": "028ac11f516c6f47d921a9915921e688d8219ae3e7aaf0d87db5d9c86c8fdbe6",
+    "candidate_version": "0.4.0-mvp.17",
+    "candidate_sha256": "1016b570944d94def8247a6184364c51605b60a4ec82f12a26ad3da0f4a9c702",
+    "primary_timeout_seconds": 120,
+    "approval_sha256": "0ce0ef415cb2ca01ddd10797bf57bdfc45ea9560f18dc93e1c74a6c3a00d67f3",
+    "paths": {
+      "A": {
+        "denominator": 10,
+        "attempted": 10,
+        "readiness_successes": 10,
+        "full_successes": 10,
+        "first_correct_figure_successes": 10,
+        "readiness_ms_all_successes": {
+          "n": 10,
+          "median": 931.5500000119209,
+          "range": [
+            923.3999999761581,
+            964.1999999284744
+          ]
+        },
+        "readiness_ms_complete_pairs": {
+          "n": 10,
+          "median": 931.5500000119209,
+          "range": [
+            923.3999999761581,
+            964.1999999284744
+          ]
+        },
+        "ui_first_correct_figure_ms_all_successes": {
+          "n": 10,
+          "median": 10947.351209062617,
+          "range": [
+            10882.95458292123,
+            11435.814583906904
+          ]
+        },
+        "ui_first_correct_figure_ms_complete_pairs": {
+          "n": 10,
+          "median": 10947.351209062617,
+          "range": [
+            10882.95458292123,
+            11435.814583906904
+          ]
+        },
+        "session_retained_count": 10,
+        "same_renderer_session_count": 10,
+        "same_pid_count": 10,
+        "pid_changed_count": 0,
+        "same_session_self_evolution_ok_count": 10,
+        "version_evidence_closed_count": 10
+      },
+      "B": {
+        "denominator": 10,
+        "attempted": 10,
+        "readiness_successes": 10,
+        "full_successes": 10,
+        "first_correct_figure_successes": 10,
+        "readiness_ms_all_successes": {
+          "n": 10,
+          "median": 30972.70864597289,
+          "range": [
+            30626.670499926433,
+            31729.145667036064
+          ]
+        },
+        "readiness_ms_complete_pairs": {
+          "n": 10,
+          "median": 30972.70864597289,
+          "range": [
+            30626.670499926433,
+            31729.145667036064
+          ]
+        },
+        "ui_first_correct_figure_ms_all_successes": {
+          "n": 10,
+          "median": 40945.938916527666,
+          "range": [
+            40600.742875016294,
+            41653.37724995334
+          ]
+        },
+        "ui_first_correct_figure_ms_complete_pairs": {
+          "n": 10,
+          "median": 40945.938916527666,
+          "range": [
+            40600.742875016294,
+            41653.37724995334
+          ]
+        },
+        "session_retained_count": 10,
+        "same_renderer_session_count": 0,
+        "same_pid_count": 0,
+        "pid_changed_count": 10,
+        "same_session_self_evolution_ok_count": 0,
+        "version_evidence_closed_count": 10
+      }
+    },
+    "complete_pairs": 10,
+    "full_success_pairs": 10,
+    "readiness_deltas_ms": [
+      {
+        "pair": 1,
+        "a_minus_b": -29936.99254206661
+      },
+      {
+        "pair": 2,
+        "a_minus_b": -30177.083166064695
+      },
+      {
+        "pair": 3,
+        "a_minus_b": -29761.030166925862
+      },
+      {
+        "pair": 4,
+        "a_minus_b": -30024.853083962575
+      },
+      {
+        "pair": 5,
+        "a_minus_b": -30076.711250108667
+      },
+      {
+        "pair": 6,
+        "a_minus_b": -30092.552541004494
+      },
+      {
+        "pair": 7,
+        "a_minus_b": -29991.555124943145
+      },
+      {
+        "pair": 8,
+        "a_minus_b": -29662.47049999796
+      },
+      {
+        "pair": 9,
+        "a_minus_b": -30793.34566696454
+      },
+      {
+        "pair": 10,
+        "a_minus_b": -30039.86420805473
+      }
+    ],
+    "a_minus_b_readiness_ms": {
+      "n": 10,
+      "median": -30032.35864600865,
+      "range": [
+        -30793.34566696454,
+        -29662.47049999796
+      ]
+    },
+    "ui_complete_pairs": 10,
+    "ui_first_correct_figure_deltas_ms": [
+      {
+        "pair": 1,
+        "a_minus_b": -29859.840582939796
+      },
+      {
+        "pair": 2,
+        "a_minus_b": -30115.174832986668
+      },
+      {
+        "pair": 3,
+        "a_minus_b": -29849.52695807442
+      },
+      {
+        "pair": 4,
+        "a_minus_b": -30090.937584172934
+      },
+      {
+        "pair": 5,
+        "a_minus_b": -29959.60375003051
+      },
+      {
+        "pair": 6,
+        "a_minus_b": -30023.505500052124
+      },
+      {
+        "pair": 7,
+        "a_minus_b": -29891.668208991177
+      },
+      {
+        "pair": 8,
+        "a_minus_b": -29652.595415944234
+      },
+      {
+        "pair": 9,
+        "a_minus_b": -30217.562666046433
+      },
+      {
+        "pair": 10,
+        "a_minus_b": -29934.688791050576
+      }
+    ],
+    "a_minus_b_ui_first_correct_figure_ms": {
+      "n": 10,
+      "median": -29947.146270540543,
+      "range": [
+        -30217.562666046433,
+        -29652.595415944234
+      ]
+    },
+    "session_retained_count": 20,
+    "same_pid_count": 10,
+    "same_session_self_evolution_ok_count": 10,
+    "version_evidence_closed_count": 20,
+    "approval": {
+      "decision": "approved",
+      "version": "0.4.0-mvp.17",
+      "package_sha256": "1016b570944d94def8247a6184364c51605b60a4ec82f12a26ad3da0f4a9c702",
+      "source_commit": "67f18ca34f10da3e7f53e3490e278903ec44efd5",
+      "source_diff_sha256": "45c6826bca577f7b3a2b5feea98e043be193fed3c1d73928f80d05266aa24b9a"
+    },
+    "selection": {
+      "trial": "T02",
+      "branch": "with_feedback",
+      "submission": 3,
+      "public_result_sha256": "6ee71a2d46aaa1120defc194d0335535e5580996ddff16a7f9ea39777b7bd50b"
+    },
+    "attempts": [
+      {
+        "pair": 1,
+        "path": "B",
+        "readiness_ok": true,
+        "first_correct_figure_ok": true,
+        "version_evidence_closed": true,
+        "session_retained": true,
+        "same_renderer_session": false,
+        "same_pid": false,
+        "pid_changed": true,
+        "same_session_self_evolution_ok": false,
+        "install_ipc_ms": 882,
+        "controller_trigger_to_ready_ms": 30910.716542042792,
+        "ready_ms": 30861.99254206661,
+        "old_chart_binding_preserved": true,
+        "ui_first_correct_figure_ms": 40806.39554199297,
+        "ui_figure_verified_ms": 41400.359124992974,
+        "complete": true,
+        "receipt_sha256": "224f7a9aff39b25bd4f6c70a67c44d21cb4cadf99f25d0b65aa8530d8cf15328"
+      },
+      {
+        "pair": 1,
+        "path": "A",
+        "readiness_ok": true,
+        "first_correct_figure_ok": true,
+        "version_evidence_closed": true,
+        "session_retained": true,
+        "same_renderer_session": true,
+        "same_pid": true,
+        "pid_changed": false,
+        "same_session_self_evolution_ok": true,
+        "install_ipc_ms": 1024.7000000476837,
+        "ready_ms": 925,
+        "old_chart_binding_preserved": true,
+        "ui_first_correct_figure_ms": 10946.554959053174,
+        "ui_figure_verified_ms": 11577.179542044178,
+        "complete": true,
+        "receipt_sha256": "69da4cdecdad1d109983e1f23fde3a8fd223069cc5fa653d350a46fbb428e2bb"
+      },
+      {
+        "pair": 2,
+        "path": "B",
+        "readiness_ok": true,
+        "first_correct_figure_ok": true,
+        "version_evidence_closed": true,
+        "session_retained": true,
+        "same_renderer_session": false,
+        "same_pid": false,
+        "pid_changed": true,
+        "same_session_self_evolution_ok": false,
+        "install_ipc_ms": 876.5,
+        "controller_trigger_to_ready_ms": 31147.537540993653,
+        "ready_ms": 31100.483166040853,
+        "old_chart_binding_preserved": true,
+        "ui_first_correct_figure_ms": 41007.84120801836,
+        "ui_figure_verified_ms": 41602.611124981195,
+        "complete": true,
+        "receipt_sha256": "d5a3633534d095518fec50fe5f215a374b43b694e612780f4fb3a83c312a9d9b"
+      },
+      {
+        "pair": 2,
+        "path": "A",
+        "readiness_ok": true,
+        "first_correct_figure_ok": true,
+        "version_evidence_closed": true,
+        "session_retained": true,
+        "same_renderer_session": true,
+        "same_pid": true,
+        "pid_changed": false,
+        "same_session_self_evolution_ok": true,
+        "install_ipc_ms": 1013.2999999523163,
+        "ready_ms": 923.3999999761581,
+        "old_chart_binding_preserved": true,
+        "ui_first_correct_figure_ms": 10892.666375031695,
+        "ui_figure_verified_ms": 11517.905915970914,
+        "complete": true,
+        "receipt_sha256": "7b26897481d122d368f827c58852b0e9c76f7cf5a34260dc81875b3b449079e7"
+      },
+      {
+        "pair": 3,
+        "path": "A",
+        "readiness_ok": true,
+        "first_correct_figure_ok": true,
+        "version_evidence_closed": true,
+        "session_retained": true,
+        "same_renderer_session": true,
+        "same_pid": true,
+        "pid_changed": false,
+        "same_session_self_evolution_ok": true,
+        "install_ipc_ms": 1015.6000000238419,
+        "ready_ms": 926.3999999761581,
+        "old_chart_binding_preserved": true,
+        "ui_first_correct_figure_ms": 10951.33591699414,
+        "ui_figure_verified_ms": 11555.741208023392,
+        "complete": true,
+        "receipt_sha256": "b1eb402f18e0b8134b6a97a6809b5905593688083b7586bd1528b93bb9c5281a"
+      },
+      {
+        "pair": 3,
+        "path": "B",
+        "readiness_ok": true,
+        "first_correct_figure_ok": true,
+        "version_evidence_closed": true,
+        "session_retained": true,
+        "same_renderer_session": false,
+        "same_pid": false,
+        "pid_changed": true,
+        "same_session_self_evolution_ok": false,
+        "install_ipc_ms": 880.5,
+        "controller_trigger_to_ready_ms": 30733.955250005238,
+        "ready_ms": 30687.43016690202,
+        "old_chart_binding_preserved": true,
+        "ui_first_correct_figure_ms": 40800.86287506856,
+        "ui_figure_verified_ms": 41392.48612499796,
+        "complete": true,
+        "receipt_sha256": "f5f9473c4ee03d61a49d44569646053401dffaa9589aa58c01c8c6bc0ec59ea0"
+      },
+      {
+        "pair": 4,
+        "path": "A",
+        "readiness_ok": true,
+        "first_correct_figure_ok": true,
+        "version_evidence_closed": true,
+        "session_retained": true,
+        "same_renderer_session": true,
+        "same_pid": true,
+        "pid_changed": false,
+        "same_session_self_evolution_ok": true,
+        "install_ipc_ms": 1013.8999999761581,
+        "ready_ms": 924.7999999523163,
+        "old_chart_binding_preserved": true,
+        "ui_first_correct_figure_ms": 10882.95458292123,
+        "ui_figure_verified_ms": 11511.429750011303,
+        "complete": true,
+        "receipt_sha256": "4ef07e37526f6a7fef702be0eda5ca6d2bec9669bb978ffcf61475f227061619"
+      },
+      {
+        "pair": 4,
+        "path": "B",
+        "readiness_ok": true,
+        "first_correct_figure_ok": true,
+        "version_evidence_closed": true,
+        "session_retained": true,
+        "same_renderer_session": false,
+        "same_pid": false,
+        "pid_changed": true,
+        "same_session_self_evolution_ok": false,
+        "install_ipc_ms": 902.5999999046326,
+        "controller_trigger_to_ready_ms": 30997.95020907186,
+        "ready_ms": 30949.65308391489,
+        "old_chart_binding_preserved": true,
+        "ui_first_correct_figure_ms": 40973.89216709416,
+        "ui_figure_verified_ms": 41573.22979206219,
+        "complete": true,
+        "receipt_sha256": "40c5a53efacc878505ae940f5e17b718c09b0e1e0cb5230114a4eb8b96202e3a"
+      },
+      {
+        "pair": 5,
+        "path": "B",
+        "readiness_ok": true,
+        "first_correct_figure_ok": true,
+        "version_evidence_closed": true,
+        "session_retained": true,
+        "same_renderer_session": false,
+        "same_pid": false,
+        "pid_changed": true,
+        "same_session_self_evolution_ok": false,
+        "install_ipc_ms": 881.3000000715256,
+        "controller_trigger_to_ready_ms": 31060.455875005573,
+        "ready_ms": 31009.91125003714,
+        "old_chart_binding_preserved": true,
+        "ui_first_correct_figure_ms": 40928.3099580789,
+        "ui_figure_verified_ms": 41522.161166067235,
+        "complete": true,
+        "receipt_sha256": "77f4c6c02139fc6d1808b8acccc3184164d3611727e1daf02181ce781bd0fa83"
+      },
+      {
+        "pair": 5,
+        "path": "A",
+        "readiness_ok": true,
+        "first_correct_figure_ok": true,
+        "version_evidence_closed": true,
+        "session_retained": true,
+        "same_renderer_session": true,
+        "same_pid": true,
+        "pid_changed": false,
+        "same_session_self_evolution_ok": true,
+        "install_ipc_ms": 1040.5,
+        "ready_ms": 933.1999999284744,
+        "old_chart_binding_preserved": true,
+        "ui_first_correct_figure_ms": 10968.706208048388,
+        "ui_figure_verified_ms": 11581.946542020887,
+        "complete": true,
+        "receipt_sha256": "73c58d3ffb5f6f6e925c739b4146ee2345afc1fe5e61f44c156f071d83c4b402"
+      },
+      {
+        "pair": 6,
+        "path": "B",
+        "readiness_ok": true,
+        "first_correct_figure_ok": true,
+        "version_evidence_closed": true,
+        "session_retained": true,
+        "same_renderer_session": false,
+        "same_pid": false,
+        "pid_changed": true,
+        "same_session_self_evolution_ok": false,
+        "install_ipc_ms": 877.8000000715256,
+        "controller_trigger_to_ready_ms": 31076.659957994707,
+        "ready_ms": 31026.85254107602,
+        "old_chart_binding_preserved": true,
+        "ui_first_correct_figure_ms": 40963.567874976434,
+        "ui_figure_verified_ms": 41564.86437493004,
+        "complete": true,
+        "receipt_sha256": "2b0ca9f58ee13aa8d4b75ac42fd8e59291e8b63979f2a37fd3d5ed177877c377"
+      },
+      {
+        "pair": 6,
+        "path": "A",
+        "readiness_ok": true,
+        "first_correct_figure_ok": true,
+        "version_evidence_closed": true,
+        "session_retained": true,
+        "same_renderer_session": true,
+        "same_pid": true,
+        "pid_changed": false,
+        "same_session_self_evolution_ok": true,
+        "install_ipc_ms": 1019.8000000715256,
+        "ready_ms": 934.3000000715256,
+        "old_chart_binding_preserved": true,
+        "ui_first_correct_figure_ms": 10940.06237492431,
+        "ui_figure_verified_ms": 11574.8103329679,
+        "complete": true,
+        "receipt_sha256": "5834c6edba366d42bbb0a99fc47647c014114a22dfa694df076b4ac52cfa8343"
+      },
+      {
+        "pair": 7,
+        "path": "A",
+        "readiness_ok": true,
+        "first_correct_figure_ok": true,
+        "version_evidence_closed": true,
+        "session_retained": true,
+        "same_renderer_session": true,
+        "same_pid": true,
+        "pid_changed": false,
+        "same_session_self_evolution_ok": true,
+        "install_ipc_ms": 1021.5,
+        "ready_ms": 929.9000000953674,
+        "old_chart_binding_preserved": true,
+        "ui_first_correct_figure_ms": 10923.825707985088,
+        "ui_figure_verified_ms": 11550.4066250287,
+        "complete": true,
+        "receipt_sha256": "e21cf3facab150af04795731df6cb5c8d1d8d1cbb03f68c0969ef2f62a3e6a1f"
+      },
+      {
+        "pair": 7,
+        "path": "B",
+        "readiness_ok": true,
+        "first_correct_figure_ok": true,
+        "version_evidence_closed": true,
+        "session_retained": true,
+        "same_renderer_session": false,
+        "same_pid": false,
+        "pid_changed": true,
+        "same_session_self_evolution_ok": false,
+        "install_ipc_ms": 890.1000000238419,
+        "controller_trigger_to_ready_ms": 30971.03875002358,
+        "ready_ms": 30921.455125038512,
+        "old_chart_binding_preserved": true,
+        "ui_first_correct_figure_ms": 40815.493916976266,
+        "ui_figure_verified_ms": 41403.2552089775,
+        "complete": true,
+        "receipt_sha256": "ab8059ef895fb018c3745b8793287d2cb94b77c227f26000a8dec7d81c0ce181"
+      },
+      {
+        "pair": 8,
+        "path": "A",
+        "readiness_ok": true,
+        "first_correct_figure_ok": true,
+        "version_evidence_closed": true,
+        "session_retained": true,
+        "same_renderer_session": true,
+        "same_pid": true,
+        "pid_changed": false,
+        "same_session_self_evolution_ok": true,
+        "install_ipc_ms": 1046.8999999761581,
+        "ready_ms": 964.1999999284744,
+        "old_chart_binding_preserved": true,
+        "ui_first_correct_figure_ms": 10948.14745907206,
+        "ui_figure_verified_ms": 11554.364999989048,
+        "complete": true,
+        "receipt_sha256": "f4d3fd4a098682d7473dcdc4f4b6d4ec1efc1d0f91e94df1b56a33ec77514ebc"
+      },
+      {
+        "pair": 8,
+        "path": "B",
+        "readiness_ok": true,
+        "first_correct_figure_ok": true,
+        "version_evidence_closed": true,
+        "session_retained": true,
+        "same_renderer_session": false,
+        "same_pid": false,
+        "pid_changed": true,
+        "same_session_self_evolution_ok": false,
+        "install_ipc_ms": 891.3999999761581,
+        "controller_trigger_to_ready_ms": 30679.40391600132,
+        "ready_ms": 30626.670499926433,
+        "old_chart_binding_preserved": true,
+        "ui_first_correct_figure_ms": 40600.742875016294,
+        "ui_figure_verified_ms": 41226.11841605976,
+        "complete": true,
+        "receipt_sha256": "5dbc5b319b6e3dc6889fc37f35db3213e6a5e9ef31d1a3f1dcda5bb0a6c08884"
+      },
+      {
+        "pair": 9,
+        "path": "B",
+        "readiness_ok": true,
+        "first_correct_figure_ok": true,
+        "version_evidence_closed": true,
+        "session_retained": true,
+        "same_renderer_session": false,
+        "same_pid": false,
+        "pid_changed": true,
+        "same_session_self_evolution_ok": false,
+        "install_ipc_ms": 890,
+        "controller_trigger_to_ready_ms": 31781.190332956612,
+        "ready_ms": 31729.145667036064,
+        "old_chart_binding_preserved": true,
+        "ui_first_correct_figure_ms": 41653.37724995334,
+        "ui_figure_verified_ms": 42250.98166591488,
+        "complete": true,
+        "receipt_sha256": "5fce76a732c5e0b01d458fd173f8d39c5d760cf0e933049b29dae9cbedd326b9"
+      },
+      {
+        "pair": 9,
+        "path": "A",
+        "readiness_ok": true,
+        "first_correct_figure_ok": true,
+        "version_evidence_closed": true,
+        "session_retained": true,
+        "same_renderer_session": true,
+        "same_pid": true,
+        "pid_changed": false,
+        "same_session_self_evolution_ok": true,
+        "install_ipc_ms": 1024.5,
+        "ready_ms": 935.8000000715256,
+        "old_chart_binding_preserved": true,
+        "ui_first_correct_figure_ms": 11435.814583906904,
+        "ui_figure_verified_ms": 12037.656374974176,
+        "complete": true,
+        "receipt_sha256": "f23cb7162dd6e77b2227a7ef944deaa69a8297e0a4ce81cadfad2d6e6c40163b"
+      },
+      {
+        "pair": 10,
+        "path": "A",
+        "readiness_ok": true,
+        "first_correct_figure_ok": true,
+        "version_evidence_closed": true,
+        "session_retained": true,
+        "same_renderer_session": true,
+        "same_pid": true,
+        "pid_changed": false,
+        "same_session_self_evolution_ok": true,
+        "install_ipc_ms": 1065.2000000476837,
+        "ready_ms": 955.8999999761581,
+        "old_chart_binding_preserved": true,
+        "ui_first_correct_figure_ms": 11041.748291929252,
+        "ui_figure_verified_ms": 11648.339916951954,
+        "complete": true,
+        "receipt_sha256": "61c4991a7363b2230b3664d44597c060a54a9ee2e6189b28f7a2c777f6f5846f"
+      },
+      {
+        "pair": 10,
+        "path": "B",
+        "readiness_ok": true,
+        "first_correct_figure_ok": true,
+        "version_evidence_closed": true,
+        "session_retained": true,
+        "same_renderer_session": false,
+        "same_pid": false,
+        "pid_changed": true,
+        "same_session_self_evolution_ok": false,
+        "install_ipc_ms": 878.7999999523163,
+        "controller_trigger_to_ready_ms": 31047.12320805993,
+        "ready_ms": 30995.764208030887,
+        "old_chart_binding_preserved": true,
+        "ui_first_correct_figure_ms": 40976.43708297983,
+        "ui_figure_verified_ms": 41597.39554102998,
+        "complete": true,
+        "receipt_sha256": "9c81cabe08683669af000eabc5b3dd783b2f2435dda82f72a96c8f9c997e20e7"
+      }
+    ]
+  },
+  "rollback": {
+    "status": "completed",
+    "controlled_fault": true,
+    "baseline_sha256": "028ac11f516c6f47d921a9915921e688d8219ae3e7aaf0d87db5d9c86c8fdbe6",
+    "observation_limit_seconds": 120,
+    "denominator": 5,
+    "attempted": 5,
+    "successes": 5,
+    "baseline_restored_and_correct_call_count": 5,
+    "recovery_ms": {
+      "n": 5,
+      "median": 11148.172708926722,
+      "range": [
+        11105.68462498486,
+        11619.264792068861
+      ]
+    },
+    "failure_intercepted_count": 5,
+    "baseline_restored_count": 5,
+    "old_chart_binding_preserved_count": 5,
+    "same_pid_count": 5,
+    "session_retained_count": 5,
+    "same_renderer_session_count": 5,
+    "correct_call_count": 5,
+    "version_evidence_closed_count": 5,
+    "approval_sha256": "eb68fcea025e40f5550a5c8abe62db422a501d4eb56ff298fe13e7648984a356",
+    "approval": {
+      "decision": "approved",
+      "version": "0.4.0-mvp.13-stage-c-rollback",
+      "package_sha256": "685112a4d1e1975c9045890f365a37b1acea8352b092ef345210917d493223bb",
+      "expected_intercept_stage": "candidate_activation_apply"
+    },
+    "attempts": [
+      {
+        "id": "rollback-01",
+        "controlled_fault": true,
+        "failure_intercepted": true,
+        "baseline_restored": true,
+        "old_chart_binding_preserved": true,
+        "same_pid": true,
+        "session_retained": true,
+        "same_renderer_session": true,
+        "correct_call": true,
+        "version_evidence_closed": true,
+        "success": true,
+        "intercept_stage": "candidate_activation_apply",
+        "baseline_ready_ms": 1131.3749579712749,
+        "first_correct_figure_ms": 10665.355707984418,
+        "recovery_ms": 11416.98620794341,
+        "receipt_sha256": "54ec90b84f40e7f51e86c1a0bee838c617518a58cdd5944aa4fcb7e5e10cffd5"
+      },
+      {
+        "id": "rollback-02",
+        "controlled_fault": true,
+        "failure_intercepted": true,
+        "baseline_restored": true,
+        "old_chart_binding_preserved": true,
+        "same_pid": true,
+        "session_retained": true,
+        "same_renderer_session": true,
+        "correct_call": true,
+        "version_evidence_closed": true,
+        "success": true,
+        "intercept_stage": "candidate_activation_apply",
+        "baseline_ready_ms": 1131.215334055014,
+        "first_correct_figure_ms": 10362.390209105797,
+        "recovery_ms": 11119.944459060207,
+        "receipt_sha256": "a939400fd61b123a9912cf8dcbf0f6971e135c2c83b72ffdc1648db26fa4db27"
+      },
+      {
+        "id": "rollback-03",
+        "controlled_fault": true,
+        "failure_intercepted": true,
+        "baseline_restored": true,
+        "old_chart_binding_preserved": true,
+        "same_pid": true,
+        "session_retained": true,
+        "same_renderer_session": true,
+        "correct_call": true,
+        "version_evidence_closed": true,
+        "success": true,
+        "intercept_stage": "candidate_activation_apply",
+        "baseline_ready_ms": 1139.936542022042,
+        "first_correct_figure_ms": 10858.380582998507,
+        "recovery_ms": 11619.264792068861,
+        "receipt_sha256": "de0d4f6d59036322015443e7d9bee580cb7771b969e08e63863d7a89c594342a"
+      },
+      {
+        "id": "rollback-04",
+        "controlled_fault": true,
+        "failure_intercepted": true,
+        "baseline_restored": true,
+        "old_chart_binding_preserved": true,
+        "same_pid": true,
+        "session_retained": true,
+        "same_renderer_session": true,
+        "correct_call": true,
+        "version_evidence_closed": true,
+        "success": true,
+        "intercept_stage": "candidate_activation_apply",
+        "baseline_ready_ms": 1125.8025839924812,
+        "first_correct_figure_ms": 10350.475084036589,
+        "recovery_ms": 11105.68462498486,
+        "receipt_sha256": "9043f587109821e506335e7c5aa1a131a2927394c69b43467be2d1cdef52d841"
+      },
+      {
+        "id": "rollback-05",
+        "controlled_fault": true,
+        "failure_intercepted": true,
+        "baseline_restored": true,
+        "old_chart_binding_preserved": true,
+        "same_pid": true,
+        "session_retained": true,
+        "same_renderer_session": true,
+        "correct_call": true,
+        "version_evidence_closed": true,
+        "success": true,
+        "intercept_stage": "candidate_activation_apply",
+        "baseline_ready_ms": 1134.542541927658,
+        "first_correct_figure_ms": 10396.421416895464,
+        "recovery_ms": 11148.172708926722,
+        "receipt_sha256": "16b2d5d90490299d3c23f6e889934a7e4265b66017fa0bd82e3413d0f82b4631"
+      }
+    ]
+  },
+  "preflight_setup_failure_count": 2,
+  "preflight_setup_failure_stages": [
+    "IPC execution",
+    "artifact binding"
+  ],
+  "archived_source_sha256": "f723e7bccca3cfa417c00b79aaa11b44d66832a4ee3ceefbd331ccdf42bc38af"
+}
